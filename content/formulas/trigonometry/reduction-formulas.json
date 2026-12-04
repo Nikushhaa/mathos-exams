@@ -1,0 +1,164 @@
+{
+  "id": "reduction-formulas",
+  "name_ka": "დაყვანის ფორმულები",
+  "category": "trigonometry",
+  "topics": [
+    "reduction-formulas",
+    "trig-functions"
+  ],
+  "latex": "\\sin(180^\\circ - \\alpha) = \\sin\\alpha,\\ \\ \\cos(180^\\circ - \\alpha) = -\\cos\\alpha,\\ \\ \\sin(90^\\circ - \\alpha) = \\cos\\alpha,\\ \\ \\sin(180^\\circ + \\alpha) = -\\sin\\alpha",
+  "symbols": [
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "მახვილი კუთხე, რომელზეც ვიყვანთ"
+    }
+  ],
+  "when_to_use_ka": "როცა კუთხე 90°-ზე მეტია (120°, 150°, 210°, 315°) და მისი მნიშვნელობა მახვილი კუთხის მეშვეობით უნდა ვიპოვოთ. წესი: 180° ± α ან 360° − α-სთვის ფუნქცია არ იცვლება; 90° ± α ან 270° ± α-სთვის იცვლება (sin ↔ cos, tg ↔ ctg). ნიშანს საწყისი ფუნქციის ნიშანი განსაზღვრავს იმ მეოთხედში, სადაც კუთხე მდებარეობს (α-ს მახვილად ჩავთვლით).",
+  "why_it_works_ka": "ერთეულოვან წრეწირზე 180° − α კუთხის წერტილი α-ს წერტილის სიმეტრიულია y ღერძის მიმართ: y კოორდინატა (sin) იგივეა, x (cos) — საპირისპირო. 180° + α-ის წერტილი სიმეტრიულია სათავის მიმართ: ორივე კოორდინატა ნიშანს იცვლის. 90° − α-ში x და y ადგილებს ცვლიან.",
+  "examples": {
+    "simple": {
+      "statement_ka": "გამოთვალე sin 150°.",
+      "given": [
+        "150^\\circ = 180^\\circ - 30^\\circ"
+      ],
+      "find": "\\sin 150^\\circ",
+      "why_this_formula_ka": "150° = 180° − 30°: ფუნქცია არ იცვლება, II მეოთხედში sin დადებითია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "დაყვანით:",
+          "latex": "\\sin 150^\\circ = \\sin(180^\\circ - 30^\\circ) = \\sin 30^\\circ = \\frac{1}{2}"
+        }
+      ],
+      "answer_latex": "\\frac{1}{2}",
+      "check": [
+        {
+          "expr": "sin(5*pi/6)",
+          "equals": "1/2"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "გამოთვალე cos 120°.",
+      "given": [
+        "120^\\circ = 180^\\circ - 60^\\circ"
+      ],
+      "find": "\\cos 120^\\circ",
+      "why_this_formula_ka": "II მეოთხედში cos უარყოფითია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "დაყვანით:",
+          "latex": "\\cos 120^\\circ = -\\cos 60^\\circ = -\\frac{1}{2}"
+        }
+      ],
+      "answer_latex": "-\\frac{1}{2}",
+      "check": [
+        {
+          "expr": "cos(2*pi/3)",
+          "equals": "-1/2"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "გამოთვალე cos 210° და tg 135°.",
+      "given": [
+        "210^\\circ = 180^\\circ + 30^\\circ",
+        "135^\\circ = 180^\\circ - 45^\\circ"
+      ],
+      "find": "\\cos 210^\\circ,\\ \\operatorname{tg} 135^\\circ",
+      "why_this_formula_ka": "210° III მეოთხედშია (cos < 0), 135° — II-ში (tg < 0).",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "cos:",
+          "latex": "\\cos 210^\\circ = -\\cos 30^\\circ = -\\frac{\\sqrt{3}}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "tg:",
+          "latex": "\\operatorname{tg} 135^\\circ = -\\operatorname{tg} 45^\\circ = -1"
+        }
+      ],
+      "answer_latex": "-\\frac{\\sqrt{3}}{2},\\ -1",
+      "check": [
+        {
+          "expr": "cos(7*pi/6)",
+          "equals": "-sqrt(3)/2"
+        },
+        {
+          "expr": "tan(3*pi/4)",
+          "equals": "-1"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\cos 120^\\circ = \\cos 60^\\circ",
+      "explanation_ka": "ნიშნის დავიწყება: II მეოთხედში cos უარყოფითია."
+    },
+    {
+      "wrong_latex": "\\sin(90^\\circ + \\alpha) = \\sin\\alpha",
+      "explanation_ka": "90°-ის შემთხვევაში ფუნქცია იცვლება: sin(90° + α) = cos α."
+    }
+  ],
+  "related": [
+    "trig-values",
+    "addition-formulas"
+  ],
+  "aliases": [
+    "დაყვანის ფორმულები",
+    "sin 150",
+    "cos 120",
+    "cos 210",
+    "180-α"
+  ],
+  "review": {
+    "prompt_ka": "რას უდრის sin(180° − α)?",
+    "prompt_latex": "\\sin(180^\\circ - \\alpha) = \\;?",
+    "answer_latex": "\\sin\\alpha"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sin(pi-x)",
+      "rhs": "sin(x)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "cos(pi-x)",
+      "rhs": "-cos(x)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "sin(pi/2-x)",
+      "rhs": "cos(x)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "sin(pi+x)",
+      "rhs": "-sin(x)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    }
+  ]
+}

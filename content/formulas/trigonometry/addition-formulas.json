@@ -1,0 +1,156 @@
+{
+  "id": "addition-formulas",
+  "name_ka": "ჯამისა და სხვაობის ფორმულები",
+  "category": "trigonometry",
+  "topics": [
+    "addition-formulas"
+  ],
+  "latex": "\\sin(\\alpha \\pm \\beta) = \\sin\\alpha\\cos\\beta \\pm \\cos\\alpha\\sin\\beta, \\qquad \\cos(\\alpha \\pm \\beta) = \\cos\\alpha\\cos\\beta \\mp \\sin\\alpha\\sin\\beta",
+  "symbols": [
+    {
+      "symbol_latex": "\\alpha,\\ \\beta",
+      "meaning_ka": "ნებისმიერი კუთხეები"
+    },
+    {
+      "symbol_latex": "\\pm,\\ \\mp",
+      "meaning_ka": "ზედა ნიშნები — ჯამისთვის, ქვედა — სხვაობისთვის (cos-ში ნიშანი იცვლება!)"
+    }
+  ],
+  "when_to_use_ka": "„არაცხრილური“ კუთხეების (15°, 75°, 105°) გამოსათვლელად, გამოსახულებების „შესაკრავად“ და ორმაგი კუთხისა და დაყვანის ფორმულების გამოსაყვანად.",
+  "why_it_works_ka": "ერთეულოვან წრეწირზე ავიღოთ α და β კუთხეების წერტილები. მათ შორის მანძილის კვადრატი ორნაირად ჩავწეროთ: კოორდინატებით და კოსინუსების თეორემით (ცენტრალური კუთხე α − β). ტოლობიდან cos(α − β) = cos α cos β + sin α sin β; დანარჩენი ფორმულები β → −β და sin x = cos(90° − x) ჩანაცვლებით მიიღება.",
+  "examples": {
+    "simple": {
+      "statement_ka": "გამოთვალე sin 75°.",
+      "given": [
+        "75^\\circ = 45^\\circ + 30^\\circ"
+      ],
+      "find": "\\sin 75^\\circ",
+      "why_this_formula_ka": "75° ორი ცხრილური კუთხის ჯამია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "\\sin 75^\\circ = \\sin 45^\\circ\\cos 30^\\circ + \\cos 45^\\circ\\sin 30^\\circ"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\frac{\\sqrt{2}}{2}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{2}}{2}\\cdot\\frac{1}{2} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}"
+        }
+      ],
+      "answer_latex": "\\frac{\\sqrt{6} + \\sqrt{2}}{4}",
+      "check": [
+        {
+          "expr": "sin(5*pi/12)",
+          "equals": "(sqrt(6)+sqrt(2))/4"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "გამოთვალე cos 15°.",
+      "given": [
+        "15^\\circ = 45^\\circ - 30^\\circ"
+      ],
+      "find": "\\cos 15^\\circ",
+      "why_this_formula_ka": "15° ორი ცხრილური კუთხის სხვაობაა; cos-ის სხვაობის ფორმულაში შუაში „+“-ია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "\\cos 15^\\circ = \\cos 45^\\circ\\cos 30^\\circ + \\sin 45^\\circ\\sin 30^\\circ"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\frac{\\sqrt{6}}{4} + \\frac{\\sqrt{2}}{4} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}"
+        }
+      ],
+      "answer_latex": "\\frac{\\sqrt{6} + \\sqrt{2}}{4}",
+      "check": [
+        {
+          "expr": "cos(pi/12)",
+          "equals": "(sqrt(6)+sqrt(2))/4"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "გამოთვალე: sin 20° cos 10° + cos 20° sin 10°",
+      "given": [
+        "\\sin 20^\\circ\\cos 10^\\circ + \\cos 20^\\circ\\sin 10^\\circ"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "გამოსახულება ზუსტად sin(α + β)-ს მარჯვენა მხარეა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "შევკრათ:",
+          "latex": "\\sin(20^\\circ + 10^\\circ) = \\sin 30^\\circ = \\frac{1}{2}"
+        }
+      ],
+      "answer_latex": "\\frac{1}{2}",
+      "check": [
+        {
+          "expr": "sin(pi/9)*cos(pi/18)+cos(pi/9)*sin(pi/18)",
+          "equals": "1/2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\sin(\\alpha + \\beta) = \\sin\\alpha + \\sin\\beta",
+      "explanation_ka": "ფუნქცია ჯამზე არ „ნაწილდება“: sin 90° = 1, ხოლო sin 60° + sin 30° ≈ 1,37."
+    },
+    {
+      "wrong_latex": "\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta",
+      "explanation_ka": "cos-ის ჯამის ფორმულაში შუაში მინუსია."
+    }
+  ],
+  "related": [
+    "double-angle",
+    "reduction-formulas",
+    "trig-values"
+  ],
+  "aliases": [
+    "ჯამის ფორმულები",
+    "sin(a+b)",
+    "cos(a-b)",
+    "sin 75",
+    "cos 15"
+  ],
+  "review": {
+    "prompt_ka": "ჯამის სინუსი:",
+    "prompt_latex": "\\sin(\\alpha + \\beta) = \\;?",
+    "answer_latex": "\\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sin(x+y)",
+      "rhs": "sin(x)*cos(y)+cos(x)*sin(y)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -3,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "cos(x-y)",
+      "rhs": "cos(x)*cos(y)+sin(x)*sin(y)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -3,
+          3
+        ]
+      }
+    }
+  ]
+}

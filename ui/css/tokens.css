@@ -1,0 +1,74 @@
+/* Design tokens — the single source of truth for color, type and spacing. */
+
+@font-face {
+  font-family: "Noto Sans Georgian";
+  font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../vendor/fonts/noto-sans-georgian-georgian-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0589, U+10A0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D2F, U+2E31;
+}
+@font-face {
+  font-family: "Noto Sans Georgian";
+  font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../vendor/fonts/noto-sans-georgian-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Noto Sans Georgian";
+  font-style: normal; font-display: swap; font-weight: 100 900;
+  src: url("../vendor/fonts/noto-sans-georgian-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal; font-display: swap; font-weight: 100 800;
+  src: url("../vendor/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+:root {
+  /* surfaces — deep indigo slate, like a classroom board at night */
+  --c-ink:        #0E1320;
+  --c-ink-2:      #121a2b;
+  --c-panel:      #161F33;
+  --c-panel-2:    #1C2740;
+  --c-line:       #27324D;
+  --c-line-soft:  #1F2840;
+  --c-grid:       rgba(122, 162, 255, 0.045);
+
+  /* text */
+  --c-chalk:      #E8ECF5;
+  --c-chalk-2:    #B9C2D8;
+  --c-muted:      #8590AA;
+
+  /* accent: warm chalk amber — XP, primary actions, "today" */
+  --c-amber:      #F5B942;
+  --c-amber-ink:  #2A1F05;
+  --c-amber-soft: rgba(245, 185, 66, 0.12);
+
+  /* semantics — used only for meaning */
+  --c-right:      #4FD1A5;
+  --c-right-soft: rgba(79, 209, 165, 0.12);
+  --c-wrong:      #F2766B;
+  --c-wrong-soft: rgba(242, 118, 107, 0.12);
+  --c-info:       #7AA2FF;
+  --c-info-soft:  rgba(122, 162, 255, 0.12);
+
+  /* type */
+  --f-ui:   "Noto Sans Georgian", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", Consolas, monospace;
+  --t-xs: 0.75rem; --t-sm: 0.875rem; --t-md: 1rem; --t-lg: 1.1875rem;
+  --t-xl: 1.5rem;  --t-2xl: 2rem;    --t-3xl: 2.75rem;
+
+  /* space (8px grid) */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+
+  /* radius — hierarchy: large surfaces round, small controls tighter */
+  --r-sm: 6px; --r-md: 10px; --r-lg: 16px; --r-pill: 999px;
+
+  --sidebar-w: 272px;
+  --topbar-h: 64px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: 180ms;
+}
+
+:root[data-animations="off"] { --dur: 0ms; }
+@media (prefers-reduced-motion: reduce) { :root { --dur: 0ms; } }

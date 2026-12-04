@@ -1,0 +1,186 @@
+{
+  "id": "heron-formula",
+  "name_ka": "ჰერონის ფორმულა",
+  "category": "geometry",
+  "topics": [
+    "triangles",
+    "perimeter-area"
+  ],
+  "latex": "S = \\sqrt{p(p - a)(p - b)(p - c)}, \\qquad p = \\frac{a + b + c}{2}",
+  "symbols": [
+    {
+      "symbol_latex": "a,\\ b,\\ c",
+      "meaning_ka": "სამკუთხედის სამივე გვერდი"
+    },
+    {
+      "symbol_latex": "p",
+      "meaning_ka": "ნახევარპერიმეტრი"
+    }
+  ],
+  "when_to_use_ka": "როცა ცნობილია სამკუთხედის სამივე გვერდი, სიმაღლე და კუთხეები კი — არა. ფართობის პოვნის შემდეგ ადვილად ვპოულობთ ნებისმიერ სიმაღლეს: h = 2S / გვერდი.",
+  "why_it_works_ka": "ფორმულა მიიღება S = ½ab sin γ-დან: კოსინუსების თეორემით cos γ = (a² + b² − c²)/(2ab), sin γ = √(1 − cos²γ). ჩასმისა და კვადრატების სხვაობის ორჯერ გამოყენების შემდეგ ფესვის ქვეშ ზუსტად 16 · p(p − a)(p − b)(p − c) / (a²b²) მიიღება, საიდანაც S = √(p(p − a)(p − b)(p − c)).",
+  "examples": {
+    "simple": {
+      "statement_ka": "იპოვე სამკუთხედის ფართობი, თუ გვერდებია 3, 4, 5.",
+      "given": [
+        "a = 3",
+        "b = 4",
+        "c = 5"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "სამივე გვერდი ცნობილია — ჰერონის ფორმულა სიმაღლის გარეშე გვაძლევს ფართობს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ნახევარპერიმეტრი:",
+          "latex": "p = \\frac{3 + 4 + 5}{2} = 6"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S = \\sqrt{6\\cdot 3\\cdot 2\\cdot 1} = \\sqrt{36} = 6"
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "3² + 4² = 5² — მართკუთხაა, S = ½ · 3 · 4 = 6 ✓",
+          "latex": null
+        }
+      ],
+      "answer_latex": "S = 6",
+      "check": [
+        {
+          "expr": "sqrt(6*3*2*1)",
+          "equals": "6"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "იპოვე სამკუთხედის ფართობი, თუ გვერდებია 13, 14, 15.",
+      "given": [
+        "a = 13",
+        "b = 14",
+        "c = 15"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "სამივე გვერდი ცნობილია; ეს ცნობილი „ჰერონის სამკუთხედია“ მთელი ფართობით.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ნახევარპერიმეტრი:",
+          "latex": "p = \\frac{13 + 14 + 15}{2} = 21"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S = \\sqrt{21\\cdot 8\\cdot 7\\cdot 6} = \\sqrt{7056}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "ფესვი:",
+          "latex": "S = 84"
+        }
+      ],
+      "answer_latex": "S = 84",
+      "check": [
+        {
+          "expr": "sqrt(21*8*7*6)",
+          "equals": "84"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "სამკუთხედის გვერდებია 5, 5, 6. იპოვე 6-ის ტოლ გვერდზე დაშვებული სიმაღლე.",
+      "given": [
+        "a = 5",
+        "b = 5",
+        "c = 6"
+      ],
+      "find": "h_c",
+      "why_this_formula_ka": "ფართობი ჰერონით, შემდეგ სიმაღლე S = ½ · c · h_c-დან.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ნახევარპერიმეტრი:",
+          "latex": "p = 8"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ფართობი:",
+          "latex": "S = \\sqrt{8\\cdot 3\\cdot 3\\cdot 2} = \\sqrt{144} = 12"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "სიმაღლე:",
+          "latex": "h_c = \\frac{2S}{c} = \\frac{24}{6} = 4"
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "ტოლფერდაა: h = √(5² − 3²) = 4 ✓",
+          "latex": null
+        }
+      ],
+      "answer_latex": "h_c = 4",
+      "check": [
+        {
+          "expr": "2*sqrt(8*3*3*2)/6",
+          "equals": "4"
+        },
+        {
+          "expr": "sqrt(5^2-3^2)",
+          "equals": "4"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "p = a + b + c",
+      "explanation_ka": "p ნახევარპერიმეტრია — ჯამი 2-ზე უნდა გაიყოს."
+    },
+    {
+      "explanation_ka": "ფესვის ამოღების დავიწყება: p(p − a)(p − b)(p − c) ფართობის კვადრატია."
+    }
+  ],
+  "related": [
+    "triangle-area",
+    "triangle-area-sine",
+    "inscribed-circle-radius"
+  ],
+  "aliases": [
+    "ჰერონის ფორმულა",
+    "ჰერონი",
+    "სამი გვერდით ფართობი",
+    "ნახევარპერიმეტრი"
+  ],
+  "review": {
+    "prompt_ka": "ჰერონის ფორმულა (p — ნახევარპერიმეტრი):",
+    "prompt_latex": "S = \\;?",
+    "answer_latex": "\\sqrt{p(p-a)(p-b)(p-c)}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sqrt(((x+y+sqrt(x^2+y^2))/2)*((-x+y+sqrt(x^2+y^2))/2)*((x-y+sqrt(x^2+y^2))/2)*((x+y-sqrt(x^2+y^2))/2))",
+      "rhs": "x*y/2",
+      "vars": {
+        "x": [
+          1,
+          10
+        ],
+        "y": [
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "lhs": "sqrt((3*s/2)*(s/2)^3)",
+      "rhs": "sqrt(3)/4*s^2",
+      "vars": {
+        "s": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

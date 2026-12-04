@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "numbers",
+      "name_ka": "რიცხვები და გამოთვლები",
+      "icon": "hash",
+      "order": 1,
+      "topics": [
+        {"id": "arithmetic", "name_ka": "არითმეტიკული მოქმედებები", "summary_ka": "მოქმედებათა რიგი, ფრჩხილები, უარყოფითი რიცხვები.", "exam_weight": 2, "prerequisites": [], "aliases": ["არითმეტიკა", "მოქმედებების რიგი"]},
+        {"id": "divisibility", "name_ka": "გაყოფადობა, უსგ და უსჯ", "summary_ka": "მარტივი რიცხვები, გაყოფადობის ნიშნები, უდიდესი საერთო გამყოფი და უმცირესი საერთო ჯერადი.", "exam_weight": 2, "prerequisites": ["arithmetic"], "aliases": ["უსგ", "უსჯ", "მარტივი რიცხვები", "გამყოფი", "ჯერადი"]},
+        {"id": "fractions", "name_ka": "წილადები", "summary_ka": "წილადების შეკვეცა, შედარება, შეკრება, გამოკლება, გამრავლება და გაყოფა.", "exam_weight": 3, "prerequisites": ["divisibility"], "formulas": ["fraction-addition"], "aliases": ["ჩვეულებრივი წილადი", "შერეული რიცხვი", "მნიშვნელი", "მრიცხველი"]},
+        {"id": "decimals", "name_ka": "ათწილადები", "summary_ka": "ათწილადებით მოქმედებები და ჩვეულებრივ წილადად გადაყვანა.", "exam_weight": 2, "prerequisites": ["fractions"], "aliases": ["ათწილადი"]},
+        {"id": "ratios", "name_ka": "შეფარდება", "summary_ka": "ორი სიდიდის შედარება გაყოფით; მთელის მოცემული შეფარდებით დაყოფა.", "exam_weight": 2, "prerequisites": ["fractions"], "aliases": ["ფარდობა"]},
+        {"id": "proportions", "name_ka": "პროპორცია", "summary_ka": "პირდაპირი და უკუპროპორციულობა, პროპორციის ძირითადი თვისება.", "exam_weight": 2, "prerequisites": ["ratios"], "aliases": ["პროპორციულობა", "ჯვარედინი გამრავლება"]},
+        {"id": "percentages", "name_ka": "პროცენტები", "summary_ka": "რიცხვის პროცენტი, რიცხვის პოვნა პროცენტით, ზრდა და კლება პროცენტებით.", "exam_weight": 3, "prerequisites": ["fractions", "decimals"], "formulas": ["percent-of-number"], "aliases": ["პროცენტი", "%", "ფასდაკლება"]},
+        {"id": "powers", "name_ka": "ხარისხი", "summary_ka": "ნატურალური, ნულოვანი და უარყოფითი მაჩვენებლის ხარისხი და მისი თვისებები.", "exam_weight": 3, "prerequisites": ["arithmetic"], "aliases": ["ხარისხის თვისებები", "მაჩვენებელი"]},
+        {"id": "roots", "name_ka": "ფესვები", "summary_ka": "კვადრატული და n-ური ხარისხის ფესვი, ფესვის თვისებები, მამრავლის გატანა ფესვიდან.", "exam_weight": 3, "prerequisites": ["powers"], "aliases": ["კვადრატული ფესვი", "√", "sqrt"]}
+      ]
+    },
+    {
+      "id": "algebra",
+      "name_ka": "ალგებრა",
+      "icon": "function",
+      "order": 2,
+      "topics": [
+        {"id": "algebraic-expressions", "name_ka": "ალგებრული გამოსახულებები", "summary_ka": "მსგავსი წევრების შეერთება, ფრჩხილების გახსნა, გამოსახულების მნიშვნელობის გამოთვლა.", "exam_weight": 2, "prerequisites": ["arithmetic", "powers"], "aliases": ["გამარტივება", "მრავალწევრი", "ერთწევრი"]},
+        {"id": "short-multiplication", "name_ka": "შემოკლებული გამრავლების ფორმულები", "summary_ka": "ჯამისა და სხვაობის კვადრატი, კვადრატების სხვაობა, კუბების ჯამი და სხვაობა.", "exam_weight": 3, "prerequisites": ["algebraic-expressions"], "aliases": ["ჯამის კვადრატი", "კვადრატების სხვაობა"]},
+        {"id": "factoring", "name_ka": "მამრავლებად დაშლა", "summary_ka": "საერთო მამრავლის გატანა, დაჯგუფება, შემოკლებული გამრავლების ფორმულების გამოყენება.", "exam_weight": 3, "prerequisites": ["short-multiplication"], "aliases": ["დაშლა მამრავლებად"]},
+        {"id": "rational-expressions", "name_ka": "რაციონალური გამოსახულებები", "summary_ka": "ალგებრული წილადების შეკვეცა და მათით მოქმედებები.", "exam_weight": 2, "prerequisites": ["factoring", "fractions"], "aliases": ["ალგებრული წილადი"]},
+        {"id": "linear-equations", "name_ka": "წრფივი განტოლებები", "summary_ka": "ax + b = 0 სახის განტოლებები და მათზე დაყვანადი განტოლებები.", "exam_weight": 3, "prerequisites": ["algebraic-expressions"], "aliases": ["პირველი ხარისხის განტოლება", "განტოლება"]},
+        {"id": "quadratic-equations", "name_ka": "კვადრატული განტოლებები", "summary_ka": "დისკრიმინანტი, ფესვების ფორმულა, ვიეტის თეორემა, არასრული კვადრატული განტოლებები.", "exam_weight": 3, "prerequisites": ["linear-equations", "roots", "factoring"], "formulas": ["quadratic-formula"], "aliases": ["დისკრიმინანტი", "ვიეტის თეორემა", "ax²+bx+c=0"]},
+        {"id": "rational-equations", "name_ka": "რაციონალური განტოლებები", "summary_ka": "განტოლებები, რომლებშიც უცნობი მნიშვნელშია; დასაშვები მნიშვნელობების შემოწმება.", "exam_weight": 2, "prerequisites": ["rational-expressions", "quadratic-equations"], "aliases": ["წილადური განტოლება"]},
+        {"id": "systems-of-equations", "name_ka": "განტოლებათა სისტემები", "summary_ka": "ჩასმისა და შეკრების ხერხები, ორუცნობიანი სისტემები.", "exam_weight": 3, "prerequisites": ["linear-equations"], "aliases": ["სისტემა", "ჩასმის ხერხი", "შეკრების ხერხი"]},
+        {"id": "inequalities", "name_ka": "უტოლობები", "summary_ka": "წრფივი და კვადრატული უტოლობები, ინტერვალების მეთოდი.", "exam_weight": 3, "prerequisites": ["linear-equations", "quadratic-equations"], "aliases": ["უტოლობა", "ინტერვალების მეთოდი"]},
+        {"id": "systems-of-inequalities", "name_ka": "უტოლობათა სისტემები", "summary_ka": "რამდენიმე უტოლობის ერთდროული ამოხსნა და ამონახსნების თანაკვეთა.", "exam_weight": 2, "prerequisites": ["inequalities"], "aliases": ["უტოლობების სისტემა"]},
+        {"id": "absolute-value", "name_ka": "მოდული", "summary_ka": "რიცხვის მოდულის განმარტება, მოდულიანი განტოლებები და უტოლობები.", "exam_weight": 2, "prerequisites": ["linear-equations", "inequalities"], "aliases": ["აბსოლუტური სიდიდე", "|x|"]},
+        {"id": "irrational-equations", "name_ka": "ირაციონალური განტოლებები", "summary_ka": "განტოლებები, რომლებშიც უცნობი ფესვის ქვეშაა; უცხო ფესვების შემოწმება.", "exam_weight": 1, "prerequisites": ["roots", "quadratic-equations"], "aliases": ["ფესვიანი განტოლება"]},
+        {"id": "exponential", "name_ka": "მაჩვენებლიანი განტოლებები და უტოლობები", "summary_ka": "განტოლებები, რომლებშიც უცნობი ხარისხის მაჩვენებელშია.", "exam_weight": 2, "prerequisites": ["powers", "linear-equations"], "aliases": ["მაჩვენებლიანი განტოლება", "მაჩვენებლიანი ფუნქცია"]},
+        {"id": "logarithms", "name_ka": "ლოგარითმები", "summary_ka": "ლოგარითმის განმარტება და თვისებები, ლოგარითმული განტოლებები.", "exam_weight": 2, "prerequisites": ["exponential"], "aliases": ["log", "ლოგარითმი", "ln", "lg"]}
+      ]
+    },
+    {
+      "id": "sequences",
+      "name_ka": "მიმდევრობები",
+      "icon": "list",
+      "order": 3,
+      "topics": [
+        {"id": "sequences-basics", "name_ka": "რიცხვითი მიმდევრობები", "summary_ka": "მიმდევრობის ზოგადი წევრი და მისი მოცემის ხერხები.", "exam_weight": 1, "prerequisites": ["algebraic-expressions"], "aliases": ["მიმდევრობა", "ზოგადი წევრი"]},
+        {"id": "arithmetic-progression", "name_ka": "არითმეტიკული პროგრესია", "summary_ka": "სხვაობა, n-ური წევრის ფორმულა, პირველი n წევრის ჯამი.", "exam_weight": 3, "prerequisites": ["sequences-basics", "linear-equations"], "formulas": ["arithmetic-progression-nth-term"], "aliases": ["პროგრესია", "a_n", "პროგრესიის სხვაობა"]},
+        {"id": "geometric-progression", "name_ka": "გეომეტრიული პროგრესია", "summary_ka": "მნიშვნელი, n-ური წევრის ფორმულა, ჯამი, უსასრულოდ კლებადი პროგრესია.", "exam_weight": 2, "prerequisites": ["sequences-basics", "powers"], "aliases": ["პროგრესიის მნიშვნელი", "b_n"]}
+      ]
+    },
+    {
+      "id": "functions",
+      "name_ka": "ფუნქციები",
+      "icon": "chart",
+      "order": 4,
+      "topics": [
+        {"id": "functions-basics", "name_ka": "ფუნქციის ცნება", "summary_ka": "განსაზღვრის არე, მნიშვნელობათა სიმრავლე, ფუნქციის მნიშვნელობის გამოთვლა.", "exam_weight": 2, "prerequisites": ["algebraic-expressions"], "aliases": ["ფუნქცია", "განსაზღვრის არე", "f(x)"]},
+        {"id": "linear-function", "name_ka": "წრფივი ფუნქცია", "summary_ka": "y = kx + b, საკუთხო კოეფიციენტის მნიშვნელობა, გრაფიკი.", "exam_weight": 3, "prerequisites": ["functions-basics", "linear-equations"], "aliases": ["y=kx+b", "წრფე"]},
+        {"id": "quadratic-function", "name_ka": "კვადრატული ფუნქცია", "summary_ka": "პარაბოლა, წვეროს კოორდინატები, ნულები, ზრდადობისა და კლებადობის შუალედები.", "exam_weight": 3, "prerequisites": ["linear-function", "quadratic-equations"], "aliases": ["პარაბოლა", "წვერო", "y=ax²+bx+c"]},
+        {"id": "function-graphs", "name_ka": "ფუნქციის გრაფიკი და თვისებები", "summary_ka": "გრაფიკის წაკითხვა, ზრდადობა, ექსტრემუმები, გრაფიკის გარდაქმნები.", "exam_weight": 3, "prerequisites": ["functions-basics"], "aliases": ["გრაფიკი", "ზრდადობა", "კლებადობა"]}
+      ]
+    },
+    {
+      "id": "geometry",
+      "name_ka": "პლანიმეტრია",
+      "icon": "triangle",
+      "order": 5,
+      "topics": [
+        {"id": "angles", "name_ka": "კუთხეები", "summary_ka": "კუთხის სახეები, მოსაზღვრე და ვერტიკალური კუთხეები.", "exam_weight": 2, "prerequisites": [], "aliases": ["კუთხე", "ვერტიკალური კუთხეები", "მოსაზღვრე კუთხეები"]},
+        {"id": "parallel-lines", "name_ka": "პარალელური წრფეები", "summary_ka": "მკვეთით მიღებული კუთხეები: შიგა ჯვარედინი, შესაბამისი და შიგა ცალმხრივი კუთხეები.", "exam_weight": 2, "prerequisites": ["angles"], "aliases": ["პარალელური", "მკვეთი", "ჯვარედინი კუთხეები"]},
+        {"id": "triangles", "name_ka": "სამკუთხედი", "summary_ka": "სამკუთხედის სახეები, კუთხეების ჯამი, სამკუთხედის უტოლობა, გარე კუთხე.", "exam_weight": 3, "prerequisites": ["angles", "parallel-lines"], "formulas": ["triangle-area"], "aliases": ["სამკუთხედის თვისებები", "ტოლფერდა", "ტოლგვერდა", "კუთხეების ჯამი"]},
+        {"id": "triangle-elements", "name_ka": "მედიანა, სიმაღლე, ბისექტრისა", "summary_ka": "სამკუთხედის მთავარი მონაკვეთები და მათი თვისებები.", "exam_weight": 3, "prerequisites": ["triangles"], "aliases": ["მედიანა", "სიმაღლე", "ბისექტრისა", "შუახაზი"]},
+        {"id": "pythagorean-theorem", "name_ka": "პითაგორას თეორემა", "summary_ka": "მართკუთხა სამკუთხედის გვერდებს შორის დამოკიდებულება და მისი გამოყენება.", "exam_weight": 3, "prerequisites": ["triangles", "roots"], "formulas": ["pythagorean-theorem"], "aliases": ["პითაგორა", "კათეტი", "ჰიპოტენუზა", "a²+b²=c²"]},
+        {"id": "congruent-triangles", "name_ka": "სამკუთხედების ტოლობა", "summary_ka": "სამკუთხედების ტოლობის ნიშნები და მათი გამოყენება.", "exam_weight": 2, "prerequisites": ["triangles"], "aliases": ["ტოლი სამკუთხედები", "ტოლობის ნიშნები"]},
+        {"id": "similar-triangles", "name_ka": "მსგავსი სამკუთხედები", "summary_ka": "მსგავსების ნიშნები, მსგავსების კოეფიციენტი, ფართობების შეფარდება.", "exam_weight": 3, "prerequisites": ["triangles", "proportions"], "aliases": ["მსგავსება", "მსგავსების კოეფიციენტი"]},
+        {"id": "perimeter-area", "name_ka": "პერიმეტრი და ფართობი", "summary_ka": "ბრტყელი ფიგურების პერიმეტრი და ფართობი, ფართობის თვისებები.", "exam_weight": 3, "prerequisites": ["triangles"], "formulas": ["triangle-area"], "aliases": ["პერიმეტრი", "ფართობი"]},
+        {"id": "quadrilaterals", "name_ka": "ოთხკუთხედები", "summary_ka": "ოთხკუთხედის კუთხეების ჯამი და ოთხკუთხედების კლასიფიკაცია.", "exam_weight": 2, "prerequisites": ["triangles"], "aliases": ["ოთხკუთხედი"]},
+        {"id": "rectangle-square", "name_ka": "მართკუთხედი და კვადრატი", "summary_ka": "თვისებები, დიაგონალები, პერიმეტრი და ფართობი.", "exam_weight": 2, "prerequisites": ["quadrilaterals", "pythagorean-theorem"], "aliases": ["მართკუთხედი", "კვადრატი"]},
+        {"id": "parallelogram-rhombus", "name_ka": "პარალელოგრამი და რომბი", "summary_ka": "თვისებები და ნიშნები, დიაგონალები, ფართობის ფორმულები.", "exam_weight": 3, "prerequisites": ["quadrilaterals", "parallel-lines"], "aliases": ["პარალელოგრამი", "რომბი"]},
+        {"id": "trapezoid", "name_ka": "ტრაპეცია", "summary_ka": "ფუძეები, შუახაზი, ტოლფერდა ტრაპეცია, ფართობი.", "exam_weight": 3, "prerequisites": ["quadrilaterals", "triangle-elements"], "aliases": ["ტრაპეციის შუახაზი", "ტოლფერდა ტრაპეცია"]},
+        {"id": "circle", "name_ka": "წრეწირი და წრე", "summary_ka": "რადიუსი, დიამეტრი, წრეწირის სიგრძე და წრის ფართობი.", "exam_weight": 3, "prerequisites": ["perimeter-area"], "formulas": ["circle-area"], "aliases": ["წრე", "წრეწირი", "რადიუსი", "დიამეტრი", "წრეწირის სიგრძე", "π"]},
+        {"id": "arcs-sectors", "name_ka": "რკალი და სექტორი", "summary_ka": "რკალის სიგრძე და სექტორის ფართობი გრადუსებში და რადიანებში.", "exam_weight": 2, "prerequisites": ["circle"], "aliases": ["რკალი", "სექტორი", "რკალის სიგრძე"]},
+        {"id": "chords-tangents", "name_ka": "ქორდა, მხები და ჩახაზული კუთხე", "summary_ka": "ქორდების და მხებების თვისებები, ცენტრალური და ჩახაზული კუთხეები.", "exam_weight": 3, "prerequisites": ["circle", "triangles"], "aliases": ["ქორდა", "მხები", "ჩახაზული კუთხე", "ცენტრალური კუთხე"]},
+        {"id": "inscribed-circumscribed", "name_ka": "ჩახაზული და შემოხაზული წრეწირები", "summary_ka": "სამკუთხედსა და ოთხკუთხედში ჩახაზული და მათზე შემოხაზული წრეწირები.", "exam_weight": 2, "prerequisites": ["chords-tangents", "triangle-elements"], "aliases": ["ჩახაზული წრეწირი", "შემოხაზული წრეწირი"]}
+      ]
+    },
+    {
+      "id": "solid-geometry",
+      "name_ka": "სტერეომეტრია",
+      "icon": "cube",
+      "order": 6,
+      "topics": [
+        {"id": "solids-basics", "name_ka": "სივრცითი ფიგურები", "summary_ka": "წრფეები და სიბრტყეები სივრცეში, მრავალწახნაგების ზოგადი ცნებები.", "exam_weight": 1, "prerequisites": ["perimeter-area"], "aliases": ["3D გეომეტრია", "მრავალწახნაგა", "გვერდითი ზედაპირი", "მოცულობა"]},
+        {"id": "prisms", "name_ka": "პრიზმა და მართკუთხა პარალელეპიპედი", "summary_ka": "ზედაპირის ფართობი და მოცულობა, კუბი.", "exam_weight": 3, "prerequisites": ["solids-basics", "rectangle-square"], "aliases": ["პრიზმა", "პარალელეპიპედი", "კუბი"]},
+        {"id": "pyramids", "name_ka": "პირამიდა", "summary_ka": "წესიერი პირამიდა, აპოთემა, ზედაპირის ფართობი და მოცულობა.", "exam_weight": 2, "prerequisites": ["prisms", "pythagorean-theorem"], "aliases": ["აპოთემა", "წესიერი პირამიდა"]},
+        {"id": "cylinders", "name_ka": "ცილინდრი", "summary_ka": "ცილინდრის ზედაპირის ფართობი და მოცულობა.", "exam_weight": 2, "prerequisites": ["solids-basics", "circle"], "aliases": ["ცილინდრი"]},
+        {"id": "cones", "name_ka": "კონუსი", "summary_ka": "მსახველი, კონუსის ზედაპირის ფართობი და მოცულობა.", "exam_weight": 2, "prerequisites": ["cylinders", "pythagorean-theorem"], "aliases": ["კონუსი", "მსახველი"]},
+        {"id": "spheres", "name_ka": "სფერო და ბირთვი", "summary_ka": "სფეროს ფართობი და ბირთვის მოცულობა.", "exam_weight": 2, "prerequisites": ["circle"], "aliases": ["სფერო", "ბირთვი"]}
+      ]
+    },
+    {
+      "id": "trigonometry",
+      "name_ka": "ტრიგონომეტრია",
+      "icon": "wave",
+      "order": 7,
+      "topics": [
+        {"id": "degrees-radians", "name_ka": "გრადუსი და რადიანი", "summary_ka": "კუთხის ზომის ერთეულები და მათი ერთმანეთში გადაყვანა.", "exam_weight": 2, "prerequisites": ["angles", "proportions"], "aliases": ["რადიანი", "გრადუსი", "π რადიანი"]},
+        {"id": "right-triangle-trig", "name_ka": "მართკუთხა სამკუთხედის ტრიგონომეტრია", "summary_ka": "მახვილი კუთხის სინუსი, კოსინუსი, ტანგენსი და კოტანგენსი.", "exam_weight": 3, "prerequisites": ["pythagorean-theorem", "fractions"], "aliases": ["სინუსი", "კოსინუსი", "ტანგენსი", "კოტანგენსი"]},
+        {"id": "trig-functions", "name_ka": "ტრიგონომეტრიული ფუნქციები", "summary_ka": "sin, cos, tg, ctg ერთეულოვან წრეწირზე, ნიშნები მეოთხედებში.", "exam_weight": 3, "prerequisites": ["right-triangle-trig", "degrees-radians"], "aliases": ["sin", "cos", "tg", "tan", "ctg", "cot", "ერთეულოვანი წრეწირი"]},
+        {"id": "trig-values", "name_ka": "ტრიგონომეტრიული მნიშვნელობები", "summary_ka": "0°, 30°, 45°, 60°, 90° კუთხეების მნიშვნელობები და მათი დამახსოვრება.", "exam_weight": 3, "prerequisites": ["right-triangle-trig"], "aliases": ["sin 30", "cos 60", "sin 45", "tg 45", "ცხრილი"]},
+        {"id": "trig-identities", "name_ka": "ძირითადი ტრიგონომეტრიული იგივეობები", "summary_ka": "sin²x + cos²x = 1, tg x · ctg x = 1 და მათგან მიღებული ფორმულები.", "exam_weight": 3, "prerequisites": ["trig-functions"], "formulas": ["trig-pythagorean-identity"], "aliases": ["იგივეობა", "sin²x+cos²x=1"]},
+        {"id": "reduction-formulas", "name_ka": "დაყვანის ფორმულები", "summary_ka": "180° ± α, 90° ± α სახის კუთხეების ფუნქციების დაყვანა მახვილ კუთხეზე.", "exam_weight": 2, "prerequisites": ["trig-functions"], "aliases": ["დაყვანის ფორმულა"]},
+        {"id": "addition-formulas", "name_ka": "ჯამისა და ორმაგი კუთხის ფორმულები", "summary_ka": "sin(α ± β), cos(α ± β), sin 2α, cos 2α.", "exam_weight": 2, "prerequisites": ["trig-identities"], "aliases": ["ორმაგი კუთხე", "sin 2x", "cos 2x"]},
+        {"id": "trig-equations", "name_ka": "ტრიგონომეტრიული განტოლებები", "summary_ka": "უმარტივესი ტრიგონომეტრიული განტოლებები და მათზე დაყვანადი განტოლებები.", "exam_weight": 2, "prerequisites": ["trig-values", "trig-identities"], "aliases": ["sin x = a", "arcsin"]},
+        {"id": "trig-inequalities", "name_ka": "ტრიგონომეტრიული უტოლობები", "summary_ka": "უმარტივესი ტრიგონომეტრიული უტოლობები ერთეულოვანი წრეწირით.", "exam_weight": 1, "prerequisites": ["trig-equations"], "aliases": ["sin x > a"]},
+        {"id": "law-of-sines", "name_ka": "სინუსების თეორემა", "summary_ka": "გვერდების შეფარდება მოპირდაპირე კუთხეების სინუსებთან; კავშირი შემოხაზულ წრეწირთან.", "exam_weight": 3, "prerequisites": ["trig-values", "triangles"], "aliases": ["a/sinA", "2R"]},
+        {"id": "law-of-cosines", "name_ka": "კოსინუსების თეორემა", "summary_ka": "სამკუთხედის გვერდის პოვნა ორი გვერდითა და მათ შორის კუთხით.", "exam_weight": 3, "prerequisites": ["trig-values", "pythagorean-theorem"], "aliases": ["c²=a²+b²-2ab cos C"]},
+        {"id": "trig-graphs", "name_ka": "ტრიგონომეტრიული ფუნქციების გრაფიკები", "summary_ka": "სინუსოიდა, პერიოდი, ამპლიტუდა, გრაფიკების წაკითხვა.", "exam_weight": 1, "prerequisites": ["trig-functions", "function-graphs"], "aliases": ["სინუსოიდა", "პერიოდი"]}
+      ]
+    },
+    {
+      "id": "coordinate-geometry",
+      "name_ka": "კოორდინატთა მეთოდი",
+      "icon": "grid",
+      "order": 8,
+      "topics": [
+        {"id": "cartesian-plane", "name_ka": "საკოორდინატო სიბრტყე", "summary_ka": "წერტილის კოორდინატები, მეოთხედები, ღერძები.", "exam_weight": 1, "prerequisites": ["arithmetic"], "aliases": ["კოორდინატები", "აბსცისა", "ორდინატა"]},
+        {"id": "distance-midpoint", "name_ka": "მანძილი და შუაწერტილი", "summary_ka": "ორ წერტილს შორის მანძილი და მონაკვეთის შუაწერტილის კოორდინატები.", "exam_weight": 3, "prerequisites": ["cartesian-plane", "pythagorean-theorem"], "aliases": ["მანძილი წერტილებს შორის", "შუაწერტილი"]},
+        {"id": "slope-line-equation", "name_ka": "წრფის განტოლება", "summary_ka": "საკუთხო კოეფიციენტი, ორ წერტილზე გამავალი წრფე, პარალელური და მართობული წრფეები.", "exam_weight": 3, "prerequisites": ["distance-midpoint", "linear-function"], "aliases": ["საკუთხო კოეფიციენტი", "slope", "წრფის განტოლება"]},
+        {"id": "circle-equation", "name_ka": "წრეწირის განტოლება", "summary_ka": "(x − a)² + (y − b)² = R² — ცენტრი და რადიუსი.", "exam_weight": 2, "prerequisites": ["distance-midpoint", "circle"], "aliases": ["წრეწირის განტოლება"]},
+        {"id": "vectors", "name_ka": "ვექტორები", "summary_ka": "ვექტორის კოორდინატები, სიგრძე, ვექტორების შეკრება და სკალარული ნამრავლი.", "exam_weight": 2, "prerequisites": ["distance-midpoint"], "aliases": ["ვექტორი", "სკალარული ნამრავლი"]},
+        {"id": "coordinate-problems", "name_ka": "ამოცანები კოორდინატებში", "summary_ka": "გეომეტრიული ამოცანების ამოხსნა კოორდინატთა მეთოდით.", "exam_weight": 2, "prerequisites": ["slope-line-equation", "circle-equation"], "aliases": ["კოორდინატთა მეთოდი"]}
+      ]
+    },
+    {
+      "id": "probability-statistics",
+      "name_ka": "ალბათობა და სტატისტიკა",
+      "icon": "dice",
+      "order": 9,
+      "topics": [
+        {"id": "combinatorics", "name_ka": "კომბინატორიკა", "summary_ka": "გამრავლების წესი, გადანაცვლება, წყობა და ჯუფთება.", "exam_weight": 2, "prerequisites": ["arithmetic"], "aliases": ["გადანაცვლება", "წყობა", "ჯუფთება", "კომბინაციები", "n!"]},
+        {"id": "probability", "name_ka": "ალბათობა", "summary_ka": "ხდომილების კლასიკური ალბათობა, საწინააღმდეგო ხდომილება.", "exam_weight": 3, "prerequisites": ["fractions", "combinatorics"], "aliases": ["ალბათობა", "ხდომილება", "კამათელი", "მონეტა"]},
+        {"id": "statistics", "name_ka": "სტატისტიკა", "summary_ka": "საშუალო არითმეტიკული, მედიანა, მოდა, გაბნევის დიაპაზონი, დიაგრამების წაკითხვა.", "exam_weight": 3, "prerequisites": ["fractions"], "aliases": ["საშუალო", "მედიანა", "მოდა", "დიაპაზონი", "დიაგრამა"]}
+      ]
+    },
+    {
+      "id": "word-problems",
+      "name_ka": "ტექსტური ამოცანები",
+      "icon": "book",
+      "order": 10,
+      "topics": [
+        {"id": "motion-problems", "name_ka": "მოძრაობის ამოცანები", "summary_ka": "მანძილი, სიჩქარე და დრო; შემხვედრი და ერთი მიმართულებით მოძრაობა.", "exam_weight": 2, "prerequisites": ["linear-equations"], "aliases": ["სიჩქარე", "მოძრაობა", "S=vt"]},
+        {"id": "work-problems", "name_ka": "ერთობლივი სამუშაოს ამოცანები", "summary_ka": "წარმადობა, სამუშაოს ერთობლივად შესრულების დრო.", "exam_weight": 2, "prerequisites": ["linear-equations", "fractions"], "aliases": ["სამუშაო", "წარმადობა", "მილები"]},
+        {"id": "mixture-percent-problems", "name_ka": "ნარევებისა და პროცენტების ამოცანები", "summary_ka": "ხსნარები, შენადნობები, ანაბრები და ფასის ცვლილება.", "exam_weight": 2, "prerequisites": ["percentages", "linear-equations"], "aliases": ["ხსნარი", "შენადნობი", "ანაბარი", "რთული პროცენტი"]}
+      ]
+    }
+  ]
+}

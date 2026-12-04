@@ -1,0 +1,174 @@
+{
+  "id": "trig-pythagorean-identity",
+  "name_ka": "ძირითადი ტრიგონომეტრიული იგივეობა",
+  "category": "trigonometry",
+  "topics": [
+    "trig-identities",
+    "right-triangle-trig"
+  ],
+  "latex": "\\sin^2\\alpha + \\cos^2\\alpha = 1",
+  "symbols": [
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "ნებისმიერი კუთხე"
+    },
+    {
+      "symbol_latex": "\\sin^2\\alpha",
+      "meaning_ka": "სინუსის კვადრატი, ანუ (sin α)²"
+    },
+    {
+      "symbol_latex": "\\cos^2\\alpha",
+      "meaning_ka": "კოსინუსის კვადრატი, ანუ (cos α)²"
+    }
+  ],
+  "when_to_use_ka": "როცა ცნობილია ერთი ფუნქცია (sin ან cos) და მეორე უნდა ვიპოვოთ, ან როცა გამოსახულება უნდა გავამარტივოთ. ფესვის ამოღებისას ნიშანი კუთხის მეოთხედით განისაზღვრება — ამიტომ ამოცანაში ყოველთვის მიაქციე ყურადღება, სად მდებარეობს კუთხე.",
+  "why_it_works_ka": "ერთეულოვან წრეწირზე (რადიუსი 1) α კუთხის შესაბამისი წერტილის კოორდინატებია (cos α; sin α). ამ წერტილიდან x ღერძზე მართობის დაშვებით მიიღება მართკუთხა სამკუთხედი კათეტებით |cos α| და |sin α| და ჰიპოტენუზით 1. პითაგორას თეორემით: cos²α + sin²α = 1² = 1.",
+  "examples": {
+    "simple": {
+      "statement_ka": "sin α = 3/5, α მახვილი კუთხეა. იპოვე cos α.",
+      "given": [
+        "\\sin\\alpha = \\frac{3}{5}",
+        "0^\\circ < \\alpha < 90^\\circ"
+      ],
+      "find": "\\cos\\alpha",
+      "why_this_formula_ka": "იგივეობა sin-სა და cos-ს აკავშირებს: ერთის ცოდნით მეორე გამოითვლება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "იგივეობიდან გამოვსახოთ cos²α:",
+          "latex": "\\cos^2\\alpha = 1 - \\sin^2\\alpha"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\cos^2\\alpha = 1 - \\frac{9}{25} = \\frac{16}{25}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "მახვილი კუთხის კოსინუსი დადებითია, ამიტომ ვიღებთ „+“ ნიშნით:",
+          "latex": "\\cos\\alpha = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}"
+        }
+      ],
+      "answer_latex": "\\cos\\alpha = \\frac{4}{5}",
+      "check": [
+        {
+          "expr": "sqrt(1-(3/5)^2)",
+          "equals": "4/5"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "cos α = 5/13, α მახვილი კუთხეა. იპოვე sin α და tg α.",
+      "given": [
+        "\\cos\\alpha = \\frac{5}{13}",
+        "0^\\circ < \\alpha < 90^\\circ"
+      ],
+      "find": "\\sin\\alpha,\\ \\operatorname{tg}\\alpha",
+      "why_this_formula_ka": "იგივეობით ვპოულობთ sin α-ს, ხოლო ტანგენსი sin-ისა და cos-ის შეფარდებაა: tg α = sin α / cos α.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გამოვთვალოთ sin²α:",
+          "latex": "\\sin^2\\alpha = 1 - \\frac{25}{169} = \\frac{144}{169}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "α მახვილია, sin α > 0:",
+          "latex": "\\sin\\alpha = \\frac{12}{13}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "ტანგენსი — შეფარდება. წილადების გაყოფისას 13-ები იკვეცება:",
+          "latex": "\\operatorname{tg}\\alpha = \\frac{12/13}{5/13} = \\frac{12}{5}"
+        }
+      ],
+      "answer_latex": "\\sin\\alpha = \\frac{12}{13},\\ \\operatorname{tg}\\alpha = \\frac{12}{5}",
+      "check": [
+        {
+          "expr": "sqrt(1-(5/13)^2)",
+          "equals": "12/13"
+        },
+        {
+          "expr": "(12/13)/(5/13)",
+          "equals": "12/5"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "sin α = −1/3 და 180° < α < 270°. იპოვე cos α.",
+      "given": [
+        "\\sin\\alpha = -\\frac{1}{3}",
+        "180^\\circ < \\alpha < 270^\\circ"
+      ],
+      "find": "\\cos\\alpha",
+      "why_this_formula_ka": "იგივეობა cos α-ს მოდულს გვაძლევს, ნიშანს კი კუთხის მეოთხედი განსაზღვრავს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გამოვთვალოთ cos²α. ყურადღება: (−1/3)² = 1/9 — კვადრატი დადებითია.",
+          "latex": "\\cos^2\\alpha = 1 - \\frac{1}{9} = \\frac{8}{9}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ავიღოთ ფესვი და გავამარტივოთ: √8 = √(4 · 2) = 2√2.",
+          "latex": "|\\cos\\alpha| = \\frac{\\sqrt{8}}{3} = \\frac{2\\sqrt{2}}{3}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "α III მეოთხედშია, სადაც კოსინუსი (x კოორდინატა) უარყოფითია:",
+          "latex": "\\cos\\alpha = -\\frac{2\\sqrt{2}}{3}"
+        }
+      ],
+      "answer_latex": "\\cos\\alpha = -\\frac{2\\sqrt{2}}{3}",
+      "check": [
+        {
+          "expr": "(-1/3)^2+(-2*sqrt(2)/3)^2",
+          "equals": "1"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\sin\\alpha + \\cos\\alpha = 1",
+      "explanation_ka": "ერთს უდრის კვადრატების ჯამი და არა თავად ფუნქციების ჯამი. მაგ. 45°-ზე sin + cos = √2 ≈ 1,41."
+    },
+    {
+      "explanation_ka": "ფესვის ამოღების შემდეგ ნიშნის დავიწყება. II, III და IV მეოთხედებში ზოგი ფუნქცია უარყოფითია — ნიშანი ყოველთვის კუთხის მდებარეობით შეამოწმე."
+    },
+    {
+      "wrong_latex": "\\sin^2\\alpha = \\sin(\\alpha^2)",
+      "explanation_ka": "sin²α ნიშნავს (sin α)²-ს — სინუსის მნიშვნელობა აგვყავს კვადრატში და არა კუთხე."
+    }
+  ],
+  "related": [
+    "pythagorean-theorem",
+    "tan-cot-identities",
+    "double-angle",
+    "trig-values"
+  ],
+  "aliases": [
+    "sin^2+cos^2=1",
+    "sin²x+cos²x=1",
+    "ტრიგონომეტრიული იგივეობა",
+    "ძირითადი იგივეობა",
+    "sin cos"
+  ],
+  "review": {
+    "prompt_ka": "დაასრულე ძირითადი ტრიგონომეტრიული იგივეობა:",
+    "prompt_latex": "\\sin^2\\alpha + \\cos^2\\alpha = \\;?",
+    "answer_latex": "1"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sin(x)^2 + cos(x)^2",
+      "rhs": "1",
+      "vars": {
+        "x": [
+          -7,
+          7
+        ]
+      }
+    }
+  ]
+}

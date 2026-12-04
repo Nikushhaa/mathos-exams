@@ -1,0 +1,185 @@
+{
+  "id": "geometric-progression-nth-term",
+  "name_ka": "გეომეტრიული პროგრესიის n-ური წევრი",
+  "category": "sequences",
+  "topics": [
+    "geometric-progression"
+  ],
+  "latex": "b_n = b_1\\cdot q^{\\,n - 1}",
+  "symbols": [
+    {
+      "symbol_latex": "b_n",
+      "meaning_ka": "n-ური წევრი"
+    },
+    {
+      "symbol_latex": "b_1",
+      "meaning_ka": "პირველი წევრი (≠ 0)"
+    },
+    {
+      "symbol_latex": "q",
+      "meaning_ka": "მნიშვნელი — რაზე მრავლდება ყოველი წევრი: q = b₂ : b₁ (≠ 0)"
+    },
+    {
+      "symbol_latex": "n",
+      "meaning_ka": "წევრის ნომერი"
+    }
+  ],
+  "when_to_use_ka": "როცა ყოველი შემდეგი წევრი წინაზე ერთსა და იმავე რიცხვზე გამრავლებით მიიღება (გაორმაგება, განახევრება, ყოველწლიური ზრდა). ორი ცნობილი წევრით q-ს და b₁-ს ვპოულობთ.",
+  "why_it_works_ka": "b₁-დან b₂-მდე ერთხელ ვამრავლებთ q-ზე, b₃-მდე — ორჯერ, b₄-მდე — სამჯერ. n-ურ წევრამდე q-ზე გამრავლება n − 1-ჯერ ხდება, ანუ ვამრავლებთ qⁿ⁻¹-ზე.",
+  "examples": {
+    "simple": {
+      "statement_ka": "b₁ = 3, q = 2. იპოვე b₅.",
+      "given": [
+        "b_1 = 3",
+        "q = 2",
+        "n = 5"
+      ],
+      "find": "b_5",
+      "why_this_formula_ka": "ცნობილია პირველი წევრი და მნიშვნელი — ფორმულა პირდაპირ გვაძლევს ნებისმიერ წევრს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "b_5 = 3\\cdot 2^{4}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "3\\cdot 16 = 48"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "შემოწმება",
+          "latex": "3, 6, 12, 24, 48 ✓"
+        }
+      ],
+      "answer_latex": "b_5 = 48",
+      "check": [
+        {
+          "expr": "3*2^4",
+          "equals": "48"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "b₁ = 81, q = 1/3. იპოვე b₅.",
+      "given": [
+        "b_1 = 81",
+        "q = \\frac{1}{3}",
+        "n = 5"
+      ],
+      "find": "b_5",
+      "why_this_formula_ka": "q < 1 — კლებადი პროგრესიაა, ფორმულა იგივეა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "b_5 = 81\\cdot\\left(\\frac{1}{3}\\right)^4 = \\frac{81}{81}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "პასუხი:",
+          "latex": "b_5 = 1"
+        }
+      ],
+      "answer_latex": "b_5 = 1",
+      "check": [
+        {
+          "expr": "81*(1/3)^4",
+          "equals": "1"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "გეომეტრიულ პროგრესიაში b₂ = 6, b₅ = 48. იპოვე b₇.",
+      "given": [
+        "b_2 = 6",
+        "b_5 = 48"
+      ],
+      "find": "b_7",
+      "why_this_formula_ka": "ორი წევრის ფარდობაში b₁ იკვეცება და რჩება მხოლოდ q-ს ხარისხი.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავწეროთ ფორმულით და გავყოთ:",
+          "latex": "\\frac{b_5}{b_2} = \\frac{b_1 q^4}{b_1 q} = q^3 = \\frac{48}{6} = 8"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "q³ = 8:",
+          "latex": "q = 2"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "b₁:",
+          "latex": "b_1 = \\frac{b_2}{q} = 3"
+        },
+        {
+          "title_ka": "ნაბიჯი 4",
+          "text_ka": "b₇:",
+          "latex": "b_7 = 3\\cdot 2^6 = 192"
+        }
+      ],
+      "answer_latex": "b_7 = 192",
+      "check": [
+        {
+          "expr": "6/2*2^6",
+          "equals": "192"
+        },
+        {
+          "expr": "3*2^4",
+          "equals": "48"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "b_n = b_1\\cdot q^{n}",
+      "explanation_ka": "მაჩვენებელში n − 1-ის ნაცვლად n."
+    },
+    {
+      "wrong_latex": "b_n = b_1 + (n - 1)q",
+      "explanation_ka": "არითმეტიკულის ფორმულის გამოყენება — გეომეტრიულში ვამრავლებთ, არა ვუმატებთ."
+    },
+    {
+      "explanation_ka": "q-ს ნიშნის დაკარგვა: q⁴ = 16-დან q შეიძლება იყოს 2 ან −2."
+    }
+  ],
+  "related": [
+    "geometric-progression-sum",
+    "compound-interest",
+    "arithmetic-progression-nth-term"
+  ],
+  "aliases": [
+    "გეომეტრიული პროგრესია",
+    "b_n",
+    "პროგრესიის მნიშვნელი",
+    "q^(n-1)"
+  ],
+  "review": {
+    "prompt_ka": "გეომეტრიული პროგრესიის n-ური წევრის ფორმულა:",
+    "prompt_latex": "b_n = \\;?",
+    "answer_latex": "b_1\\cdot q^{n-1}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "b*q^(n-1)*q",
+      "rhs": "b*q^n",
+      "vars": {
+        "b": [
+          -9,
+          9
+        ],
+        "q": [
+          0.5,
+          3
+        ],
+        "n": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

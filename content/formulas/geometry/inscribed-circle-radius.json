@@ -1,0 +1,165 @@
+{
+  "id": "inscribed-circle-radius",
+  "name_ka": "ჩახაზული წრეწირის რადიუსი",
+  "category": "geometry",
+  "topics": [
+    "inscribed-circumscribed"
+  ],
+  "latex": "r = \\frac{S}{p}, \\qquad \\text{მართკუთხა სამკუთხედში: } r = \\frac{a + b - c}{2}",
+  "symbols": [
+    {
+      "symbol_latex": "r",
+      "meaning_ka": "ჩახაზული წრეწირის რადიუსი"
+    },
+    {
+      "symbol_latex": "S",
+      "meaning_ka": "სამკუთხედის ფართობი"
+    },
+    {
+      "symbol_latex": "p",
+      "meaning_ka": "ნახევარპერიმეტრი"
+    },
+    {
+      "symbol_latex": "a,\\ b,\\ c",
+      "meaning_ka": "კათეტები და ჰიპოტენუზა"
+    }
+  ],
+  "when_to_use_ka": "როცა ამოცანაში სამკუთხედში ჩახაზული წრეწირია. ჩახაზული წრეწირის ცენტრი ბისექტრისების გადაკვეთის წერტილია.",
+  "why_it_works_ka": "ცენტრი სამივე წვეროსთან შევაერთოთ — სამკუთხედი იყოფა სამ სამკუთხედად, რომელთა ფუძეები a, b, c-ა და სიმაღლე ყველას r (რადიუსი გვერდის მართობულია შეხების წერტილში). S = ½ar + ½br + ½cr = r · p, ამიტომ r = S/p.",
+  "examples": {
+    "simple": {
+      "statement_ka": "იპოვე 3, 4, 5 გვერდებიანი სამკუთხედის ჩახაზული წრეწირის რადიუსი.",
+      "given": [
+        "3, 4, 5"
+      ],
+      "find": "r",
+      "why_this_formula_ka": "ფართობი და ნახევარპერიმეტრი ადვილად გამოითვლება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "მართკუთხაა (9 + 16 = 25):",
+          "latex": "S = \\frac{3\\cdot 4}{2} = 6,\\quad p = 6"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "რადიუსი:",
+          "latex": "r = \\frac{6}{6} = 1"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "შემოწმება",
+          "latex": "(a + b − c)/2 = (3 + 4 − 5)/2 = 1 ✓"
+        }
+      ],
+      "answer_latex": "r = 1",
+      "check": [
+        {
+          "expr": "6/6",
+          "equals": "1"
+        },
+        {
+          "expr": "(3+4-5)/2",
+          "equals": "1"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "იპოვე 13, 14, 15 გვერდებიანი სამკუთხედის ჩახაზული წრეწირის რადიუსი.",
+      "given": [
+        "13, 14, 15"
+      ],
+      "find": "r",
+      "why_this_formula_ka": "ფართობი ჰერონით, შემდეგ r = S/p.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ნახევარპერიმეტრი და ფართობი (ჰერონი):",
+          "latex": "p = 21,\\quad S = \\sqrt{21\\cdot 8\\cdot 7\\cdot 6} = 84"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "რადიუსი:",
+          "latex": "r = \\frac{84}{21} = 4"
+        }
+      ],
+      "answer_latex": "r = 4",
+      "check": [
+        {
+          "expr": "sqrt(21*8*7*6)/21",
+          "equals": "4"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "იპოვე ტოლგვერდა სამკუთხედში ჩახაზული წრეწირის რადიუსი, თუ გვერდია 6.",
+      "given": [
+        "a = 6"
+      ],
+      "find": "r",
+      "why_this_formula_ka": "ტოლგვერდა სამკუთხედის ფართობი ცნობილი ფორმულით, შემდეგ r = S/p.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფართობი:",
+          "latex": "S = \\frac{\\sqrt{3}}{4}\\cdot 36 = 9\\sqrt{3}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ნახევარპერიმეტრი:",
+          "latex": "p = 9"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "რადიუსი:",
+          "latex": "r = \\frac{9\\sqrt{3}}{9} = \\sqrt{3}"
+        }
+      ],
+      "answer_latex": "r = \\sqrt{3}",
+      "check": [
+        {
+          "expr": "sqrt(3)/4*36/9",
+          "equals": "sqrt(3)"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "r = \\frac{S}{P}",
+      "explanation_ka": "მთელ პერიმეტრზე გაყოფა — საჭიროა ნახევარპერიმეტრი p."
+    },
+    {
+      "explanation_ka": "ჩახაზული და შემოხაზული წრეწირის აღრევა: ჩახაზული გვერდებს ეხება, შემოხაზული წვეროებზე გადის."
+    }
+  ],
+  "related": [
+    "circumscribed-circle-radius",
+    "heron-formula"
+  ],
+  "aliases": [
+    "ჩახაზული წრეწირი",
+    "ჩახაზული წრეწირის რადიუსი",
+    "r=S/p"
+  ],
+  "review": {
+    "prompt_ka": "ჩახაზული წრეწირის რადიუსი:",
+    "prompt_latex": "r = \\;?",
+    "answer_latex": "\\frac{S}{p}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "(x*y/2)/((x+y+sqrt(x^2+y^2))/2)",
+      "rhs": "(x+y-sqrt(x^2+y^2))/2",
+      "vars": {
+        "x": [
+          1,
+          10
+        ],
+        "y": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

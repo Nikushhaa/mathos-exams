@@ -1,0 +1,166 @@
+{
+  "id": "angle-bisector-theorem",
+  "name_ka": "ბისექტრისის თვისება",
+  "category": "geometry",
+  "topics": [
+    "triangle-elements"
+  ],
+  "latex": "\\frac{BL}{LC} = \\frac{AB}{AC}",
+  "symbols": [
+    {
+      "symbol_latex": "AL",
+      "meaning_ka": "A კუთხის ბისექტრისა (L ∈ BC)"
+    },
+    {
+      "symbol_latex": "BL,\\ LC",
+      "meaning_ka": "მონაკვეთები, რომლებადაც ბისექტრისა BC გვერდს ყოფს"
+    },
+    {
+      "symbol_latex": "AB,\\ AC",
+      "meaning_ka": "მოსაზღვრე გვერდები"
+    }
+  ],
+  "when_to_use_ka": "როცა ამოცანაში სამკუთხედის კუთხის ბისექტრისაა და მოპირდაპირე გვერდის ნაწილები გვჭირდება. ბისექტრისა მოპირდაპირე გვერდს ყოფს მოსაზღვრე გვერდების პროპორციულ ნაწილებად.",
+  "why_it_works_ka": "ABL და ACL სამკუთხედებს A წვეროდან საერთო სიმაღლე აქვთ BC-ზე, ამიტომ მათი ფართობების შეფარდება BL : LC-ა. მეორე მხრივ, ფართობები ½ · AB · AL · sin(A/2) და ½ · AC · AL · sin(A/2)-ია (ბისექტრისა კუთხეს შუაზე ყოფს) — მათი შეფარდება AB : AC-ა. ორივე შეფარდება ერთიდაიგივეა.",
+  "examples": {
+    "simple": {
+      "statement_ka": "AB = 6, AC = 9, BC = 10. AL ბისექტრისაა. იპოვე BL და LC.",
+      "given": [
+        "AB = 6",
+        "AC = 9",
+        "BC = 10"
+      ],
+      "find": "BL,\\ LC",
+      "why_this_formula_ka": "ბისექტრისა BC-ს 6 : 9 შეფარდებით ყოფს — ეს „შეფარდებით დაყოფის“ ამოცანაა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "შეფარდება:",
+          "latex": "BL : LC = 6 : 9 = 2 : 3"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ერთი წილი:",
+          "latex": "10 : (2 + 3) = 2"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "ნაწილები:",
+          "latex": "BL = 4,\\quad LC = 6"
+        }
+      ],
+      "answer_latex": "BL = 4,\\ LC = 6",
+      "check": [
+        {
+          "expr": "10*6/15",
+          "equals": "4"
+        },
+        {
+          "expr": "10*9/15",
+          "equals": "6"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "BL = 3, LC = 5, AB = 6. იპოვე AC.",
+      "given": [
+        "BL = 3",
+        "LC = 5",
+        "AB = 6"
+      ],
+      "find": "AC",
+      "why_this_formula_ka": "პროპორციაში ერთი წევრია უცნობი.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "თვისებით:",
+          "latex": "\\frac{3}{5} = \\frac{6}{AC}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჯვარედინი გამრავლება:",
+          "latex": "3\\cdot AC = 30 \\;\\Rightarrow\\; AC = 10"
+        }
+      ],
+      "answer_latex": "AC = 10",
+      "check": [
+        {
+          "expr": "6*5/3",
+          "equals": "10"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "AB = 5, AC = 3, BC = 7. იპოვე BL, სადაც AL ბისექტრისაა.",
+      "given": [
+        "AB = 5",
+        "AC = 3",
+        "BC = 7"
+      ],
+      "find": "BL",
+      "why_this_formula_ka": "პასუხი წილადია — მაგრამ წესი იგივეა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "შეფარდება:",
+          "latex": "BL : LC = 5 : 3"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "BL:",
+          "latex": "BL = 7\\cdot\\frac{5}{8} = \\frac{35}{8}"
+        }
+      ],
+      "answer_latex": "BL = \\frac{35}{8}",
+      "check": [
+        {
+          "expr": "7*5/8",
+          "equals": "35/8"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\frac{BL}{LC} = \\frac{AC}{AB}",
+      "explanation_ka": "გვერდების აღრევა: BL ეკუთვნის AB-ს მხარეს — უფრო დიდ გვერდთან მეტი ნაწილია."
+    },
+    {
+      "explanation_ka": "ბისექტრისის მედიანად მიჩნევა: ბისექტრისა გვერდს შუაზე მხოლოდ ტოლფერდა სამკუთხედის ფუძეზე ყოფს."
+    }
+  ],
+  "related": [
+    "ratio-division",
+    "triangle-midline"
+  ],
+  "aliases": [
+    "ბისექტრისა",
+    "ბისექტრისის თვისება",
+    "BL/LC=AB/AC"
+  ],
+  "review": {
+    "prompt_ka": "ბისექტრისის თვისება:",
+    "prompt_latex": "\\frac{BL}{LC} = \\;?",
+    "answer_latex": "\\frac{AB}{AC}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "((b*c + c*b*cos(t))/(b+c))*sin(t/2) - ((c*b*sin(t))/(b+c))*cos(t/2)",
+      "rhs": "0",
+      "vars": {
+        "b": [
+          1,
+          10
+        ],
+        "c": [
+          1,
+          10
+        ],
+        "t": [
+          0.2,
+          3
+        ]
+      }
+    }
+  ]
+}

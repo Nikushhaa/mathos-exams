@@ -1,0 +1,151 @@
+{
+  "id": "double-angle",
+  "name_ka": "ორმაგი კუთხის ფორმულები",
+  "category": "trigonometry",
+  "topics": [
+    "addition-formulas"
+  ],
+  "latex": "\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha, \\qquad \\cos 2\\alpha = \\cos^2\\alpha - \\sin^2\\alpha = 1 - 2\\sin^2\\alpha = 2\\cos^2\\alpha - 1",
+  "symbols": [
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "ნებისმიერი კუთხე"
+    },
+    {
+      "symbol_latex": "2\\alpha",
+      "meaning_ka": "ორმაგი კუთხე"
+    }
+  ],
+  "when_to_use_ka": "როცა გამოსახულებაში ერთდროულად α და 2α გვხვდება, sin α cos α ნამრავლის გასამარტივებლად, ხარისხის დასაწევად (cos²α = (1 + cos 2α)/2) და განტოლებებში.",
+  "why_it_works_ka": "ჯამის ფორმულებში ჩავსვათ β = α: sin(α + α) = sin α cos α + cos α sin α = 2 sin α cos α; cos(α + α) = cos α cos α − sin α sin α = cos²α − sin²α. დანარჩენი ორი ფორმა მიიღება sin²α + cos²α = 1-ის ჩასმით.",
+  "examples": {
+    "simple": {
+      "statement_ka": "გამოთვალე: 2 sin 15° cos 15°",
+      "given": [
+        "2\\sin 15^\\circ\\cos 15^\\circ"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "ეს ზუსტად sin 2α-ს მარჯვენა მხარეა α = 15°-ით.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "2\\sin 15^\\circ\\cos 15^\\circ = \\sin 30^\\circ = \\frac{1}{2}"
+        }
+      ],
+      "answer_latex": "\\frac{1}{2}",
+      "check": [
+        {
+          "expr": "2*sin(pi/12)*cos(pi/12)",
+          "equals": "1/2"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "sin α = 3/5, α მახვილია. იპოვე sin 2α.",
+      "given": [
+        "\\sin\\alpha = \\frac{3}{5}"
+      ],
+      "find": "\\sin 2\\alpha",
+      "why_this_formula_ka": "ფორმულას cos α სჭირდება — ის ძირითადი იგივეობით გამოითვლება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "cos α:",
+          "latex": "\\cos\\alpha = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ფორმულით:",
+          "latex": "\\sin 2\\alpha = 2\\cdot\\frac{3}{5}\\cdot\\frac{4}{5} = \\frac{24}{25}"
+        }
+      ],
+      "answer_latex": "\\frac{24}{25}",
+      "check": [
+        {
+          "expr": "sin(2*asin(3/5))",
+          "equals": "24/25"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "cos α = 1/3. იპოვე cos 2α.",
+      "given": [
+        "\\cos\\alpha = \\frac{1}{3}"
+      ],
+      "find": "\\cos 2\\alpha",
+      "why_this_formula_ka": "მხოლოდ cos α ვიცით — ვიყენებთ ფორმას 2cos²α − 1.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\cos 2\\alpha = 2\\cdot\\frac{1}{9} - 1 = -\\frac{7}{9}"
+        }
+      ],
+      "answer_latex": "-\\frac{7}{9}",
+      "check": [
+        {
+          "expr": "cos(2*acos(1/3))",
+          "equals": "-7/9"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\sin 2\\alpha = 2\\sin\\alpha",
+      "explanation_ka": "კოსინუსის დავიწყება: sin 2α = 2 sin α cos α."
+    },
+    {
+      "wrong_latex": "\\cos 2\\alpha = 2\\cos\\alpha",
+      "explanation_ka": "cos 2α ≠ 2 cos α; მაგ. α = 60°: cos 120° = −½, ხოლო 2 cos 60° = 1."
+    }
+  ],
+  "related": [
+    "addition-formulas",
+    "trig-pythagorean-identity"
+  ],
+  "aliases": [
+    "ორმაგი კუთხე",
+    "sin 2x",
+    "cos 2x",
+    "sin2a=2sinacosa"
+  ],
+  "review": {
+    "prompt_ka": "ორმაგი კუთხის სინუსი:",
+    "prompt_latex": "\\sin 2\\alpha = \\;?",
+    "answer_latex": "2\\sin\\alpha\\cos\\alpha"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sin(2*x)",
+      "rhs": "2*sin(x)*cos(x)",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "cos(2*x)",
+      "rhs": "1-2*sin(x)^2",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "cos(2*x)",
+      "rhs": "2*cos(x)^2-1",
+      "vars": {
+        "x": [
+          -3,
+          3
+        ]
+      }
+    }
+  ]
+}

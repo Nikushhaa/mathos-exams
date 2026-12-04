@@ -1,0 +1,159 @@
+{
+  "id": "parallel-perpendicular-lines",
+  "name_ka": "პარალელური და მართობული წრფეები",
+  "category": "coordinate-geometry",
+  "topics": [
+    "slope-line-equation",
+    "linear-function"
+  ],
+  "latex": "y = k_1x + b_1,\\ y = k_2x + b_2: \\qquad \\parallel\\ \\Leftrightarrow\\ k_1 = k_2\\ (b_1 \\ne b_2), \\qquad \\perp\\ \\Leftrightarrow\\ k_1\\cdot k_2 = -1",
+  "symbols": [
+    {
+      "symbol_latex": "k_1,\\ k_2",
+      "meaning_ka": "წრფეების საკუთხო კოეფიციენტები"
+    },
+    {
+      "symbol_latex": "b_1,\\ b_2",
+      "meaning_ka": "y ღერძის გადაკვეთები"
+    }
+  ],
+  "when_to_use_ka": "მოცემული წრფის პარალელური ან მართობული წრფის განტოლების შესადგენად და მართი კუთხის შესამოწმებლად კოორდინატებში.",
+  "why_it_works_ka": "საკუთხო კოეფიციენტი წრფის დახრილობაა; ერთნაირი დახრილობის განსხვავებული წრფეები არასოდეს იკვეთება. მართობულობისთვის: წრფის მიმართულების ვექტორია (1; k). ორი ვექტორი მართობულია, თუ სკალარული ნამრავლი 0-ია: 1 · 1 + k₁k₂ = 0, ანუ k₁k₂ = −1.",
+  "examples": {
+    "simple": {
+      "statement_ka": "შეადგინე y = 3x − 1-ის პარალელური წრფე, რომელიც (0; 4)-ზე გადის.",
+      "given": [
+        "y = 3x - 1",
+        "(0; 4)"
+      ],
+      "find": "y = kx + b",
+      "why_this_formula_ka": "პარალელურს იგივე k აქვს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "k = 3, (0; 4)-დან b = 4:",
+          "latex": "y = 3x + 4"
+        }
+      ],
+      "answer_latex": "y = 3x + 4",
+      "check": [
+        {
+          "expr": "3*0+4",
+          "equals": "4"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "შეადგინე y = 2x + 1-ის მართობული წრფე, რომელიც (2; 3)-ზე გადის.",
+      "given": [
+        "y = 2x + 1",
+        "(2; 3)"
+      ],
+      "find": "y = kx + b",
+      "why_this_formula_ka": "მართობულის k = −1/k₁.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "საკუთხო კოეფიციენტი:",
+          "latex": "k = -\\frac{1}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ (2; 3):",
+          "latex": "3 = -\\frac{1}{2}\\cdot 2 + b \\;\\Rightarrow\\; b = 4"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "განტოლება:",
+          "latex": "y = -\\frac{1}{2}x + 4"
+        }
+      ],
+      "answer_latex": "y = -\\frac{1}{2}x + 4",
+      "check": [
+        {
+          "expr": "-1/2*2+4",
+          "equals": "3"
+        },
+        {
+          "expr": "2*(-1/2)",
+          "equals": "-1"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "შეამოწმე, მართკუთხაა თუ არა O(0; 0), A(4; 2), B(1; −2) სამკუთხედი.",
+      "given": [
+        "O(0; 0)",
+        "A(4; 2)",
+        "B(1; -2)"
+      ],
+      "find": "\\angle O",
+      "why_this_formula_ka": "თუ ორი გვერდის საკუთხო კოეფიციენტების ნამრავლი −1-ია, მათ შორის კუთხე მართია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "OA და OB-ის საკუთხო კოეფიციენტები:",
+          "latex": "k_{OA} = \\frac{2}{4} = \\frac{1}{2},\\qquad k_{OB} = \\frac{-2}{1} = -2"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ნამრავლი:",
+          "latex": "\\frac{1}{2}\\cdot(-2) = -1 \\;\\Rightarrow\\; OA \\perp OB"
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "პითაგორით: OA² + OB² = 20 + 5 = 25 = AB² ✓",
+          "latex": null
+        }
+      ],
+      "answer_latex": "\\text{დიახ, } \\angle O = 90^\\circ",
+      "check": [
+        {
+          "expr": "(1/2)*(-2)",
+          "equals": "-1"
+        },
+        {
+          "expr": "20+5",
+          "equals": "(4-1)^2+(2+2)^2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "k_2 = -k_1",
+      "explanation_ka": "მართობულისთვის მხოლოდ ნიშნის შეცვლა არ კმარა — საჭიროა შებრუნებაც: k₂ = −1/k₁."
+    },
+    {
+      "wrong_latex": "k_2 = \\frac{1}{k_1}",
+      "explanation_ka": "ნიშნის დავიწყება: ნამრავლი −1 უნდა იყოს."
+    }
+  ],
+  "related": [
+    "linear-function",
+    "vectors"
+  ],
+  "aliases": [
+    "პარალელური წრფეები",
+    "მართობული წრფეები",
+    "k1k2=-1",
+    "k1=k2"
+  ],
+  "review": {
+    "prompt_ka": "რა პირობით არის y = k₁x + b₁ და y = k₂x + b₂ მართობული?",
+    "prompt_latex": "\\perp \\Leftrightarrow \\;?",
+    "answer_latex": "k_1\\cdot k_2 = -1"
+  },
+  "formula_checks": [
+    {
+      "lhs": "1*1 + k*(-1/k)",
+      "rhs": "0",
+      "vars": {
+        "k": [
+          0.2,
+          9
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "tan-cot-identities",
+  "name_ka": "ტანგენსი და კოტანგენსი სინუსითა და კოსინუსით",
+  "category": "trigonometry",
+  "topics": [
+    "trig-identities",
+    "trig-functions"
+  ],
+  "latex": "\\operatorname{tg}\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha},\\quad \\operatorname{ctg}\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha},\\quad \\operatorname{tg}\\alpha\\cdot\\operatorname{ctg}\\alpha = 1,\\quad 1 + \\operatorname{tg}^2\\alpha = \\frac{1}{\\cos^2\\alpha}",
+  "symbols": [
+    {
+      "symbol_latex": "\\operatorname{tg}\\alpha",
+      "meaning_ka": "ტანგენსი (cos α ≠ 0)"
+    },
+    {
+      "symbol_latex": "\\operatorname{ctg}\\alpha",
+      "meaning_ka": "კოტანგენსი (sin α ≠ 0)"
+    }
+  ],
+  "when_to_use_ka": "როცა ცნობილია ერთი ფუნქცია და დანარჩენები უნდა ვიპოვოთ; გამოსახულებების გასამარტივებლად; ერთგვაროვანი გამოსახულებების (sin და cos ერთნაირი ხარისხით) tg-ზე დასაყვანად.",
+  "why_it_works_ka": "განმარტებით tg α = sin α / cos α და ctg α = cos α / sin α — მათი ნამრავლი 1-ია. ძირითადი იგივეობა sin²α + cos²α = 1 გავყოთ cos²α-ზე: tg²α + 1 = 1/cos²α.",
+  "examples": {
+    "simple": {
+      "statement_ka": "sin α = 3/5, cos α = 4/5. იპოვე tg α და ctg α.",
+      "given": [
+        "\\sin\\alpha = \\frac{3}{5}",
+        "\\cos\\alpha = \\frac{4}{5}"
+      ],
+      "find": "\\operatorname{tg}\\alpha,\\ \\operatorname{ctg}\\alpha",
+      "why_this_formula_ka": "ორივე ფუნქცია sin-ისა და cos-ის შეფარდებაა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ტანგენსი:",
+          "latex": "\\operatorname{tg}\\alpha = \\frac{3/5}{4/5} = \\frac{3}{4}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "კოტანგენსი:",
+          "latex": "\\operatorname{ctg}\\alpha = \\frac{1}{\\operatorname{tg}\\alpha} = \\frac{4}{3}"
+        }
+      ],
+      "answer_latex": "\\frac{3}{4},\\ \\frac{4}{3}",
+      "check": [
+        {
+          "expr": "(3/5)/(4/5)",
+          "equals": "3/4"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "tg α = 2, α მახვილი კუთხეა. იპოვე cos α და sin α.",
+      "given": [
+        "\\operatorname{tg}\\alpha = 2",
+        "0^\\circ < \\alpha < 90^\\circ"
+      ],
+      "find": "\\cos\\alpha,\\ \\sin\\alpha",
+      "why_this_formula_ka": "1 + tg²α = 1/cos²α გვაძლევს cos α-ს, შემდეგ sin α = tg α · cos α.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "cos²α:",
+          "latex": "\\cos^2\\alpha = \\frac{1}{1 + 4} = \\frac{1}{5}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "მახვილი კუთხე — cos > 0:",
+          "latex": "\\cos\\alpha = \\frac{1}{\\sqrt{5}} = \\frac{\\sqrt{5}}{5}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "sin α:",
+          "latex": "\\sin\\alpha = 2\\cdot\\frac{\\sqrt{5}}{5} = \\frac{2\\sqrt{5}}{5}"
+        }
+      ],
+      "answer_latex": "\\cos\\alpha = \\frac{\\sqrt{5}}{5},\\ \\sin\\alpha = \\frac{2\\sqrt{5}}{5}",
+      "check": [
+        {
+          "expr": "cos(atan(2))",
+          "equals": "sqrt(5)/5"
+        },
+        {
+          "expr": "sin(atan(2))",
+          "equals": "2*sqrt(5)/5"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "tg α = 3. გამოთვალე (sin α + cos α)/(sin α − cos α).",
+      "given": [
+        "\\operatorname{tg}\\alpha = 3"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "მრიცხველი და მნიშვნელი ერთგვაროვანია — cos α-ზე გაყოფით მხოლოდ tg α რჩება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "მრიცხველი და მნიშვნელი გავყოთ cos α-ზე:",
+          "latex": "\\frac{\\operatorname{tg}\\alpha + 1}{\\operatorname{tg}\\alpha - 1}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\frac{3 + 1}{3 - 1} = 2"
+        }
+      ],
+      "answer_latex": "2",
+      "check": [
+        {
+          "expr": "(sin(atan(3))+cos(atan(3)))/(sin(atan(3))-cos(atan(3)))",
+          "equals": "2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\operatorname{tg}\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}",
+      "explanation_ka": "ეს კოტანგენსია; ტანგენსი = sin/cos."
+    },
+    {
+      "wrong_latex": "1 + \\operatorname{tg}^2\\alpha = \\frac{1}{\\sin^2\\alpha}",
+      "explanation_ka": "მარჯვნივ cos² დგას (1 + ctg² = 1/sin²)."
+    }
+  ],
+  "related": [
+    "trig-pythagorean-identity",
+    "right-triangle-trig"
+  ],
+  "aliases": [
+    "ტანგენსი",
+    "კოტანგენსი",
+    "tg=sin/cos",
+    "tg·ctg=1",
+    "1+tg^2"
+  ],
+  "review": {
+    "prompt_ka": "ტანგენსი სინუსითა და კოსინუსით:",
+    "prompt_latex": "\\operatorname{tg}\\alpha = \\;?",
+    "answer_latex": "\\frac{\\sin\\alpha}{\\cos\\alpha}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "1+tan(x)^2",
+      "rhs": "1/cos(x)^2",
+      "vars": {
+        "x": [
+          -1.4,
+          1.4
+        ]
+      }
+    },
+    {
+      "lhs": "tan(x)*cot(x)",
+      "rhs": "1",
+      "vars": {
+        "x": [
+          0.1,
+          1.4
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "parallelogram-area",
+  "name_ka": "პარალელოგრამის ფართობი",
+  "category": "geometry",
+  "topics": [
+    "parallelogram-rhombus",
+    "perimeter-area"
+  ],
+  "latex": "S = a\\cdot h_a = a b\\sin\\alpha",
+  "symbols": [
+    {
+      "symbol_latex": "a",
+      "meaning_ka": "გვერდი"
+    },
+    {
+      "symbol_latex": "h_a",
+      "meaning_ka": "ამ გვერდზე დაშვებული სიმაღლე"
+    },
+    {
+      "symbol_latex": "b",
+      "meaning_ka": "მოსაზღვრე გვერდი"
+    },
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "a-სა და b-ს შორის კუთხე"
+    }
+  ],
+  "when_to_use_ka": "პარალელოგრამის (და მისი კერძო შემთხვევების — რომბის, მართკუთხედის) ფართობისთვის. ერთი ფორმულა სიმაღლით, მეორე — ორი გვერდითა და კუთხით.",
+  "why_it_works_ka": "პარალელოგრამის ერთ მხარეს მოვაჭრათ მართკუთხა სამკუთხედი (სიმაღლის გასწვრივ) და გადავიტანოთ მეორე მხარეს — მიიღება მართკუთხედი გვერდებით a და h. ამიტომ S = a · h. სიმაღლე კი b-ს მოპირდაპირე კათეტია: h = b sin α.",
+  "examples": {
+    "simple": {
+      "statement_ka": "პარალელოგრამის გვერდი 10-ია, მასზე დაშვებული სიმაღლე — 4. იპოვე ფართობი.",
+      "given": [
+        "a = 10",
+        "h_a = 4"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "ცნობილია გვერდი და მასზე დაშვებული სიმაღლე.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S = 10\\cdot 4 = 40"
+        }
+      ],
+      "answer_latex": "S = 40",
+      "check": [
+        {
+          "expr": "10*4",
+          "equals": "40"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "პარალელოგრამის გვერდებია 6 და 8, მათ შორის კუთხე — 30°. იპოვე ფართობი.",
+      "given": [
+        "a = 6",
+        "b = 8",
+        "\\alpha = 30^\\circ"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "სიმაღლე უცნობია, მაგრამ ცნობილია ორი გვერდი და კუთხე.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ (sin 30° = ½):",
+          "latex": "S = 6\\cdot 8\\cdot\\frac{1}{2} = 24"
+        }
+      ],
+      "answer_latex": "S = 24",
+      "check": [
+        {
+          "expr": "6*8*sin(pi/6)",
+          "equals": "24"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "პარალელოგრამის ფართობია 48, გვერდები 8 და 12. იპოვე მისი სიმაღლეები.",
+      "given": [
+        "S = 48",
+        "a = 8",
+        "b = 12"
+      ],
+      "find": "h_a,\\ h_b",
+      "why_this_formula_ka": "პარალელოგრამს ორი სიმაღლე აქვს — თითო ყოველ გვერდზე; ორივე S = გვერდი · სიმაღლე-დან გამოითვლება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "8-ზე დაშვებული:",
+          "latex": "h_a = \\frac{48}{8} = 6"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "12-ზე დაშვებული:",
+          "latex": "h_b = \\frac{48}{12} = 4"
+        }
+      ],
+      "answer_latex": "h_a = 6,\\ h_b = 4",
+      "check": [
+        {
+          "expr": "48/8",
+          "equals": "6"
+        },
+        {
+          "expr": "48/12",
+          "equals": "4"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "S = ab",
+      "explanation_ka": "მოსაზღვრე გვერდების ნამრავლი ფართობია მხოლოდ მართკუთხედში; საერთოდ კი S = ab sin α."
+    },
+    {
+      "explanation_ka": "გვერდისა და სხვა გვერდზე დაშვებული სიმაღლის გადამრავლება."
+    }
+  ],
+  "related": [
+    "triangle-area-sine",
+    "rhombus-area",
+    "rectangle-square"
+  ],
+  "aliases": [
+    "პარალელოგრამი",
+    "პარალელოგრამის ფართობი",
+    "S=ah",
+    "ab sin"
+  ],
+  "review": {
+    "prompt_ka": "რას უდრის პარალელოგრამის ფართობი ორი გვერდითა და კუთხით?",
+    "prompt_latex": "S = \\;?",
+    "answer_latex": "ab\\sin\\alpha"
+  },
+  "formula_checks": [
+    {
+      "lhs": "a*b*sin(t)",
+      "rhs": "abs(a*b*sin(t) + (a+b*cos(t))*b*sin(t) - b*cos(t)*b*sin(t))/2",
+      "vars": {
+        "a": [
+          1,
+          10
+        ],
+        "b": [
+          1,
+          10
+        ],
+        "t": [
+          0.1,
+          3
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "right-triangle-trig",
+  "name_ka": "მახვილი კუთხის ტრიგონომეტრიული ფუნქციები",
+  "category": "trigonometry",
+  "topics": [
+    "right-triangle-trig"
+  ],
+  "latex": "\\sin\\alpha = \\frac{a}{c},\\quad \\cos\\alpha = \\frac{b}{c},\\quad \\operatorname{tg}\\alpha = \\frac{a}{b},\\quad \\operatorname{ctg}\\alpha = \\frac{b}{a}",
+  "symbols": [
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "მართკუთხა სამკუთხედის მახვილი კუთხე"
+    },
+    {
+      "symbol_latex": "a",
+      "meaning_ka": "α-ს მოპირდაპირე კათეტი"
+    },
+    {
+      "symbol_latex": "b",
+      "meaning_ka": "α-ს მიმდებარე კათეტი"
+    },
+    {
+      "symbol_latex": "c",
+      "meaning_ka": "ჰიპოტენუზა"
+    }
+  ],
+  "when_to_use_ka": "მართკუთხა სამკუთხედში, როცა ცნობილია კუთხე და ერთი გვერდი (ან ორი გვერდი და კუთხე უნდა ვიპოვოთ): სიმაღლის, მანძილის, დახრილობის ამოცანებში.",
+  "why_it_works_ka": "ყველა მართკუთხა სამკუთხედი ერთი და იმავე α კუთხით ერთმანეთის მსგავსია, ამიტომ გვერდების შეფარდებები მხოლოდ α-ზეა დამოკიდებული — მათ სახელები დაარქვეს: sin, cos, tg, ctg. მაგ. α = 30°-ზე მოპირდაპირე კათეტი ყოველთვის ჰიპოტენუზის ნახევარია.",
+  "examples": {
+    "simple": {
+      "statement_ka": "მართკუთხა სამკუთხედის კათეტებია 3 და 4, ჰიპოტენუზა — 5. α მოპირდაპირეა 3-ის. იპოვე sin α, cos α, tg α.",
+      "given": [
+        "a = 3",
+        "b = 4",
+        "c = 5"
+      ],
+      "find": "\\sin\\alpha,\\ \\cos\\alpha,\\ \\operatorname{tg}\\alpha",
+      "why_this_formula_ka": "სამივე გვერდი ცნობილია — განმარტებები პირდაპირ გვაძლევს შეფარდებებს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "სინუსი — მოპირდაპირე/ჰიპოტენუზა:",
+          "latex": "\\sin\\alpha = \\frac{3}{5}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "კოსინუსი — მიმდებარე/ჰიპოტენუზა:",
+          "latex": "\\cos\\alpha = \\frac{4}{5}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "ტანგენსი — მოპირდაპირე/მიმდებარე:",
+          "latex": "\\operatorname{tg}\\alpha = \\frac{3}{4}"
+        }
+      ],
+      "answer_latex": "\\frac{3}{5},\\ \\frac{4}{5},\\ \\frac{3}{4}",
+      "check": [
+        {
+          "expr": "sin(atan(3/4))",
+          "equals": "3/5"
+        },
+        {
+          "expr": "cos(atan(3/4))",
+          "equals": "4/5"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "ჰიპოტენუზა 10-ია, ერთ-ერთი კუთხე — 30°. იპოვე კათეტები.",
+      "given": [
+        "c = 10",
+        "\\alpha = 30^\\circ"
+      ],
+      "find": "a,\\ b",
+      "why_this_formula_ka": "ჰიპოტენუზა და კუთხე ცნობილია: მოპირდაპირე კათეტი sin-ით, მიმდებარე — cos-ით.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "მოპირდაპირე:",
+          "latex": "a = c\\sin 30^\\circ = 10\\cdot\\frac{1}{2} = 5"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "მიმდებარე:",
+          "latex": "b = c\\cos 30^\\circ = 10\\cdot\\frac{\\sqrt{3}}{2} = 5\\sqrt{3}"
+        }
+      ],
+      "answer_latex": "a = 5,\\ b = 5\\sqrt{3}",
+      "check": [
+        {
+          "expr": "10*sin(pi/6)",
+          "equals": "5"
+        },
+        {
+          "expr": "10*cos(pi/6)",
+          "equals": "5*sqrt(3)"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "კოშკის ძირიდან 20 მ-ში მდგომი ხედავს კოშკის წვეროს 60°-იანი კუთხით. იპოვე კოშკის სიმაღლე.",
+      "given": [
+        "b = 20",
+        "\\alpha = 60^\\circ"
+      ],
+      "find": "h",
+      "why_this_formula_ka": "კოშკი, მიწა და მზერის ხაზი მართკუთხა სამკუთხედია: სიმაღლე მოპირდაპირე კათეტია, მანძილი — მიმდებარე. მათ tg აკავშირებს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ტანგენსით:",
+          "latex": "\\operatorname{tg} 60^\\circ = \\frac{h}{20}"
+        },
+        {
+          "title_ka": "გამოვსახოთ:",
+          "text_ka": "h = 20\\cdot\\sqrt{3} = 20\\sqrt{3} \\approx 34{,}6\\ \\text{მ}",
+          "latex": null
+        }
+      ],
+      "answer_latex": "h = 20\\sqrt{3}\\ \\text{მ}",
+      "check": [
+        {
+          "expr": "20*tan(pi/3)",
+          "equals": "20*sqrt(3)"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\sin\\alpha = \\frac{b}{c}",
+      "explanation_ka": "მოპირდაპირისა და მიმდებარე კათეტის აღრევა. მოპირდაპირე კათეტი კუთხეს „არ ეხება“."
+    },
+    {
+      "explanation_ka": "ჰიპოტენუზის ტანგენსში ჩასმა: tg = კათეტი/კათეტი."
+    }
+  ],
+  "related": [
+    "trig-values",
+    "pythagorean-theorem",
+    "trig-pythagorean-identity"
+  ],
+  "aliases": [
+    "სინუსი",
+    "კოსინუსი",
+    "ტანგენსი",
+    "კოტანგენსი",
+    "მოპირდაპირე კათეტი",
+    "მიმდებარე კათეტი",
+    "sin=a/c"
+  ],
+  "review": {
+    "prompt_ka": "მახვილი კუთხის სინუსი მართკუთხა სამკუთხედში:",
+    "prompt_latex": "\\sin\\alpha = \\;?",
+    "answer_latex": "\\frac{\\text{მოპირდაპირე კათეტი}}{\\text{ჰიპოტენუზა}}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "(x/sqrt(x^2+y^2))^2 + (y/sqrt(x^2+y^2))^2",
+      "rhs": "1",
+      "vars": {
+        "x": [
+          1,
+          10
+        ],
+        "y": [
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "lhs": "sin(atan(x/y))",
+      "rhs": "x/sqrt(x^2+y^2)",
+      "vars": {
+        "x": [
+          1,
+          10
+        ],
+        "y": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

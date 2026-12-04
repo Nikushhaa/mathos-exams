@@ -1,0 +1,174 @@
+{
+  "id": "chord-intersection",
+  "name_ka": "გადამკვეთი ქორდების თვისება",
+  "category": "geometry",
+  "topics": [
+    "chords-tangents",
+    "circle"
+  ],
+  "latex": "AE\\cdot EB = CE\\cdot ED",
+  "symbols": [
+    {
+      "symbol_latex": "AB,\\ CD",
+      "meaning_ka": "ქორდები, რომლებიც E წერტილში იკვეთება"
+    },
+    {
+      "symbol_latex": "AE,\\ EB,\\ CE,\\ ED",
+      "meaning_ka": "ქორდების ნაწილები"
+    }
+  ],
+  "when_to_use_ka": "როცა წრეწირის შიგნით ორი ქორდა იკვეთება და ნაწილებიდან ერთი უცნობია. თუ E ცენტრიდან d-თი არის დაშორებული, ნამრავლი R² − d²-ის ტოლია.",
+  "why_it_works_ka": "შევაერთოთ A და C, ასევე B და D. AEC და DEB სამკუთხედებში ვერტიკალური კუთხეები E-სთან ტოლია, ხოლო ∠A = ∠D, რადგან ორივე ჩახაზულია და ერთსა და იმავე CB რკალს ეყრდნობა. სამკუთხედები მსგავსია, ამიტომ AE/DE = CE/BE, ანუ AE · EB = CE · ED.",
+  "examples": {
+    "simple": {
+      "statement_ka": "AE = 4, EB = 6, CE = 3. იპოვე ED.",
+      "given": [
+        "AE = 4",
+        "EB = 6",
+        "CE = 3"
+      ],
+      "find": "ED",
+      "why_this_formula_ka": "ქორდების ნაწილებიდან ერთი უცნობია — თვისება პირდაპირ გვაძლევს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "4\\cdot 6 = 3\\cdot ED"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "ED = \\frac{24}{3} = 8"
+        }
+      ],
+      "answer_latex": "ED = 8",
+      "check": [
+        {
+          "expr": "4*6/3",
+          "equals": "8"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "AB = 12 ქორდა CD ქორდას კვეთს E წერტილში; CE = 4, ED = 8. იპოვე AE და EB.",
+      "given": [
+        "AB = 12",
+        "CE = 4",
+        "ED = 8"
+      ],
+      "find": "AE,\\ EB",
+      "why_this_formula_ka": "AE და EB უცნობია, მაგრამ მათი ჯამი ცნობილია — თვისება გვაძლევს კვადრატულ განტოლებას.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ვთქვათ AE = x, EB = 12 − x:",
+          "latex": "x(12 - x) = 4\\cdot 8 = 32"
+        },
+        {
+          "title_ka": "კვადრატული განტოლება:",
+          "text_ka": "x^2 - 12x + 32 = 0 \\;\\Rightarrow\\; x = 4\\ \\text{ან}\\ x = 8",
+          "latex": null
+        }
+      ],
+      "answer_latex": "4\\ \\text{და}\\ 8",
+      "check": [
+        {
+          "expr": "4*(12-4)",
+          "equals": "32"
+        },
+        {
+          "expr": "8*(12-8)",
+          "equals": "32"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "R = 10 რადიუსიან წრეში ცენტრიდან 6-ით დაშორებულ წერტილზე გადის ქორდა, რომელიც ცენტრისა და ამ წერტილის შემაერთებელი მონაკვეთის მართობულია. იპოვე ქორდის სიგრძე.",
+      "given": [
+        "R = 10",
+        "OE = 6",
+        "AB \\perp OE"
+      ],
+      "find": "AB",
+      "why_this_formula_ka": "E-ზე გამავალი დიამეტრი ქორდაა ნაწილებით R − d და R + d; ჩვენი ქორდა კი E-ში შუაზე იყოფა (ცენტრიდან დაშვებული მართობი ქორდას შუაზე ყოფს).",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "დიამეტრის ნაწილები:",
+          "latex": "(10 - 6)(10 + 6) = 64"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ქორდის ნახევარი x:",
+          "latex": "x\\cdot x = 64 \\;\\Rightarrow\\; x = 8"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "ქორდა:",
+          "latex": "AB = 16"
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "პითაგორით: √(10² − 6²) = 8 ✓",
+          "latex": null
+        }
+      ],
+      "answer_latex": "AB = 16",
+      "check": [
+        {
+          "expr": "2*sqrt((10-6)*(10+6))",
+          "equals": "16"
+        },
+        {
+          "expr": "sqrt(10^2-6^2)",
+          "equals": "8"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "AE + EB = CE + ED",
+      "explanation_ka": "ჯამები ტოლი არ არის — ტოლია ნამრავლები."
+    },
+    {
+      "wrong_latex": "AE\\cdot CE = EB\\cdot ED",
+      "explanation_ka": "ერთ ნამრავლში ერთი ქორდის ორივე ნაწილი უნდა იყოს."
+    }
+  ],
+  "related": [
+    "inscribed-angle",
+    "similar-triangles"
+  ],
+  "aliases": [
+    "ქორდა",
+    "ქორდების თვისება",
+    "გადამკვეთი ქორდები",
+    "AE·EB=CE·ED"
+  ],
+  "review": {
+    "prompt_ka": "გადამკვეთი ქორდების თვისება:",
+    "prompt_latex": "AE\\cdot EB = \\;?",
+    "answer_latex": "CE\\cdot ED"
+  },
+  "formula_checks": [
+    {
+      "lhs": "abs(((-2*d*cos(t)+sqrt(4*d^2*cos(t)^2-4*(d^2-R^2)))/2)*((-2*d*cos(t)-sqrt(4*d^2*cos(t)^2-4*(d^2-R^2)))/2))",
+      "rhs": "R^2-d^2",
+      "vars": {
+        "R": [
+          5,
+          10
+        ],
+        "d": [
+          0,
+          4
+        ],
+        "t": [
+          0,
+          3
+        ]
+      }
+    }
+  ]
+}

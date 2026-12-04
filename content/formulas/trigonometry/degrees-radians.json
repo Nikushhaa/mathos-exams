@@ -1,0 +1,139 @@
+{
+  "id": "degrees-radians",
+  "name_ka": "გრადუსი და რადიანი",
+  "category": "trigonometry",
+  "topics": [
+    "degrees-radians"
+  ],
+  "latex": "\\varphi_{\\text{რად}} = \\frac{\\pi}{180^\\circ}\\cdot\\alpha^\\circ, \\qquad \\alpha^\\circ = \\frac{180^\\circ}{\\pi}\\cdot\\varphi_{\\text{რად}}",
+  "symbols": [
+    {
+      "symbol_latex": "\\alpha^\\circ",
+      "meaning_ka": "კუთხე გრადუსებში"
+    },
+    {
+      "symbol_latex": "\\varphi_{\\text{რად}}",
+      "meaning_ka": "იგივე კუთხე რადიანებში"
+    },
+    {
+      "symbol_latex": "\\pi",
+      "meaning_ka": "π რადიანი = 180°"
+    }
+  ],
+  "when_to_use_ka": "ტრიგონომეტრიულ განტოლებებში (პასუხები რადიანებშია), რკალის სიგრძის ფორმულაში l = Rφ და ერთეულებს შორის გადაყვანისას.",
+  "why_it_works_ka": "1 რადიანი არის ცენტრალური კუთხე, რომლის რკალი რადიუსის ტოლია. მთელი წრეწირის სიგრძე 2πR-ია, ანუ მასში 2π რადიუსი „ეტევა“ — სრული კუთხე 2π რადიანია, ხოლო 360°-იც. ამიტომ π რადიანი = 180°, და გადაყვანა უბრალო პროპორციაა.",
+  "examples": {
+    "simple": {
+      "statement_ka": "გადაიყვანე 60° რადიანებში.",
+      "given": [
+        "\\alpha = 60^\\circ"
+      ],
+      "find": "\\varphi",
+      "why_this_formula_ka": "გრადუსი → რადიანი: ვამრავლებთ π/180-ზე.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\varphi = \\frac{\\pi}{180}\\cdot 60 = \\frac{\\pi}{3}"
+        }
+      ],
+      "answer_latex": "\\frac{\\pi}{3}",
+      "check": [
+        {
+          "expr": "60*pi/180",
+          "equals": "pi/3"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "გადაიყვანე 3π/4 გრადუსებში.",
+      "given": [
+        "\\varphi = \\frac{3\\pi}{4}"
+      ],
+      "find": "\\alpha",
+      "why_this_formula_ka": "რადიანი → გრადუსი: π-ს ვცვლით 180°-ით.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "\\alpha = \\frac{3\\cdot 180^\\circ}{4} = 135^\\circ"
+        }
+      ],
+      "answer_latex": "135^\\circ",
+      "check": [
+        {
+          "expr": "3*180/4",
+          "equals": "135"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "იპოვე წესიერი ექვსკუთხედის შიგა კუთხე რადიანებში.",
+      "given": [
+        "n = 6"
+      ],
+      "find": "\\varphi",
+      "why_this_formula_ka": "ჯერ გრადუსებში ვითვლით (მრავალკუთხედის ფორმულით), შემდეგ გადაგვყავს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გრადუსებში:",
+          "latex": "\\frac{(6 - 2)\\cdot 180^\\circ}{6} = 120^\\circ"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "რადიანებში:",
+          "latex": "\\frac{\\pi}{180}\\cdot 120 = \\frac{2\\pi}{3}"
+        }
+      ],
+      "answer_latex": "\\frac{2\\pi}{3}",
+      "check": [
+        {
+          "expr": "120*pi/180",
+          "equals": "2*pi/3"
+        },
+        {
+          "expr": "(6-2)*180/6",
+          "equals": "120"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "60^\\circ = 60\\pi",
+      "explanation_ka": "180-ზე გაყოფის დავიწყება."
+    },
+    {
+      "wrong_latex": "\\pi = 3{,}14^\\circ",
+      "explanation_ka": "π რადიანი 180°-ია; 3,14 მხოლოდ π რიცხვის მიახლოებაა."
+    }
+  ],
+  "related": [
+    "arc-length",
+    "trig-values"
+  ],
+  "aliases": [
+    "რადიანი",
+    "გრადუსი",
+    "რადიანებში გადაყვანა",
+    "pi/180"
+  ],
+  "review": {
+    "prompt_ka": "რამდენი რადიანია 180°?",
+    "prompt_latex": "180^\\circ = \\;?",
+    "answer_latex": "\\pi"
+  },
+  "formula_checks": [
+    {
+      "lhs": "a*pi/180*180/pi",
+      "rhs": "a",
+      "vars": {
+        "a": [
+          -360,
+          360
+        ]
+      }
+    }
+  ]
+}

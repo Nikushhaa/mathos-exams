@@ -1,0 +1,151 @@
+{
+  "id": "cylinder",
+  "name_ka": "ცილინდრი",
+  "category": "solid-geometry",
+  "topics": [
+    "cylinders"
+  ],
+  "latex": "V = \\pi r^2 h, \\qquad S_{\\text{გვ}} = 2\\pi r h, \\qquad S_{\\text{სრ}} = 2\\pi r(r + h)",
+  "symbols": [
+    {
+      "symbol_latex": "r",
+      "meaning_ka": "ფუძის რადიუსი"
+    },
+    {
+      "symbol_latex": "h",
+      "meaning_ka": "სიმაღლე"
+    },
+    {
+      "symbol_latex": "S_{\\text{გვ}},\\ S_{\\text{სრ}}",
+      "meaning_ka": "გვერდითი და სრული ზედაპირი"
+    }
+  ],
+  "when_to_use_ka": "ცილინდრული სხეულების (მილი, ქილა, სვეტი) მოცულობისა და ზედაპირის ამოცანებში.",
+  "why_it_works_ka": "ცილინდრი „მრგვალფუძიანი პრიზმაა“: V = ფუძის ფართობი · სიმაღლე = πr²h. გვერდითი ზედაპირი იშლება მართკუთხედად, რომლის ერთი გვერდი ფუძის წრეწირის სიგრძეა (2πr), მეორე — h. სრულს ემატება ორი წრე (2πr²).",
+  "examples": {
+    "simple": {
+      "statement_ka": "r = 3, h = 5. იპოვე მოცულობა და გვერდითი ზედაპირი.",
+      "given": [
+        "r = 3",
+        "h = 5"
+      ],
+      "find": "V,\\ S_{\\text{გვ}}",
+      "why_this_formula_ka": "რადიუსი და სიმაღლე ცნობილია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "მოცულობა:",
+          "latex": "V = \\pi\\cdot 9\\cdot 5 = 45\\pi"
+        },
+        {
+          "title_ka": "გვერდითი ზედაპირი:",
+          "text_ka": "S_{\\text{გვ}} = 2\\pi\\cdot 3\\cdot 5 = 30\\pi",
+          "latex": null
+        }
+      ],
+      "answer_latex": "V = 45\\pi,\\ S_{\\text{გვ}} = 30\\pi",
+      "check": [
+        {
+          "expr": "pi*9*5",
+          "equals": "45*pi"
+        },
+        {
+          "expr": "2*pi*3*5",
+          "equals": "30*pi"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "r = 2, h = 8. იპოვე სრული ზედაპირი.",
+      "given": [
+        "r = 2",
+        "h = 8"
+      ],
+      "find": "S_{\\text{სრ}}",
+      "why_this_formula_ka": "სრული ზედაპირი = გვერდითი + ორი ფუძე.",
+      "steps": [
+        {
+          "title_ka": "ჩავსვათ:",
+          "text_ka": "S_{\\text{სრ}} = 2\\pi\\cdot 2\\cdot(2 + 8) = 40\\pi",
+          "latex": null
+        }
+      ],
+      "answer_latex": "S_{\\text{სრ}} = 40\\pi",
+      "check": [
+        {
+          "expr": "2*pi*2*(2+8)",
+          "equals": "40*pi"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "ცილინდრის მოცულობაა 72π, სიმაღლე — 8. იპოვე გვერდითი ზედაპირი.",
+      "given": [
+        "V = 72\\pi",
+        "h = 8"
+      ],
+      "find": "S_{\\text{გვ}}",
+      "why_this_formula_ka": "ჯერ მოცულობიდან რადიუსს ვპოულობთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "რადიუსი:",
+          "latex": "\\pi r^2\\cdot 8 = 72\\pi \\;\\Rightarrow\\; r^2 = 9 \\;\\Rightarrow\\; r = 3"
+        },
+        {
+          "title_ka": "გვერდითი ზედაპირი:",
+          "text_ka": "S_{\\text{გვ}} = 2\\pi\\cdot 3\\cdot 8 = 48\\pi",
+          "latex": null
+        }
+      ],
+      "answer_latex": "S_{\\text{გვ}} = 48\\pi",
+      "check": [
+        {
+          "expr": "2*pi*sqrt(72/8)*8",
+          "equals": "48*pi"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "V = 2\\pi r h",
+      "explanation_ka": "მოცულობისა და გვერდითი ზედაპირის აღრევა."
+    },
+    {
+      "explanation_ka": "დიამეტრის რადიუსად ჩასმა."
+    }
+  ],
+  "related": [
+    "cone",
+    "circle-area",
+    "prism-volume"
+  ],
+  "aliases": [
+    "ცილინდრი",
+    "ცილინდრის მოცულობა",
+    "πr²h",
+    "ცილინდრის ზედაპირი"
+  ],
+  "review": {
+    "prompt_ka": "ცილინდრის მოცულობა:",
+    "prompt_latex": "V = \\;?",
+    "answer_latex": "\\pi r^2 h"
+  },
+  "formula_checks": [
+    {
+      "lhs": "2*pi*r*h + 2*pi*r^2",
+      "rhs": "2*pi*r*(r+h)",
+      "vars": {
+        "r": [
+          1,
+          10
+        ],
+        "h": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

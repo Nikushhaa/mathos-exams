@@ -1,0 +1,160 @@
+{
+  "id": "vectors",
+  "name_ka": "ვექტორის სიგრძე და სკალარული ნამრავლი",
+  "category": "coordinate-geometry",
+  "topics": [
+    "vectors"
+  ],
+  "latex": "|\\vec{a}| = \\sqrt{x^2 + y^2}, \\qquad \\vec{a}\\cdot\\vec{b} = x_1x_2 + y_1y_2 = |\\vec{a}||\\vec{b}|\\cos\\varphi",
+  "symbols": [
+    {
+      "symbol_latex": "\\vec{a}(x; y)",
+      "meaning_ka": "ვექტორის კოორდინატები (ბოლოს მინუს დასაწყისი)"
+    },
+    {
+      "symbol_latex": "\\varphi",
+      "meaning_ka": "კუთხე ვექტორებს შორის"
+    },
+    {
+      "symbol_latex": "\\vec{a}\\cdot\\vec{b}",
+      "meaning_ka": "სკალარული ნამრავლი — რიცხვი"
+    }
+  ],
+  "when_to_use_ka": "ვექტორების სიგრძის, მათ შორის კუთხისა და მართობულობის ამოცანებში (a · b = 0 ⇔ a ⊥ b). ვექტორების შეკრება ხდება კოორდინატ-კოორდინატ.",
+  "why_it_works_ka": "სიგრძე: ვექტორი მართკუთხა სამკუთხედის ჰიპოტენუზაა კათეტებით |x| და |y|. სკალარული ნამრავლი: კოსინუსების თეორემით |a − b|² = |a|² + |b|² − 2|a||b| cos φ; კოორდინატებში გახსნით მარცხენა მხარე იძლევა |a|² + |b|² − 2(x₁x₂ + y₁y₂). შედარებით x₁x₂ + y₁y₂ = |a||b| cos φ.",
+  "examples": {
+    "simple": {
+      "statement_ka": "იპოვე a(3; 4) ვექტორის სიგრძე.",
+      "given": [
+        "\\vec{a}(3; 4)"
+      ],
+      "find": "|\\vec{a}|",
+      "why_this_formula_ka": "კოორდინატები ცნობილია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "|\\vec{a}| = \\sqrt{9 + 16} = 5"
+        }
+      ],
+      "answer_latex": "5",
+      "check": [
+        {
+          "expr": "sqrt(3^2+4^2)",
+          "equals": "5"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "a(1; 2), b(3; −1). იპოვე a + b და a · b.",
+      "given": [
+        "\\vec{a}(1; 2)",
+        "\\vec{b}(3; -1)"
+      ],
+      "find": "\\vec{a} + \\vec{b},\\ \\vec{a}\\cdot\\vec{b}",
+      "why_this_formula_ka": "ჯამი — კოორდინატების ჯამი; სკალარული ნამრავლი — შესაბამისი კოორდინატების ნამრავლების ჯამი.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჯამი:",
+          "latex": "\\vec{a} + \\vec{b} = (4; 1)"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "სკალარული ნამრავლი:",
+          "latex": "1\\cdot 3 + 2\\cdot(-1) = 1"
+        }
+      ],
+      "answer_latex": "(4; 1),\\ 1",
+      "check": [
+        {
+          "expr": "1*3+2*(-1)",
+          "equals": "1"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "იპოვე კუთხე a(2; 2) და b(0; 3) ვექტორებს შორის.",
+      "given": [
+        "\\vec{a}(2; 2)",
+        "\\vec{b}(0; 3)"
+      ],
+      "find": "\\varphi",
+      "why_this_formula_ka": "სკალარული ნამრავლის ორი ჩანაწერის გატოლებით cos φ-ს ვპოულობთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "სკალარული ნამრავლი:",
+          "latex": "2\\cdot 0 + 2\\cdot 3 = 6"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "სიგრძეები:",
+          "latex": "|\\vec{a}| = 2\\sqrt{2},\\quad |\\vec{b}| = 3"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "კოსინუსი:",
+          "latex": "\\cos\\varphi = \\frac{6}{2\\sqrt{2}\\cdot 3} = \\frac{\\sqrt{2}}{2} \\;\\Rightarrow\\; \\varphi = 45^\\circ"
+        }
+      ],
+      "answer_latex": "\\varphi = 45^\\circ",
+      "check": [
+        {
+          "expr": "6/(2*sqrt(2)*3)",
+          "equals": "sqrt(2)/2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\vec{a}\\cdot\\vec{b} = (x_1x_2;\\ y_1y_2)",
+      "explanation_ka": "სკალარული ნამრავლი რიცხვია, არა ვექტორი — ნამრავლები უნდა შეიკრიბოს."
+    },
+    {
+      "wrong_latex": "|\\vec{a}| = x + y",
+      "explanation_ka": "სიგრძე პითაგორით ითვლება."
+    }
+  ],
+  "related": [
+    "distance-between-points",
+    "parallel-perpendicular-lines",
+    "law-of-cosines"
+  ],
+  "aliases": [
+    "ვექტორი",
+    "ვექტორის სიგრძე",
+    "სკალარული ნამრავლი",
+    "კუთხე ვექტორებს შორის"
+  ],
+  "review": {
+    "prompt_ka": "სკალარული ნამრავლი კოორდინატებით:",
+    "prompt_latex": "\\vec{a}\\cdot\\vec{b} = \\;?",
+    "answer_latex": "x_1x_2 + y_1y_2"
+  },
+  "formula_checks": [
+    {
+      "lhs": "(r*cos(a))*(s*cos(b))+(r*sin(a))*(s*sin(b))",
+      "rhs": "r*s*cos(a-b)",
+      "vars": {
+        "r": [
+          1,
+          10
+        ],
+        "s": [
+          1,
+          10
+        ],
+        "a": [
+          -3,
+          3
+        ],
+        "b": [
+          -3,
+          3
+        ]
+      }
+    }
+  ]
+}

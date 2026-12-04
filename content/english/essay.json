@@ -1,0 +1,236 @@
+{
+ "version": 1,
+ "note_ka": "თემები, სასარგებლო ფრაზები და რჩევები აპისთვის არის დაწერილი გამოცდის მე-7 დავალების სტილით; NAEC-ის კრებულიდან არ არის.",
+ "task_en": "Give your own opinion about this and support it with arguments.",
+ "prompts": [
+  {
+   "id": "online-school",
+   "topic_ka": "განათლება",
+   "prompt_en": "Some people think that in the future children will study at home with computers instead of going to school.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "phones-school",
+   "topic_ka": "ტექნოლოგია",
+   "prompt_en": "Many schools do not allow students to use mobile phones during the school day.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "city-village",
+   "topic_ka": "საცხოვრებელი",
+   "prompt_en": "Some young people prefer to stay in their home town, while others want to move to a big city.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "sport-school",
+   "topic_ka": "სპორტი",
+   "prompt_en": "Some people believe that every student should do at least one hour of sport at school every day.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "travel-abroad",
+   "topic_ka": "მოგზაურობა",
+   "prompt_en": "More and more young people travel abroad on their own, without their parents.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "part-time-job",
+   "topic_ka": "სამუშაო",
+   "prompt_en": "Many teenagers have part-time jobs while they are still at school.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "social-media",
+   "topic_ka": "მედია",
+   "prompt_en": "Some people say that social media brings people closer together; others think it makes them lonelier.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "fast-food",
+   "topic_ka": "ჯანმრთელობა",
+   "prompt_en": "Fast food is becoming more and more popular among young people.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "plastic",
+   "topic_ka": "გარემო",
+   "prompt_en": "Some countries have decided to ban plastic bags and plastic bottles.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "school-uniform",
+   "topic_ka": "სკოლა",
+   "prompt_en": "In many countries students have to wear a school uniform.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "books-films",
+   "topic_ka": "კულტურა",
+   "prompt_en": "Some people say that young people today watch films and series instead of reading books.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  },
+  {
+   "id": "languages",
+   "topic_ka": "ენები",
+   "prompt_en": "Some people think that everyone should learn at least two foreign languages.",
+   "task_en": "Give your own opinion about this and support it with arguments."
+  }
+ ],
+ "useful": [
+  {
+   "title_ka": "აზრის გამოთქმა",
+   "items": [
+    {
+     "en": "In my opinion, …",
+     "ka": "ჩემი აზრით, …"
+    },
+    {
+     "en": "I strongly believe that …",
+     "ka": "მტკიცედ მჯერა, რომ …"
+    },
+    {
+     "en": "As far as I am concerned, …",
+     "ka": "რაც შემეხება მე, …"
+    },
+    {
+     "en": "I agree / disagree with the idea that …",
+     "ka": "ვეთანხმები / არ ვეთანხმები აზრს, რომ …"
+    }
+   ]
+  },
+  {
+   "title_ka": "არგუმენტების თანმიმდევრობა",
+   "items": [
+    {
+     "en": "First of all, …",
+     "ka": "პირველ რიგში, …"
+    },
+    {
+     "en": "Secondly, …",
+     "ka": "მეორე, …"
+    },
+    {
+     "en": "Another reason is that …",
+     "ka": "კიდევ ერთი მიზეზი ის არის, რომ …"
+    },
+    {
+     "en": "Finally, …",
+     "ka": "და ბოლოს, …"
+    }
+   ]
+  },
+  {
+   "title_ka": "დამატება",
+   "items": [
+    {
+     "en": "In addition, …",
+     "ka": "გარდა ამისა, …"
+    },
+    {
+     "en": "Moreover, …",
+     "ka": "უფრო მეტიც, …"
+    },
+    {
+     "en": "What is more, …",
+     "ka": "მეტიც, …"
+    },
+    {
+     "en": "… as well as …",
+     "ka": "… ისევე, როგორც …"
+    }
+   ]
+  },
+  {
+   "title_ka": "დაპირისპირება",
+   "items": [
+    {
+     "en": "However, …",
+     "ka": "თუმცა, …"
+    },
+    {
+     "en": "On the other hand, …",
+     "ka": "მეორე მხრივ, …"
+    },
+    {
+     "en": "Although …, …",
+     "ka": "მიუხედავად იმისა, რომ …, …"
+    },
+    {
+     "en": "Some people say that … , but …",
+     "ka": "ზოგი ამბობს, რომ …, მაგრამ …"
+    }
+   ]
+  },
+  {
+   "title_ka": "მაგალითი",
+   "items": [
+    {
+     "en": "For example, …",
+     "ka": "მაგალითად, …"
+    },
+    {
+     "en": "For instance, …",
+     "ka": "მაგალითად, …"
+    },
+    {
+     "en": "such as …",
+     "ka": "ისეთი, როგორიცაა …"
+    },
+    {
+     "en": "A good example of this is …",
+     "ka": "ამის კარგი მაგალითია …"
+    }
+   ]
+  },
+  {
+   "title_ka": "მიზეზი და შედეგი",
+   "items": [
+    {
+     "en": "because / because of …",
+     "ka": "რადგან / … გამო"
+    },
+    {
+     "en": "That is why …",
+     "ka": "ამიტომ …"
+    },
+    {
+     "en": "As a result, …",
+     "ka": "შედეგად, …"
+    },
+    {
+     "en": "Therefore, …",
+     "ka": "ამრიგად, ამიტომ …"
+    }
+   ]
+  },
+  {
+   "title_ka": "დასკვნა",
+   "items": [
+    {
+     "en": "To sum up, …",
+     "ka": "შეჯამებისთვის, …"
+    },
+    {
+     "en": "In conclusion, …",
+     "ka": "დასკვნის სახით, …"
+    },
+    {
+     "en": "All in all, …",
+     "ka": "საბოლოო ჯამში, …"
+    },
+    {
+     "en": "For all these reasons, I think …",
+     "ka": "ყველა ამ მიზეზის გამო, ვფიქრობ, …"
+    }
+   ]
+  }
+ ],
+ "tips_ka": [
+  "წაიკითხე თემა ორჯერ და გადაწყვიტე შენი პოზიცია: ეთანხმები, არ ეთანხმები თუ ორივე მხარე ნაწილობრივ მართალია.",
+  "შესავალში (1–2 წინადადება) თემა შენი სიტყვებით თქვი და შენი აზრი დააფიქსირე.",
+  "ორ-სამ აბზაცში მოიყვანე არგუმენტები — თითოს თავისი მაგალითი ან ახსნა.",
+  "დასკვნაში მოკლედ გაიმეორე შენი აზრი (სხვა სიტყვებით).",
+  "ბოლოს გადაიკითხე: ზმნის დრო, მე-3 პირის -s, არტიკლები, მრავლობითი, მართლწერა, დიდი ასო I-ში და წინადადების დასაწყისში.",
+  "საკუთარი ან სხვისი სახელი არ დაწერო — ეს თხზულებას 0 ქულით აფასებს."
+ ]
+}

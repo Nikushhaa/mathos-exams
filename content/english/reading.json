@@ -1,0 +1,786 @@
+{
+ "version": 1,
+ "note_ka": "ტექსტები და კითხვები აპისთვის არის დაწერილი გამოცდის მე-2 და მე-3 დავალებების ფორმატით; პერსონაჟები გამოგონილია. NAEC-ის ნიმუშებიდან არ არის აღებული.",
+ "texts": [
+  {
+   "id": "hobbies",
+   "task": "matching",
+   "title_en": "Six teenagers and their hobbies",
+   "topic_ka": "ჰობი",
+   "intro_en": "Six teenagers talk about their hobbies.",
+   "q_intro": "Which person …",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "who": "Nino",
+     "text": "I started rock climbing two years ago, when a friend took me to an indoor climbing wall. I was terrified at first and couldn't get higher than two metres. Now I go three times a week. What I like most is that you compete only with yourself. Nobody shouts at you if you fall; you just try again. Last summer I climbed outside for the first time, in the mountains, and it felt completely different from the wall."
+    },
+    {
+     "letter": "B",
+     "who": "Tom",
+     "text": "My hobby is making short films. I use my phone and a free editing program, so it doesn't cost anything. I write the stories myself and my younger brothers are the actors, although they don't always do what I tell them! One of my films won second prize in a competition for young film-makers, and the judges said the ending was very original. I'd like to study film at university."
+    },
+    {
+     "letter": "C",
+     "who": "Mariam",
+     "text": "I collect old postcards. My grandfather gave me his collection when he moved into a smaller flat, and I've been adding to it ever since. I buy most of them at the flea market on Sundays; they're very cheap. The best part is reading what people wrote a hundred years ago — some messages are funny, others are really sad. I keep them in special albums so that they don't get damaged."
+    },
+    {
+     "letter": "D",
+     "who": "Luka",
+     "text": "I play the drums in a band with three friends from school. We practise in Giorgi's garage, and luckily his neighbours don't complain — they say we're getting better! We mostly play rock songs, but we've started writing our own music too. In March we gave our first concert at the school party. I was so nervous that I dropped a stick in the middle of a song, but nobody noticed."
+    },
+    {
+     "letter": "E",
+     "who": "Sophie",
+     "text": "I've been keeping bees since I was thirteen. My uncle has twenty hives in the village and he taught me everything. People think bees are dangerous, but if you move slowly and stay calm, they don't usually sting. In August we collect the honey, and I sell some jars to our neighbours. I've earned enough to buy my own hive, which I'm very proud of."
+    },
+    {
+     "letter": "F",
+     "who": "Daniel",
+     "text": "Chess has been my hobby since primary school. I play online almost every evening, usually against people from other countries. I also go to a chess club on Saturdays, where an old coach gives us lessons. Chess has taught me to be patient and to think before I act. My marks in maths have improved too, although my mum says that's because I finally do my homework."
+    }
+   ],
+   "questions": [
+    {
+     "q_en": "makes money from their hobby?",
+     "answer": "E",
+     "evidence": "I sell some jars to our neighbours",
+     "explain_ka": "სოფი თაფლს ყიდის და საკუთარი სკისთვის ფულიც დააგროვა."
+    },
+    {
+     "q_en": "got the things for their hobby from a relative?",
+     "answer": "C",
+     "evidence": "My grandfather gave me his collection",
+     "explain_ka": "მარიამმა ღია ბარათების კოლექცია ბაბუისგან მიიღო. (E-ში ბიძამ მხოლოდ ასწავლა.)"
+    },
+    {
+     "q_en": "made a mistake in front of an audience?",
+     "answer": "D",
+     "evidence": "I dropped a stick in the middle of a song",
+     "explain_ka": "ლუკას კონცერტზე ჯოხი დაუვარდა."
+    },
+    {
+     "q_en": "says that their hobby costs nothing?",
+     "answer": "B",
+     "evidence": "so it doesn't cost anything",
+     "explain_ka": "ტომი ტელეფონითა და უფასო პროგრამით იღებს ფილმებს. (C-ში ბარათები „ძალიან იაფია“ — ეს უფასო არ არის.)"
+    },
+    {
+     "q_en": "was very frightened at the beginning?",
+     "answer": "A",
+     "evidence": "I was terrified at first",
+     "explain_ka": "ნინოს თავიდან ძალიან ეშინოდა. (D-ში ლუკა კონცერტზე ნერვიულობდა და არა ჰობის დაწყებისას.)"
+    },
+    {
+     "q_en": "has won a prize?",
+     "answer": "B",
+     "evidence": "One of my films won second prize",
+     "explain_ka": "ტომის ფილმმა მეორე ადგილი დაიკავა კონკურსზე."
+    },
+    {
+     "q_en": "explains why other people are wrong about their hobby?",
+     "answer": "E",
+     "evidence": "People think bees are dangerous, but",
+     "explain_ka": "სოფი ხსნის, რომ ფუტკარი ჩვეულებრივ არ კბენს, თუ მშვიდად ხარ."
+    },
+    {
+     "q_en": "mentions a different explanation that someone in their family gives?",
+     "answer": "F",
+     "evidence": "my mum says that's because I finally do my homework",
+     "explain_ka": "დანიელი მათემატიკის ნიშნების გაუმჯობესებას ჭადრაკს მიაწერს, დედა — საშინაო დავალებას."
+    }
+   ]
+  },
+  {
+   "id": "summer-jobs",
+   "task": "matching",
+   "title_en": "My summer job",
+   "topic_ka": "სამუშაო",
+   "intro_en": "Six young people describe their summer jobs.",
+   "q_intro": "Who …",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "who": "Anna",
+     "text": "Last summer I worked as a waitress in a café by the sea. The hours were long — I often started at eight in the morning and finished after ten at night. The tips were good, though, and I saved enough money for a new laptop. The hardest thing was remembering the orders when the café was full, so I learned to write everything down."
+    },
+    {
+     "letter": "B",
+     "who": "Giorgi",
+     "text": "I was a leader at a summer camp for children aged eight to twelve. We organised games, swimming and trips into the forest. Some of the children were homesick in the first few days and cried at night, so I spent a lot of time talking to them. By the end of the camp, nobody wanted to go home. I'm going to do it again next year."
+    },
+    {
+     "letter": "C",
+     "who": "Elene",
+     "text": "My aunt runs a small travel agency, and she asked me to help in the office. I answered emails from foreign tourists and translated some information about tours into English. At first I was worried that my English wasn't good enough, but it improved very quickly. It wasn't the most exciting job, but it will look good when I apply to university."
+    },
+    {
+     "letter": "D",
+     "who": "Sam",
+     "text": "I spent July picking strawberries on a farm. I had to get up at five, because it's too hot to work in the fields in the afternoon. We were paid for every box we filled, so the faster you worked, the more you earned. My back hurt for the first week, but then I got used to it. I've never eaten so many strawberries in my life!"
+    },
+    {
+     "letter": "E",
+     "who": "Keti",
+     "text": "I worked in a bookshop in the city centre. The manager let me choose some of the books for the window display, and one week we sold more children's books than ever before. I also met a lot of interesting people — once a famous writer came in to sign copies of her new novel. The pay wasn't high, but I got a discount on books."
+    },
+    {
+     "letter": "F",
+     "who": "Max",
+     "text": "I delivered food on my bike for an app company. I could choose my own hours, which was great, because I also had to study for an exam in September. The worst part was the weather: when it rained, there were more orders, but riding was dangerous. I had a small accident once, but luckily I wasn't hurt."
+    }
+   ],
+   "questions": [
+    {
+     "q_en": "was paid according to how much work they did?",
+     "answer": "D",
+     "evidence": "We were paid for every box we filled",
+     "explain_ka": "სემს თითო შევსებულ ყუთში უხდიდნენ: რაც მეტს მუშაობდი, მეტს გამოიმუშავებდი."
+    },
+    {
+     "q_en": "looked after people who were unhappy?",
+     "answer": "B",
+     "evidence": "Some of the children were homesick",
+     "explain_ka": "გიორგი ბანაკში სახლი მონატრებულ ბავშვებს ელაპარაკებოდა."
+    },
+    {
+     "q_en": "believes the job will help them get a place on a course?",
+     "answer": "C",
+     "evidence": "it will look good when I apply to university",
+     "explain_ka": "ელენეს აზრით, ეს სამუშაო უნივერსიტეტში ჩაბარებისას გამოადგება."
+    },
+    {
+     "q_en": "could decide when to work?",
+     "answer": "F",
+     "evidence": "I could choose my own hours",
+     "explain_ka": "მაქსს სამუშაო საათების არჩევა თავად შეეძლო."
+    },
+    {
+     "q_en": "met a well-known person?",
+     "answer": "E",
+     "evidence": "a famous writer came in",
+     "explain_ka": "წიგნის მაღაზიაში ცნობილი მწერალი მივიდა."
+    },
+    {
+     "q_en": "had a physical problem at the start?",
+     "answer": "D",
+     "evidence": "My back hurt for the first week",
+     "explain_ka": "სემს პირველ კვირას ზურგი სტკიოდა. (მაქსის შემთხვევა „ერთხელ“ მოხდა და არა თავიდან.)"
+    },
+    {
+     "q_en": "found a way to deal with a difficult part of the job?",
+     "answer": "A",
+     "evidence": "so I learned to write everything down",
+     "explain_ka": "ანას შეკვეთების დამახსოვრება უჭირდა, ამიტომ ყველაფრის ჩაწერა ისწავლა."
+    },
+    {
+     "q_en": "plans to do the same job again?",
+     "answer": "B",
+     "evidence": "I'm going to do it again next year",
+     "explain_ka": "გიორგი მომავალ წელსაც აპირებს ბანაკში მუშაობას."
+    }
+   ]
+  },
+  {
+   "id": "favourite-places",
+   "task": "matching",
+   "title_en": "My favourite place in town",
+   "topic_ka": "ქალაქი",
+   "intro_en": "Six readers describe their favourite place in their town.",
+   "q_intro": "Which writer …",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "who": "Salome",
+     "text": "My favourite place is the old city library. The building is more than a hundred years old and has huge windows and wooden floors that make a noise when you walk. I go there after school to do my homework, because it's much quieter than at home, where my little sisters are always playing. The librarians know me by name now, and they sometimes keep new books for me."
+    },
+    {
+     "letter": "B",
+     "who": "Irakli",
+     "text": "I love the park on the hill above our town. You can get there by an old cable car, but I usually walk up the steps — there are more than four hundred of them! From the top you can see the whole town and, on a clear day, the sea. In the evenings I meet my friends there, and we sit on the grass and talk until it gets dark."
+    },
+    {
+     "letter": "C",
+     "who": "Ani",
+     "text": "For me, the best place in town is the central market on a Saturday morning. It's noisy and crowded, but full of life. Farmers come from the villages with fresh vegetables, cheese and honey, and they let you taste everything before you buy. My dad and I go there every week. He always argues about the prices, which is a bit embarrassing, but the sellers seem to enjoy it."
+    },
+    {
+     "letter": "D",
+     "who": "Beka",
+     "text": "I spend most of my free time at the swimming pool. I'm in the swimming team, so I train there four mornings a week before school. It isn't a beautiful place — the building is old and the changing rooms are cold — but I feel at home there. My coach says I could swim for the national team one day if I keep working hard."
+    },
+    {
+     "letter": "E",
+     "who": "Natia",
+     "text": "My favourite place is the old stone bridge over the river. It isn't special for tourists, but it's special for me, because it's where my grandparents met sixty years ago. My grandfather still tells the story every New Year. I like to stand on the bridge and watch the water. It helps me think when I have a problem."
+    },
+    {
+     "letter": "F",
+     "who": "Dato",
+     "text": "There's a small café inside our cinema, which shows old films on Tuesday evenings. Tickets are cheap, and after the film people stay and discuss it over tea. At first I went only because my friend made me, but now I never miss a Tuesday. Last month I even chose the film — it was a comedy from the 1960s, and everybody laughed a lot."
+    }
+   ],
+   "questions": [
+    {
+     "q_en": "describes a place connected with their family's past?",
+     "answer": "E",
+     "evidence": "it's where my grandparents met sixty years ago",
+     "explain_ka": "ნათიას ბებია-ბაბუა ამ ხიდზე გაიცნეს ერთმანეთი."
+    },
+    {
+     "q_en": "goes somewhere because it is better for studying than home?",
+     "answer": "A",
+     "evidence": "because it's much quieter than at home",
+     "explain_ka": "სალომე ბიბლიოთეკაში დავალებას აკეთებს, რადგან სახლში ხმაურია."
+    },
+    {
+     "q_en": "mentions two different ways of getting to the place?",
+     "answer": "B",
+     "evidence": "You can get there by an old cable car, but I usually walk up the steps",
+     "explain_ka": "პარკში ასვლა საბაგიროთიც შეიძლება და კიბითაც."
+    },
+    {
+     "q_en": "admits that the place does not look nice?",
+     "answer": "D",
+     "evidence": "It isn't a beautiful place",
+     "explain_ka": "ბექა აღიარებს, რომ აუზი ლამაზი არ არის, მაგრამ იქ თავს შინაურად გრძნობს."
+    },
+    {
+     "q_en": "is sometimes made to feel uncomfortable by a family member?",
+     "answer": "C",
+     "evidence": "which is a bit embarrassing",
+     "explain_ka": "ანის მამა ფასებზე ვაჭრობს და ეს ანის ცოტა რცხვენია."
+    },
+    {
+     "q_en": "first went to the place because of somebody else?",
+     "answer": "F",
+     "evidence": "At first I went only because my friend made me",
+     "explain_ka": "დათო თავიდან მხოლოდ მეგობრის გამო დადიოდა."
+    },
+    {
+     "q_en": "is treated in a special way by the people who work there?",
+     "answer": "A",
+     "evidence": "they sometimes keep new books for me",
+     "explain_ka": "ბიბლიოთეკარები სალომეს ახალ წიგნებს უნახავენ."
+    },
+    {
+     "q_en": "goes to the place when they need to think about a difficulty?",
+     "answer": "E",
+     "evidence": "It helps me think when I have a problem",
+     "explain_ka": "ხიდზე დგომა ნათიას პრობლემაზე ფიქრში ეხმარება."
+    }
+   ]
+  },
+  {
+   "id": "studying-abroad",
+   "task": "matching",
+   "title_en": "A year abroad",
+   "topic_ka": "სწავლა საზღვარგარეთ",
+   "intro_en": "Six students talk about studying in another country.",
+   "q_intro": "Who …",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "who": "Lisa",
+     "text": "I spent a year at a school in Canada. The biggest surprise was how much freedom students had: we could choose most of our subjects, and I took photography and cooking as well as maths and science. The winter was incredibly cold — minus thirty on some days — but the school was always warm, and I learned to ski."
+    },
+    {
+     "letter": "B",
+     "who": "Davit",
+     "text": "I studied for a semester at a university in Spain. I thought my Spanish was quite good before I went, but on the first day I couldn't understand anything the professors said, because they spoke so fast. After two months, though, I started dreaming in Spanish! I shared a flat with students from four different countries, and we cooked dinner together every Sunday."
+    },
+    {
+     "letter": "C",
+     "who": "Emma",
+     "text": "My exchange year in Japan was the best year of my life, but also the most difficult. I lived with a host family who didn't speak any English, so I had to learn Japanese very quickly. The school rules were very strict — we even had to clean the classrooms ourselves at the end of the day. I hated that at first, but now I think it was a good idea."
+    },
+    {
+     "letter": "D",
+     "who": "Nika",
+     "text": "I went to a summer school in England for six weeks. In the mornings we had English lessons, and in the afternoons we visited museums and other cities. I'd never been away from my parents for so long, and I missed home a lot at first. Luckily, my roommate was from Georgia too, so we could talk in our own language when we felt sad."
+    },
+    {
+     "letter": "E",
+     "who": "Paul",
+     "text": "I studied in Italy for a year as part of my engineering degree. The courses were hard, and the exams were oral, which I wasn't used to — you have to sit in front of a professor and answer questions for half an hour. I failed my first exam, but I passed it the second time. That experience made me much more confident."
+    },
+    {
+     "letter": "F",
+     "who": "Ana",
+     "text": "Living in Ireland for a year cost much more than I expected. Rents in Dublin are very high, so I had to find a part-time job in a supermarket. It meant I had less time for travelling, but I improved my English by talking to customers, and I made friends with my colleagues. I'd recommend saving money before you go."
+    }
+   ],
+   "questions": [
+    {
+     "q_en": "could not follow what teachers said because of how quickly they talked?",
+     "answer": "B",
+     "evidence": "because they spoke so fast",
+     "explain_ka": "დავითს ვერ ესმოდა, რას ამბობდნენ პროფესორები, რადგან ძალიან სწრაფად ლაპარაკობდნენ."
+    },
+    {
+     "q_en": "gives advice to people who are planning to go abroad?",
+     "answer": "F",
+     "evidence": "I'd recommend saving money before you go",
+     "explain_ka": "ანა ურჩევს, წასვლამდე ფული დაზოგონ."
+    },
+    {
+     "q_en": "changed their mind about a rule?",
+     "answer": "C",
+     "evidence": "I hated that at first, but now I think it was a good idea",
+     "explain_ka": "ემას თავიდან არ მოსწონდა კლასის დალაგება, ახლა კი კარგ იდეად მიაჩნია."
+    },
+    {
+     "q_en": "did not succeed in a test the first time?",
+     "answer": "E",
+     "evidence": "I failed my first exam",
+     "explain_ka": "პოლი პირველ გამოცდაზე ჩაიჭრა, მეორედ ჩააბარა."
+    },
+    {
+     "q_en": "was able to study practical subjects?",
+     "answer": "A",
+     "evidence": "I took photography and cooking",
+     "explain_ka": "ლიზამ ფოტოგრაფია და კულინარია აირჩია."
+    },
+    {
+     "q_en": "had to work to pay for living costs?",
+     "answer": "F",
+     "evidence": "so I had to find a part-time job",
+     "explain_ka": "დუბლინში ქირა ძვირია, ამიტომ ანამ ნახევარ განაკვეთზე სამსახური იპოვა."
+    },
+    {
+     "q_en": "felt homesick at the beginning?",
+     "answer": "D",
+     "evidence": "I missed home a lot at first",
+     "explain_ka": "ნიკას თავიდან სახლი ძალიან ენატრებოდა."
+    },
+    {
+     "q_en": "learned a new sport?",
+     "answer": "A",
+     "evidence": "I learned to ski",
+     "explain_ka": "ლიზამ კანადაში თხილამურებით სრიალი ისწავლა."
+    }
+   ]
+  },
+  {
+   "id": "roof-garden",
+   "task": "mc",
+   "title_en": "The garden on the roof",
+   "topic_ka": "სკოლა",
+   "text_en": "When Mariam moved to a new school in the centre of the city, the first thing she noticed was that there was no green space at all. The school was a tall grey building between two busy roads, and the playground was made of concrete. \"It felt like a prison,\" she remembers. \"There wasn't a single tree.\"\n\nMariam had grown up in a village, where her family had a large vegetable garden. She missed it terribly. One day, while she was looking out of the classroom window, she had an idea. The school had a flat roof that nobody used. Why not turn it into a garden?\n\nAt first the headteacher was not keen. He was worried about safety and about the cost. But Mariam did not give up. With two friends, she wrote a plan explaining how the garden would work, who would look after it and how much it would cost. They also asked an engineer, who was the father of one of the pupils, to check whether the roof was strong enough. When the engineer said it was, the headteacher agreed — on one condition: the pupils had to find the money themselves.\n\nFor three months Mariam and her friends sold cakes, washed cars and organised a concert. They raised enough to buy soil, wooden boxes and seeds, and a local company gave them a fence for free. In April, about forty pupils spent a whole weekend carrying everything up to the roof.\n\nToday the roof garden produces tomatoes, beans, herbs and strawberries. Some of the vegetables are used in the school kitchen, and the rest are sold to parents. The money pays for new seeds every year. Teachers use the garden for biology lessons, and pupils who used to spend their breaks on their phones now come up to water the plants.\n\n\"The best thing,\" says Mariam, \"isn't the vegetables. It's that people talk to each other up here. Pupils from different classes, who never spoke before, have become friends.\" She has now finished school, but the garden is still there — and younger pupils have taken over.",
+   "questions": [
+    {
+     "q_en": "What did Mariam notice about her new school?",
+     "options": [
+      "It was too far from her home.",
+      "It had no green space.",
+      "Its classrooms were too small.",
+      "It was noisy inside the building."
+     ],
+     "answer": 1,
+     "evidence": "there was no green space at all",
+     "explain_ka": "„სადაც არც ერთი მწვანე ადგილი არ იყო“ — სკოლას მწვანე სივრცე არ ჰქონდა."
+    },
+    {
+     "q_en": "Why did Mariam miss her village?",
+     "options": [
+      "All her old school friends still lived in the village.",
+      "It was much quieter than the city.",
+      "Her old school was better.",
+      "Her family's garden was there."
+     ],
+     "answer": 3,
+     "evidence": "her family had a large vegetable garden. She missed it terribly",
+     "explain_ka": "სოფელში ოჯახს დიდი ბოსტანი ჰქონდა და ეს ენატრებოდა."
+    },
+    {
+     "q_en": "Why didn't the headteacher agree at first?",
+     "options": [
+      "He was worried about safety and money.",
+      "He thought the pupils were too young.",
+      "He did not like the idea of gardening.",
+      "The roof was needed for something else."
+     ],
+     "answer": 0,
+     "evidence": "He was worried about safety and about the cost",
+     "explain_ka": "დირექტორს უსაფრთხოება და ხარჯი აწუხებდა. სახურავს არავინ იყენებდა, ამიტომ D არასწორია."
+    },
+    {
+     "q_en": "Who checked that the roof was strong enough?",
+     "options": [
+      "The headteacher himself.",
+      "A worker from a local company.",
+      "A parent who was an engineer.",
+      "Mariam's own father."
+     ],
+     "answer": 2,
+     "evidence": "an engineer, who was the father of one of the pupils",
+     "explain_ka": "სახურავი შეამოწმა ინჟინერმა, რომელიც ერთ-ერთი მოსწავლის მამა იყო."
+    },
+    {
+     "q_en": "What condition did the headteacher set?",
+     "options": [
+      "Teachers had to look after the garden.",
+      "Only forty pupils could use the roof.",
+      "The pupils had to raise the money.",
+      "The garden had to be ready by April."
+     ],
+     "answer": 2,
+     "evidence": "the pupils had to find the money themselves",
+     "explain_ka": "პირობა იყო, რომ ფული მოსწავლეებს თავად უნდა ეშოვათ."
+    },
+    {
+     "q_en": "How did the local company help?",
+     "options": [
+      "It gave them a free fence.",
+      "It lent them some money.",
+      "It sent workers to carry the soil up to the roof.",
+      "It bought their vegetables."
+     ],
+     "answer": 0,
+     "evidence": "a local company gave them a fence for free",
+     "explain_ka": "ადგილობრივმა კომპანიამ ღობე უფასოდ მისცა."
+    },
+    {
+     "q_en": "What is the money from the vegetables used for?",
+     "options": [
+      "Paying the kitchen staff.",
+      "School trips for the pupils.",
+      "Repairing the roof.",
+      "Buying new seeds."
+     ],
+     "answer": 3,
+     "evidence": "The money pays for new seeds every year",
+     "explain_ka": "ბოსტნეულის გაყიდვით მიღებული ფული ყოველ წელს ახალ თესლზე იხარჯება."
+    },
+    {
+     "q_en": "For Mariam, what is the most important result of the garden?",
+     "options": [
+      "Pupils eat healthier food.",
+      "Pupils have made new friends.",
+      "Biology lessons are more interesting.",
+      "Pupils spend less time on their phones."
+     ],
+     "answer": 1,
+     "evidence": "Pupils from different classes, who never spoke before, have become friends",
+     "explain_ka": "მარიამი ამბობს, რომ მთავარი ბოსტნეული კი არა, ის არის, რომ ადამიანები ერთმანეთს ელაპარაკებიან და დამეგობრდნენ. სხვა ვარიანტებიც ტექსტშია, მაგრამ „საუკეთესოდ“ ის არ მოუხსენიებია."
+    }
+   ]
+  },
+  {
+   "id": "no-phones",
+   "task": "mc",
+   "title_en": "A week without phones",
+   "topic_ka": "ტექნოლოგია",
+   "text_en": "Last October, the pupils of Class 10B at a school in Kutaisi agreed to an unusual experiment: for one week they would not use their smartphones at all — not at school, not at home, not even at weekends. The idea came from their English teacher, Ms Beridze, after she read an article about how much time teenagers spend online. \"I asked them to guess how many hours a day they used their phones,\" she says. \"Most of them said two or three. When they checked the settings on their phones, the real number was usually more than six.\"\n\nNot everybody was enthusiastic. \"I thought it was a terrible idea,\" says Saba, 16. \"All my friends talk on social media. I was afraid I would miss everything.\" His parents, however, were delighted, and so were the parents of most of his classmates. In the end, twenty-four of the twenty-six pupils in the class took part. The other two had to keep their phones for family reasons, but they promised to use them only for calls.\n\nThe first two days were the hardest. Several pupils said they kept reaching into their pockets for phones that were not there. Some felt anxious and bored. \"On Tuesday evening I didn't know what to do with myself,\" admits Lika. \"So I read a book. I hadn't read a whole book for about two years.\"\n\nBy the middle of the week, things had changed. Pupils were sleeping better, because they no longer looked at screens late at night. Many said they found it easier to concentrate in lessons. At break time, instead of sitting silently with their phones, they played table tennis and talked. Saba was surprised to find that he enjoyed the week. \"I spent more time with my real friends,\" he says, \"and I didn't miss anything important.\"\n\nWhen the week was over, nobody threw their phone away. But most of the class decided to make some changes: eighteen pupils now leave their phones outside the bedroom at night, and the class has agreed that phones stay in bags during breaks. \"It's not about stopping completely,\" says Ms Beridze. \"It's about choosing when to use them.\"",
+   "questions": [
+    {
+     "q_en": "Why did Ms Beridze suggest the experiment?",
+     "options": [
+      "Pupils were using their phones in her lessons.",
+      "Several parents had complained to the school about phones.",
+      "She had read about teens' screen time.",
+      "The school had introduced a new rule."
+     ],
+     "answer": 2,
+     "evidence": "after she read an article about how much time teenagers spend online",
+     "explain_ka": "იდეა მასწავლებელს სტატიის წაკითხვის შემდეგ გაუჩნდა."
+    },
+    {
+     "q_en": "What did the pupils find out when they checked their phones?",
+     "options": [
+      "They used them far more than they thought.",
+      "They used them less than they had guessed.",
+      "They used them for about two or three hours a day.",
+      "The settings on their phones were wrong."
+     ],
+     "answer": 0,
+     "evidence": "the real number was usually more than six",
+     "explain_ka": "ეგონათ 2–3 საათი, სინამდვილეში კი 6 საათზე მეტი იყო."
+    },
+    {
+     "q_en": "How did Saba feel before the experiment?",
+     "options": [
+      "He was excited about trying something completely new.",
+      "He thought it would be easy for him.",
+      "He was angry with his parents.",
+      "He was afraid of missing his friends' news."
+     ],
+     "answer": 3,
+     "evidence": "I was afraid I would miss everything",
+     "explain_ka": "საბას ეშინოდა, რომ მეგობრების სოციალურ ქსელში საუბრებს გამოტოვებდა."
+    },
+    {
+     "q_en": "Why did two pupils keep their phones?",
+     "options": [
+      "They refused to take part.",
+      "They had family reasons.",
+      "They needed them for homework.",
+      "They were absent that week."
+     ],
+     "answer": 1,
+     "evidence": "The other two had to keep their phones for family reasons",
+     "explain_ka": "ორმა მოსწავლემ ტელეფონი ოჯახური მიზეზით დაიტოვა."
+    },
+    {
+     "q_en": "What happened in the first two days?",
+     "options": [
+      "Some pupils felt nervous and bored.",
+      "Everybody enjoyed the change from the very first day.",
+      "Several pupils lost their phones.",
+      "Most pupils read several books."
+     ],
+     "answer": 0,
+     "evidence": "Some felt anxious and bored",
+     "explain_ka": "პირველ დღეებში ზოგი შფოთავდა და მოსწყინდა."
+    },
+    {
+     "q_en": "What does Lika say about Tuesday evening?",
+     "options": [
+      "She went to bed very early.",
+      "She secretly used her brother's phone for an hour.",
+      "She read a whole book.",
+      "She visited a friend."
+     ],
+     "answer": 2,
+     "evidence": "I hadn't read a whole book for about two years",
+     "explain_ka": "ლიკამ ორი წლის შემდეგ პირველად წაიკითხა მთელი წიგნი."
+    },
+    {
+     "q_en": "Why were the pupils sleeping better?",
+     "options": [
+      "They went to bed earlier than before.",
+      "They avoided screens late at night.",
+      "They did a lot more sport during the day at school.",
+      "They were tired after school."
+     ],
+     "answer": 1,
+     "evidence": "because they no longer looked at screens late at night",
+     "explain_ka": "უკეთ ეძინათ, რადგან ღამით ეკრანს აღარ უყურებდნენ."
+    },
+    {
+     "q_en": "What did most of the class do after the week?",
+     "options": [
+      "They stopped using phones completely.",
+      "They bought simpler phones.",
+      "They went back to their old habits after a few days.",
+      "They changed some habits."
+     ],
+     "answer": 3,
+     "evidence": "most of the class decided to make some changes",
+     "explain_ka": "კლასის უმეტესობამ ზოგი ჩვევა შეცვალა; მასწავლებელიც ამბობს, რომ საქმე სრულად შეწყვეტაში არ არის."
+    }
+   ]
+  },
+  {
+   "id": "bakery",
+   "task": "mc",
+   "title_en": "Grandmother's bakery",
+   "topic_ka": "ოჯახი და საქმე",
+   "text_en": "Every morning at half past four, while the rest of the town is still asleep, Tamar's grandmother switches on the lights in her small bakery. She has done this for forty-one years. Her bread is famous in the area: people drive from neighbouring villages to buy it, and on Sundays there is a queue outside the door before the bakery even opens.\n\nTamar, who is seventeen, has spent every summer holiday in the bakery since she was ten. At first she was only allowed to clean the tables and serve customers. \"Grandma said I had to learn to watch before I could touch the dough,\" she laughs. \"It took me three summers to be allowed to make my first loaf.\"\n\nThe secret of the bread, according to her grandmother, is time. Most modern bakeries use machines and special powders to make the dough rise quickly. Her dough rises slowly, overnight, in a cool room behind the kitchen. \"You can't hurry good bread,\" she says. \"People today want everything fast. But the bread knows if you are impatient.\"\n\nTwo years ago, the family faced a difficult decision. A large supermarket opened on the edge of town, selling cheap bread all day. For a few months the bakery lost almost a third of its customers, and Tamar's parents suggested closing it. Her grandmother refused. Instead, Tamar had an idea: she created a page for the bakery on social media, posting photos and short videos of her grandmother at work. The videos became surprisingly popular, and one of them was watched by more than a hundred thousand people.\n\nSince then, business has been better than ever. Tourists now stop in the town just to visit the bakery, and a magazine wrote an article about it. Her grandmother still does not completely understand the internet. \"I don't know who all these people are,\" she says, \"but I'm happy they like my bread.\"\n\nTamar is planning to study economics at university, but she hopes to take over the bakery one day. \"Maybe I'll add a café,\" she says. \"But the bread will stay exactly the same.\"",
+   "questions": [
+    {
+     "q_en": "What shows that the grandmother's bread is popular?",
+     "options": [
+      "It is sold in many shops in the neighbouring villages.",
+      "It is cheaper than other bread.",
+      "It has won several prizes.",
+      "People come from other villages to buy it."
+     ],
+     "answer": 3,
+     "evidence": "people drive from neighbouring villages to buy it",
+     "explain_ka": "პურის საყიდლად მეზობელი სოფლებიდანაც ჩამოდიან."
+    },
+    {
+     "q_en": "What did Tamar do in her first summers at the bakery?",
+     "options": [
+      "She made bread on her own.",
+      "She cleaned and served customers.",
+      "She worked in the kitchen at night.",
+      "She bought flour at the market."
+     ],
+     "answer": 1,
+     "evidence": "she was only allowed to clean the tables and serve customers",
+     "explain_ka": "თავიდან თამარს მხოლოდ მაგიდების წმენდა და მომხმარებლების მომსახურება შეეძლო."
+    },
+    {
+     "q_en": "What makes the bread special, according to the grandmother?",
+     "options": [
+      "She uses a special powder.",
+      "She has a modern machine.",
+      "The dough is given time to rise slowly.",
+      "She uses an ingredient from her village."
+     ],
+     "answer": 2,
+     "evidence": "Her dough rises slowly, overnight",
+     "explain_ka": "საიდუმლო დროა: ცომი ნელა, მთელი ღამე ფუვდება. ფხვნილები და მანქანები სხვა საცხობებს აქვთ."
+    },
+    {
+     "q_en": "What does the grandmother mean by \"the bread knows if you are impatient\"?",
+     "options": [
+      "Hurried bread is worse.",
+      "Bread should be eaten quickly.",
+      "Bakers must work very fast.",
+      "Customers do not like waiting in a long queue."
+     ],
+     "answer": 0,
+     "evidence": "You can't hurry good bread",
+     "explain_ka": "„კარგ პურს ვერ აჩქარებ“ — ნაჩქარევად გამომცხვარი პური ისეთი კარგი არ არის."
+    },
+    {
+     "q_en": "What happened after the supermarket opened?",
+     "options": [
+      "The bakery closed for a few months.",
+      "The bakery lost a lot of customers.",
+      "The grandmother lowered her prices.",
+      "Tamar's parents started working there."
+     ],
+     "answer": 1,
+     "evidence": "the bakery lost almost a third of its customers",
+     "explain_ka": "საცხობმა მომხმარებლების თითქმის მესამედი დაკარგა. დახურვა მხოლოდ შესთავაზეს, არ დაუხურავთ."
+    },
+    {
+     "q_en": "How did Tamar help the bakery?",
+     "options": [
+      "She opened a café next to it.",
+      "She worked much longer hours.",
+      "She wrote an article for a magazine.",
+      "She posted videos online."
+     ],
+     "answer": 3,
+     "evidence": "posting photos and short videos of her grandmother at work",
+     "explain_ka": "თამარმა სოციალურ ქსელში გვერდი შექმნა და ვიდეოები დადო. სტატია ჟურნალმა დაწერა, არა თამარმა."
+    },
+    {
+     "q_en": "How does the grandmother feel about the bakery's success online?",
+     "options": [
+      "She is pleased, though puzzled.",
+      "She is worried about it.",
+      "She thinks it is not important for a small bakery.",
+      "She makes the videos herself."
+     ],
+     "answer": 0,
+     "evidence": "I don't know who all these people are",
+     "explain_ka": "ბებიამ ინტერნეტი ბოლომდე არ იცის, მაგრამ უხარია, რომ პური მოსწონთ."
+    },
+    {
+     "q_en": "What are Tamar's plans for the future?",
+     "options": [
+      "She wants to change the recipe.",
+      "She never wants to work in the bakery.",
+      "She hopes to run the bakery one day.",
+      "She plans to open a supermarket."
+     ],
+     "answer": 2,
+     "evidence": "she hopes to take over the bakery one day",
+     "explain_ka": "თამარს იმედი აქვს, რომ ოდესმე საცხობს თვითონ გაუძღვება; პური იგივე დარჩება."
+    }
+   ]
+  },
+  {
+   "id": "mountain",
+   "task": "mc",
+   "title_en": "Lost in the fog",
+   "topic_ka": "მოგზაურობა",
+   "text_en": "Giorgi and his cousin Levan had been planning their hike for weeks. The route to the lake was not difficult — about six hours there and back — and they had both walked in the mountains before. They checked the weather forecast the evening before: sunny in the morning, with a small chance of rain later.\n\nThey left at seven, carrying water, sandwiches, a map and warm jackets. For the first three hours everything went perfectly. The path was clearly marked, and they reached the lake just before eleven. They swam in the cold water, ate their lunch and took photos. They were having such a good time that they did not notice the clouds coming over the mountain.\n\nBy the time they started walking back, it was already raining heavily, and thick fog had covered the path. After about an hour, Levan stopped. \"I don't recognise this,\" he said. They had missed a turning and were on a different path. Their phones had no signal. Giorgi wanted to keep walking downhill, because he was sure they would find a road. Levan disagreed. He remembered reading that people who are lost should stay where they are, so that rescuers can find them more easily.\n\nIn the end they followed Levan's advice. They found a large rock that protected them a little from the wind, put on all their warm clothes and shared their last chocolate bar. Before leaving home, Giorgi had told his mother which route they were taking and when they would be back. When they did not return by six, she called the mountain rescue service.\n\nThe rescuers found them a little after ten at night, cold and wet but not hurt. \"You did exactly the right thing,\" one of the rescuers told them. \"If you had kept walking in this fog, you could have fallen.\" Back home, the boys agreed that they had learned two lessons: always tell someone where you are going, and never forget to watch the sky.",
+   "questions": [
+    {
+     "q_en": "What did the forecast say?",
+     "options": [
+      "Some rain was possible later.",
+      "It would rain all day.",
+      "There would be thick fog in the morning.",
+      "The weather would be sunny all day."
+     ],
+     "answer": 0,
+     "evidence": "sunny in the morning, with a small chance of rain later",
+     "explain_ka": "პროგნოზით დილით მზე იქნებოდა, მოგვიანებით კი წვიმის მცირე ალბათობა."
+    },
+    {
+     "q_en": "Why didn't the boys notice the clouds?",
+     "options": [
+      "They were walking in thick fog.",
+      "They had fallen asleep.",
+      "They were having fun at the lake.",
+      "The clouds came after dark."
+     ],
+     "answer": 2,
+     "evidence": "They were having such a good time that they did not notice the clouds",
+     "explain_ka": "ტბაზე ისე კარგად ერთობოდნენ, რომ ღრუბლები ვერ შენიშნეს."
+    },
+    {
+     "q_en": "Why did Levan stop walking?",
+     "options": [
+      "He was too tired to continue walking down the mountain.",
+      "They had taken the wrong path.",
+      "He was very cold.",
+      "He could see a road."
+     ],
+     "answer": 1,
+     "evidence": "They had missed a turning and were on a different path",
+     "explain_ka": "მოსახვევი გამოტოვეს და სხვა ბილიკზე აღმოჩნდნენ."
+    },
+    {
+     "q_en": "Why couldn't the boys phone for help?",
+     "options": [
+      "Their batteries were flat.",
+      "They had left their phones at home.",
+      "They didn't know the number.",
+      "There was no signal."
+     ],
+     "answer": 3,
+     "evidence": "Their phones had no signal",
+     "explain_ka": "ტელეფონებს სიგნალი არ ჰქონდათ."
+    },
+    {
+     "q_en": "What did Giorgi want to do?",
+     "options": [
+      "Wait for the rescuers.",
+      "Go back to the lake.",
+      "Climb higher to find a signal.",
+      "Keep going down the mountain."
+     ],
+     "answer": 3,
+     "evidence": "Giorgi wanted to keep walking downhill",
+     "explain_ka": "გიორგის ქვემოთ სიარულის გაგრძელება უნდოდა, რადგან ეგონა, რომ გზას იპოვიდნენ."
+    },
+    {
+     "q_en": "Why did Levan want to stay where they were?",
+     "options": [
+      "He was afraid of the dark.",
+      "It is easier to find lost people who don't move.",
+      "He had hurt his leg.",
+      "He thought the rock was a good place to sleep until morning."
+     ],
+     "answer": 1,
+     "evidence": "people who are lost should stay where they are, so that rescuers can find them more easily",
+     "explain_ka": "ლევანმა წაიკითხა, რომ დაკარგული ერთ ადგილზე უნდა დარჩეს — ასე უფრო ადვილად იპოვიან."
+    },
+    {
+     "q_en": "How did the rescue service find out about the boys?",
+     "options": [
+      "The boys phoned them.",
+      "Other hikers told them.",
+      "Giorgi's mother called them.",
+      "They saw the boys from a helicopter."
+     ],
+     "answer": 2,
+     "evidence": "she called the mountain rescue service",
+     "explain_ka": "გიორგის დედამ იცოდა მარშრუტი და როცა ექვსისთვის არ დაბრუნდნენ, მაშველებს დაურეკა."
+    },
+    {
+     "q_en": "What did the rescuer think of the boys' decision?",
+     "options": [
+      "It was the right decision.",
+      "It was dangerous.",
+      "They should have walked down.",
+      "They should have called earlier."
+     ],
+     "answer": 0,
+     "evidence": "You did exactly the right thing",
+     "explain_ka": "მაშველმა უთხრა: „ზუსტად სწორად მოიქეცით“ — ნისლში სიარული საშიში იქნებოდა."
+    }
+   ]
+  }
+ ]
+}

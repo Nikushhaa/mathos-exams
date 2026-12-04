@@ -1,0 +1,2561 @@
+{
+ "version": 1,
+ "note_ka": "სიტყვები, თარგმანები, მაგალითები და სავარჯიშოები აპისთვის არის შერჩეული და დაწერილი (B1 დონე); თარგმანი მოცემულია მნიშვნელობით, რომელშიც სიტყვა მაგალითშია.",
+ "themes": [
+  {
+   "id": "education",
+   "title_ka": "განათლება და სწავლა",
+   "title_en": "Education",
+   "words": [
+    {
+     "en": "subject",
+     "pos": "n",
+     "ka": "სასწავლო საგანი",
+     "ex_en": "Maths is my favourite subject."
+    },
+    {
+     "en": "uniform",
+     "pos": "n",
+     "ka": "სასკოლო ფორმა",
+     "ex_en": "Do you wear a uniform at school?"
+    },
+    {
+     "en": "term",
+     "pos": "n",
+     "ka": "სასწავლო პერიოდი (ტრიმესტრი, სემესტრი)",
+     "ex_en": "The autumn term starts in September."
+    },
+    {
+     "en": "revise",
+     "pos": "v",
+     "ka": "მასალის გამეორება (გამოცდისთვის)",
+     "ex_en": "I need to revise for my history exam."
+    },
+    {
+     "en": "pass",
+     "pos": "v",
+     "ka": "ჩაბარება (გამოცდის)",
+     "ex_en": "She passed all her exams last year."
+    },
+    {
+     "en": "fail",
+     "pos": "v",
+     "ka": "ჩაჭრა (გამოცდაზე)",
+     "ex_en": "He failed his driving test twice."
+    },
+    {
+     "en": "degree",
+     "pos": "n",
+     "ka": "უნივერსიტეტის ხარისხი (დიპლომი)",
+     "ex_en": "She has a degree in biology."
+    },
+    {
+     "en": "graduate",
+     "pos": "v",
+     "ka": "სასწავლებლის დამთავრება",
+     "ex_en": "He graduated from university in 2020."
+    },
+    {
+     "en": "knowledge",
+     "pos": "n",
+     "ka": "ცოდნა",
+     "ex_en": "Reading improves your general knowledge."
+    },
+    {
+     "en": "improve",
+     "pos": "v",
+     "ka": "გაუმჯობესება",
+     "ex_en": "I want to improve my English."
+    },
+    {
+     "en": "mark",
+     "pos": "n",
+     "ka": "ნიშანი, შეფასება",
+     "ex_en": "I got a good mark in my test."
+    },
+    {
+     "en": "attend",
+     "pos": "v",
+     "ka": "დასწრება",
+     "ex_en": "All students must attend the lessons."
+    },
+    {
+     "en": "essay",
+     "pos": "n",
+     "ka": "თხზულება, ესე",
+     "ex_en": "We had to write an essay about our town."
+    },
+    {
+     "en": "skill",
+     "pos": "n",
+     "ka": "უნარი",
+     "ex_en": "Writing is an important skill."
+    },
+    {
+     "en": "notes",
+     "pos": "n",
+     "ka": "ჩანაწერები, კონსპექტი",
+     "ex_en": "Can I borrow your notes from yesterday?"
+    },
+    {
+     "en": "explain",
+     "pos": "v",
+     "ka": "ახსნა",
+     "ex_en": "The teacher explained the rule again."
+    },
+    {
+     "en": "certificate",
+     "pos": "n",
+     "ka": "სერტიფიკატი, მოწმობა",
+     "ex_en": "You will receive a certificate at the end of the course."
+    },
+    {
+     "en": "scholarship",
+     "pos": "n",
+     "ka": "სტიპენდია",
+     "ex_en": "She won a scholarship to study in London."
+    },
+    {
+     "en": "pupil",
+     "pos": "n",
+     "ka": "მოსწავლე",
+     "ex_en": "There are thirty pupils in my class."
+    },
+    {
+     "en": "headteacher",
+     "pos": "n",
+     "ka": "სკოლის დირექტორი",
+     "ex_en": "The headteacher spoke to all the parents."
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title_ka": "სამუშაო და პროფესია",
+   "title_en": "Work and jobs",
+   "words": [
+    {
+     "en": "employee",
+     "pos": "n",
+     "ka": "თანამშრომელი, დასაქმებული",
+     "ex_en": "The company has two hundred employees."
+    },
+    {
+     "en": "employer",
+     "pos": "n",
+     "ka": "დამსაქმებელი",
+     "ex_en": "My employer pays for my English lessons."
+    },
+    {
+     "en": "salary",
+     "pos": "n",
+     "ka": "ხელფასი",
+     "ex_en": "Teachers want a higher salary."
+    },
+    {
+     "en": "apply",
+     "pos": "v",
+     "ka": "განაცხადის შეტანა (სამსახურზე, სწავლაზე)",
+     "ex_en": "She applied for a job at the bank."
+    },
+    {
+     "en": "interview",
+     "pos": "n",
+     "ka": "გასაუბრება",
+     "ex_en": "I have a job interview on Monday."
+    },
+    {
+     "en": "experience",
+     "pos": "n",
+     "ka": "გამოცდილება",
+     "ex_en": "Do you have any experience of working with children?"
+    },
+    {
+     "en": "career",
+     "pos": "n",
+     "ka": "კარიერა",
+     "ex_en": "He started his career as a journalist."
+    },
+    {
+     "en": "colleague",
+     "pos": "n",
+     "ka": "კოლეგა",
+     "ex_en": "I often have lunch with my colleagues."
+    },
+    {
+     "en": "retire",
+     "pos": "v",
+     "ka": "პენსიაზე გასვლა",
+     "ex_en": "My grandfather retired at the age of sixty-five."
+    },
+    {
+     "en": "unemployed",
+     "pos": "adj",
+     "ka": "უმუშევარი",
+     "ex_en": "He has been unemployed for six months."
+    },
+    {
+     "en": "manager",
+     "pos": "n",
+     "ka": "მენეჯერი, ხელმძღვანელი",
+     "ex_en": "I'd like to speak to the manager."
+    },
+    {
+     "en": "responsible",
+     "pos": "adj",
+     "ka": "პასუხისმგებელი",
+     "ex_en": "She is responsible for the whole project."
+    },
+    {
+     "en": "part-time",
+     "pos": "adj",
+     "ka": "ნახევარ განაკვეთზე",
+     "ex_en": "He has a part-time job in a café."
+    },
+    {
+     "en": "earn",
+     "pos": "v",
+     "ka": "(ფულის) გამომუშავება",
+     "ex_en": "How much does a nurse earn?"
+    },
+    {
+     "en": "hire",
+     "pos": "v",
+     "ka": "დაქირავება (სამუშაოზე აყვანა)",
+     "ex_en": "The shop hired three new people."
+    },
+    {
+     "en": "deadline",
+     "pos": "n",
+     "ka": "ბოლო ვადა",
+     "ex_en": "The deadline for the project is Friday."
+    },
+    {
+     "en": "promotion",
+     "pos": "n",
+     "ka": "დაწინაურება (თანამდებობაზე)",
+     "ex_en": "She got a promotion after two years."
+    },
+    {
+     "en": "qualification",
+     "pos": "n",
+     "ka": "კვალიფიკაცია",
+     "ex_en": "You need a teaching qualification for this job."
+    },
+    {
+     "en": "staff",
+     "pos": "n",
+     "ka": "პერსონალი, თანამშრომლები (ერთად)",
+     "ex_en": "The hotel staff were very friendly."
+    },
+    {
+     "en": "customer",
+     "pos": "n",
+     "ka": "კლიენტი, მყიდველი",
+     "ex_en": "The shop was full of customers."
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "title_ka": "მოგზაურობა და ტრანსპორტი",
+   "title_en": "Travel and transport",
+   "words": [
+    {
+     "en": "journey",
+     "pos": "n",
+     "ka": "მგზავრობა (ერთი ადგილიდან მეორემდე)",
+     "ex_en": "The journey to the coast takes four hours."
+    },
+    {
+     "en": "luggage",
+     "pos": "n",
+     "ka": "ბარგი",
+     "ex_en": "How much luggage can I take on the plane?"
+    },
+    {
+     "en": "destination",
+     "pos": "n",
+     "ka": "დანიშნულების ადგილი",
+     "ex_en": "Paris is a popular tourist destination."
+    },
+    {
+     "en": "book",
+     "pos": "v",
+     "ka": "დაჯავშნა",
+     "ex_en": "We booked a hotel near the beach."
+    },
+    {
+     "en": "abroad",
+     "pos": "adv",
+     "ka": "საზღვარგარეთ",
+     "ex_en": "She wants to study abroad."
+    },
+    {
+     "en": "passenger",
+     "pos": "n",
+     "ka": "მგზავრი",
+     "ex_en": "The bus can carry fifty passengers."
+    },
+    {
+     "en": "delay",
+     "pos": "n",
+     "ka": "დაგვიანება, შეფერხება",
+     "ex_en": "There was a two-hour delay because of the snow."
+    },
+    {
+     "en": "departure",
+     "pos": "n",
+     "ka": "გამგზავრება",
+     "ex_en": "Check the departure time on your ticket."
+    },
+    {
+     "en": "arrival",
+     "pos": "n",
+     "ka": "ჩამოსვლა, ჩაფრენა",
+     "ex_en": "Our arrival in Rome was late at night."
+    },
+    {
+     "en": "accommodation",
+     "pos": "n",
+     "ka": "საცხოვრებელი ადგილი (სასტუმრო, ბინა)",
+     "ex_en": "The price includes flights and accommodation."
+    },
+    {
+     "en": "sightseeing",
+     "pos": "n",
+     "ka": "ღირსშესანიშნაობების დათვალიერება",
+     "ex_en": "We spent the afternoon sightseeing in the old town."
+    },
+    {
+     "en": "guide",
+     "pos": "n",
+     "ka": "გიდი, მეგზური",
+     "ex_en": "Our guide told us about the history of the castle."
+    },
+    {
+     "en": "platform",
+     "pos": "n",
+     "ka": "ბაქანი (სადგურზე)",
+     "ex_en": "The train leaves from platform 3."
+    },
+    {
+     "en": "souvenir",
+     "pos": "n",
+     "ka": "სუვენირი",
+     "ex_en": "I bought a small souvenir for my sister."
+    },
+    {
+     "en": "crowded",
+     "pos": "adj",
+     "ka": "ხალხმრავალი",
+     "ex_en": "The beach was very crowded in August."
+    },
+    {
+     "en": "explore",
+     "pos": "v",
+     "ka": "(ახალი ადგილის) დათვალიერება, შესწავლა",
+     "ex_en": "We hired bikes to explore the island."
+    },
+    {
+     "en": "flight",
+     "pos": "n",
+     "ka": "ფრენა, რეისი",
+     "ex_en": "Our flight was cancelled."
+    },
+    {
+     "en": "route",
+     "pos": "n",
+     "ka": "მარშრუტი",
+     "ex_en": "Which is the fastest route to the airport?"
+    },
+    {
+     "en": "timetable",
+     "pos": "n",
+     "ka": "განრიგი (მატარებლის, ავტობუსის)",
+     "ex_en": "Look at the bus timetable."
+    },
+    {
+     "en": "customs",
+     "pos": "n",
+     "ka": "საბაჟო",
+     "ex_en": "We waited an hour at customs."
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title_ka": "ჯანმრთელობა",
+   "title_en": "Health",
+   "words": [
+    {
+     "en": "healthy",
+     "pos": "adj",
+     "ka": "ჯანსაღი, ჯანმრთელი",
+     "ex_en": "Fruit is part of a healthy diet."
+    },
+    {
+     "en": "illness",
+     "pos": "n",
+     "ka": "ავადმყოფობა",
+     "ex_en": "He missed school because of illness."
+    },
+    {
+     "en": "pain",
+     "pos": "n",
+     "ka": "ტკივილი",
+     "ex_en": "I have a pain in my back."
+    },
+    {
+     "en": "medicine",
+     "pos": "n",
+     "ka": "წამალი",
+     "ex_en": "Take this medicine three times a day."
+    },
+    {
+     "en": "prescription",
+     "pos": "n",
+     "ka": "ექიმის რეცეპტი (დანიშნულება)",
+     "ex_en": "You can't buy this drug without a prescription."
+    },
+    {
+     "en": "recover",
+     "pos": "v",
+     "ka": "გამოჯანმრთელება",
+     "ex_en": "She recovered quickly after the operation."
+    },
+    {
+     "en": "injury",
+     "pos": "n",
+     "ka": "დაზიანება, ტრავმა",
+     "ex_en": "He can't play because of a knee injury."
+    },
+    {
+     "en": "exercise",
+     "pos": "n",
+     "ka": "ფიზიკური ვარჯიში",
+     "ex_en": "Regular exercise is good for your heart."
+    },
+    {
+     "en": "diet",
+     "pos": "n",
+     "ka": "კვების რაციონი; დიეტა",
+     "ex_en": "A good diet includes vegetables."
+    },
+    {
+     "en": "symptom",
+     "pos": "n",
+     "ka": "სიმპტომი",
+     "ex_en": "A high temperature is a symptom of flu."
+    },
+    {
+     "en": "cough",
+     "pos": "n",
+     "ka": "ხველა",
+     "ex_en": "I've had a bad cough for a week."
+    },
+    {
+     "en": "fever",
+     "pos": "n",
+     "ka": "სიცხე (მაღალი ტემპერატურა)",
+     "ex_en": "The child has a fever."
+    },
+    {
+     "en": "appointment",
+     "pos": "n",
+     "ka": "დათქმული ვიზიტი, ჩაწერა (ექიმთან)",
+     "ex_en": "I've made an appointment with the dentist."
+    },
+    {
+     "en": "patient",
+     "pos": "n",
+     "ka": "პაციენტი",
+     "ex_en": "The doctor sees thirty patients a day."
+    },
+    {
+     "en": "treatment",
+     "pos": "n",
+     "ka": "მკურნალობა",
+     "ex_en": "The treatment lasted three months."
+    },
+    {
+     "en": "stress",
+     "pos": "n",
+     "ka": "სტრესი",
+     "ex_en": "Exams can cause a lot of stress."
+    },
+    {
+     "en": "habit",
+     "pos": "n",
+     "ka": "ჩვევა",
+     "ex_en": "Smoking is a bad habit."
+    },
+    {
+     "en": "nurse",
+     "pos": "n",
+     "ka": "ექთანი",
+     "ex_en": "The nurse took my temperature."
+    },
+    {
+     "en": "ache",
+     "pos": "v",
+     "ka": "ტკივება (მტკივა)",
+     "ex_en": "My legs ache after the long walk."
+    },
+    {
+     "en": "ambulance",
+     "pos": "n",
+     "ka": "სასწრაფო დახმარების მანქანა",
+     "ex_en": "Call an ambulance!"
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "title_ka": "გარემო და ბუნება",
+   "title_en": "The environment",
+   "words": [
+    {
+     "en": "pollution",
+     "pos": "n",
+     "ka": "დაბინძურება",
+     "ex_en": "Air pollution is a big problem in cities."
+    },
+    {
+     "en": "recycle",
+     "pos": "v",
+     "ka": "გადამუშავება (ხელმეორედ გამოსაყენებლად)",
+     "ex_en": "We recycle paper and glass."
+    },
+    {
+     "en": "waste",
+     "pos": "n",
+     "ka": "ნარჩენები",
+     "ex_en": "Factories produce a lot of waste."
+    },
+    {
+     "en": "climate",
+     "pos": "n",
+     "ka": "კლიმატი",
+     "ex_en": "The climate is changing."
+    },
+    {
+     "en": "protect",
+     "pos": "v",
+     "ka": "დაცვა",
+     "ex_en": "We must protect the forests."
+    },
+    {
+     "en": "endangered",
+     "pos": "adj",
+     "ka": "გადაშენების საფრთხის ქვეშ მყოფი",
+     "ex_en": "The snow leopard is an endangered animal."
+    },
+    {
+     "en": "species",
+     "pos": "n",
+     "ka": "სახეობა",
+     "ex_en": "There are many species of birds in this park."
+    },
+    {
+     "en": "flood",
+     "pos": "n",
+     "ka": "წყალდიდობა",
+     "ex_en": "The flood destroyed many houses."
+    },
+    {
+     "en": "drought",
+     "pos": "n",
+     "ka": "გვალვა",
+     "ex_en": "There was no rain during the long drought."
+    },
+    {
+     "en": "energy",
+     "pos": "n",
+     "ka": "ენერგია",
+     "ex_en": "Solar energy is clean."
+    },
+    {
+     "en": "renewable",
+     "pos": "adj",
+     "ka": "განახლებადი",
+     "ex_en": "Wind is a renewable source of energy."
+    },
+    {
+     "en": "environment",
+     "pos": "n",
+     "ka": "გარემო",
+     "ex_en": "Plastic bags are bad for the environment."
+    },
+    {
+     "en": "wildlife",
+     "pos": "n",
+     "ka": "ველური ბუნება (ცხოველები, მცენარეები)",
+     "ex_en": "The national park is full of wildlife."
+    },
+    {
+     "en": "destroy",
+     "pos": "v",
+     "ka": "განადგურება",
+     "ex_en": "The fire destroyed a large part of the forest."
+    },
+    {
+     "en": "reduce",
+     "pos": "v",
+     "ka": "შემცირება",
+     "ex_en": "We should reduce the amount of plastic we use."
+    },
+    {
+     "en": "disappear",
+     "pos": "v",
+     "ka": "გაქრობა",
+     "ex_en": "Many glaciers may disappear by 2100."
+    },
+    {
+     "en": "earthquake",
+     "pos": "n",
+     "ka": "მიწისძვრა",
+     "ex_en": "The earthquake was felt in the whole region."
+    },
+    {
+     "en": "rubbish",
+     "pos": "n",
+     "ka": "ნაგავი",
+     "ex_en": "Don't leave rubbish on the beach."
+    },
+    {
+     "en": "planet",
+     "pos": "n",
+     "ka": "პლანეტა",
+     "ex_en": "We have only one planet."
+    },
+    {
+     "en": "shortage",
+     "pos": "n",
+     "ka": "ნაკლებობა, დეფიციტი",
+     "ex_en": "There is a water shortage in summer."
+    }
+   ]
+  },
+  {
+   "id": "technology",
+   "title_ka": "ტექნოლოგია და მედია",
+   "title_en": "Technology and media",
+   "words": [
+    {
+     "en": "device",
+     "pos": "n",
+     "ka": "მოწყობილობა",
+     "ex_en": "Phones and tablets are mobile devices."
+    },
+    {
+     "en": "download",
+     "pos": "v",
+     "ka": "ჩამოტვირთვა",
+     "ex_en": "You can download the app for free."
+    },
+    {
+     "en": "screen",
+     "pos": "n",
+     "ka": "ეკრანი",
+     "ex_en": "Don't sit too close to the screen."
+    },
+    {
+     "en": "password",
+     "pos": "n",
+     "ka": "პაროლი",
+     "ex_en": "Never tell anyone your password."
+    },
+    {
+     "en": "website",
+     "pos": "n",
+     "ka": "ვებგვერდი",
+     "ex_en": "You can find the timetable on our website."
+    },
+    {
+     "en": "invent",
+     "pos": "v",
+     "ka": "გამოგონება",
+     "ex_en": "Who invented the telephone?"
+    },
+    {
+     "en": "inventor",
+     "pos": "n",
+     "ka": "გამომგონებელი",
+     "ex_en": "Edison was a famous inventor."
+    },
+    {
+     "en": "charge",
+     "pos": "v",
+     "ka": "დატენვა (ბატარეის)",
+     "ex_en": "I need to charge my phone."
+    },
+    {
+     "en": "search",
+     "pos": "v",
+     "ka": "ძებნა",
+     "ex_en": "I searched the internet for information."
+    },
+    {
+     "en": "article",
+     "pos": "n",
+     "ka": "სტატია",
+     "ex_en": "I read an interesting article about sleep."
+    },
+    {
+     "en": "journalist",
+     "pos": "n",
+     "ka": "ჟურნალისტი",
+     "ex_en": "The journalist interviewed the minister."
+    },
+    {
+     "en": "advertisement",
+     "pos": "n",
+     "ka": "რეკლამა",
+     "ex_en": "There are too many advertisements on TV."
+    },
+    {
+     "en": "broadcast",
+     "pos": "v",
+     "ka": "გადაცემა (ეთერში), ტრანსლირება",
+     "ex_en": "The match will be broadcast live."
+    },
+    {
+     "en": "channel",
+     "pos": "n",
+     "ka": "არხი",
+     "ex_en": "What's on the other channel?"
+    },
+    {
+     "en": "headline",
+     "pos": "n",
+     "ka": "სათაური (გაზეთში, საინფორმაციო გამოშვებაში)",
+     "ex_en": "The story was in all the headlines."
+    },
+    {
+     "en": "share",
+     "pos": "v",
+     "ka": "გაზიარება",
+     "ex_en": "She shared the photos with her friends."
+    },
+    {
+     "en": "keyboard",
+     "pos": "n",
+     "ka": "კლავიატურა",
+     "ex_en": "This keyboard has Georgian letters."
+    },
+    {
+     "en": "update",
+     "pos": "v",
+     "ka": "განახლება",
+     "ex_en": "Update your app to get the new features."
+    },
+    {
+     "en": "signal",
+     "pos": "n",
+     "ka": "სიგნალი (კავშირის)",
+     "ex_en": "There's no phone signal in the mountains."
+    },
+    {
+     "en": "audience",
+     "pos": "n",
+     "ka": "აუდიტორია, მაყურებლები",
+     "ex_en": "The programme has a large audience."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title_ka": "საკვები და მზადება",
+   "title_en": "Food and cooking",
+   "words": [
+    {
+     "en": "recipe",
+     "pos": "n",
+     "ka": "რეცეპტი (კერძის მომზადების)",
+     "ex_en": "This is my grandmother's recipe for khachapuri."
+    },
+    {
+     "en": "ingredient",
+     "pos": "n",
+     "ka": "ინგრედიენტი",
+     "ex_en": "Mix all the ingredients in a bowl."
+    },
+    {
+     "en": "boil",
+     "pos": "v",
+     "ka": "მოხარშვა; ადუღება",
+     "ex_en": "Boil the eggs for ten minutes."
+    },
+    {
+     "en": "fry",
+     "pos": "v",
+     "ka": "შეწვა (ტაფაზე)",
+     "ex_en": "Fry the onions in a little oil."
+    },
+    {
+     "en": "bake",
+     "pos": "v",
+     "ka": "გამოცხობა",
+     "ex_en": "She bakes bread every Sunday."
+    },
+    {
+     "en": "flour",
+     "pos": "n",
+     "ka": "ფქვილი",
+     "ex_en": "You need flour, eggs and milk for pancakes."
+    },
+    {
+     "en": "vegetable",
+     "pos": "n",
+     "ka": "ბოსტნეული",
+     "ex_en": "Eat more fruit and vegetables."
+    },
+    {
+     "en": "meal",
+     "pos": "n",
+     "ka": "ჭამა (საუზმე, სადილი ან ვახშამი)",
+     "ex_en": "Breakfast is the most important meal of the day."
+    },
+    {
+     "en": "dish",
+     "pos": "n",
+     "ka": "კერძი",
+     "ex_en": "Khinkali is a traditional Georgian dish."
+    },
+    {
+     "en": "tasty",
+     "pos": "adj",
+     "ka": "გემრიელი",
+     "ex_en": "The soup was very tasty."
+    },
+    {
+     "en": "spicy",
+     "pos": "adj",
+     "ka": "ცხარე",
+     "ex_en": "I don't like spicy food."
+    },
+    {
+     "en": "waiter",
+     "pos": "n",
+     "ka": "მიმტანი, ოფიციანტი",
+     "ex_en": "The waiter brought us the menu."
+    },
+    {
+     "en": "order",
+     "pos": "v",
+     "ka": "შეკვეთა",
+     "ex_en": "We ordered pizza and salad."
+    },
+    {
+     "en": "bill",
+     "pos": "n",
+     "ka": "ანგარიში (რესტორანში)",
+     "ex_en": "Can we have the bill, please?"
+    },
+    {
+     "en": "dessert",
+     "pos": "n",
+     "ka": "დესერტი",
+     "ex_en": "We had ice cream for dessert."
+    },
+    {
+     "en": "vegetarian",
+     "pos": "n",
+     "ka": "ვეგეტარიანელი",
+     "ex_en": "My sister is a vegetarian, so she doesn't eat meat."
+    },
+    {
+     "en": "fresh",
+     "pos": "adj",
+     "ka": "ახალი, ახლად მოკრეფილი ან გამომცხვარი",
+     "ex_en": "We buy fresh bread every morning."
+    },
+    {
+     "en": "slice",
+     "pos": "n",
+     "ka": "ნაჭერი (თხელი)",
+     "ex_en": "Would you like a slice of cake?"
+    },
+    {
+     "en": "hungry",
+     "pos": "adj",
+     "ka": "მშიერი",
+     "ex_en": "I'm hungry — let's eat."
+    },
+    {
+     "en": "taste",
+     "pos": "v",
+     "ka": "გასინჯვა (გემოს)",
+     "ex_en": "Taste the sauce and add some salt."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title_ka": "სახლი და ყოველდღიური ცხოვრება",
+   "title_en": "Home and daily life",
+   "words": [
+    {
+     "en": "neighbour",
+     "pos": "n",
+     "ka": "მეზობელი",
+     "ex_en": "Our neighbours are very quiet."
+    },
+    {
+     "en": "rent",
+     "pos": "n",
+     "ka": "ქირა (ბინის)",
+     "ex_en": "The rent is paid every month."
+    },
+    {
+     "en": "furniture",
+     "pos": "n",
+     "ka": "ავეჯი",
+     "ex_en": "We bought new furniture for the living room."
+    },
+    {
+     "en": "tidy",
+     "pos": "adj",
+     "ka": "მოწესრიგებული, დალაგებული",
+     "ex_en": "Keep your room tidy."
+    },
+    {
+     "en": "housework",
+     "pos": "n",
+     "ka": "საოჯახო საქმე",
+     "ex_en": "Everyone in our family helps with the housework."
+    },
+    {
+     "en": "flat",
+     "pos": "n",
+     "ka": "ბინა",
+     "ex_en": "They live in a flat on the fifth floor."
+    },
+    {
+     "en": "ceiling",
+     "pos": "n",
+     "ka": "ჭერი",
+     "ex_en": "The room has a very high ceiling."
+    },
+    {
+     "en": "comfortable",
+     "pos": "adj",
+     "ka": "კომფორტული, მოხერხებული",
+     "ex_en": "This sofa is really comfortable."
+    },
+    {
+     "en": "move",
+     "pos": "v",
+     "ka": "გადასვლა (ახალ საცხოვრებელში)",
+     "ex_en": "We moved to Tbilisi last year."
+    },
+    {
+     "en": "suburb",
+     "pos": "n",
+     "ka": "გარეუბანი",
+     "ex_en": "They live in a quiet suburb."
+    },
+    {
+     "en": "noisy",
+     "pos": "adj",
+     "ka": "ხმაურიანი",
+     "ex_en": "The street is very noisy at night."
+    },
+    {
+     "en": "routine",
+     "pos": "n",
+     "ka": "დღის რეჟიმი, ყოველდღიური წესრიგი",
+     "ex_en": "My morning routine starts at seven."
+    },
+    {
+     "en": "borrow",
+     "pos": "v",
+     "ka": "ვინმესგან სესხად (თხოვებით) აღება",
+     "ex_en": "Can I borrow your pen?"
+    },
+    {
+     "en": "lend",
+     "pos": "v",
+     "ka": "ვინმესთვის სესხად (თხოვებით) მიცემა",
+     "ex_en": "Can you lend me some money?"
+    },
+    {
+     "en": "repair",
+     "pos": "v",
+     "ka": "შეკეთება",
+     "ex_en": "My dad repaired the washing machine."
+    },
+    {
+     "en": "cupboard",
+     "pos": "n",
+     "ka": "კარადა (ჭურჭლის, ნივთების)",
+     "ex_en": "The cups are in the cupboard."
+    },
+    {
+     "en": "own",
+     "pos": "v",
+     "ka": "ფლობა (საკუთრებაში ქონა)",
+     "ex_en": "They own a small house in the village."
+    },
+    {
+     "en": "view",
+     "pos": "n",
+     "ka": "ხედი",
+     "ex_en": "There's a beautiful view of the sea from our balcony."
+    },
+    {
+     "en": "electricity",
+     "pos": "n",
+     "ka": "ელექტროენერგია, დენი",
+     "ex_en": "The electricity went off during the storm."
+    },
+    {
+     "en": "share",
+     "pos": "v",
+     "ka": "გაყოფა, ერთად გამოყენება (ოთახის და ა.შ.)",
+     "ex_en": "I share a bedroom with my brother."
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "title_ka": "სპორტი და თავისუფალი დრო",
+   "title_en": "Sport and free time",
+   "words": [
+    {
+     "en": "hobby",
+     "pos": "n",
+     "ka": "ჰობი, გატაცება",
+     "ex_en": "My hobby is photography."
+    },
+    {
+     "en": "competition",
+     "pos": "n",
+     "ka": "შეჯიბრი, კონკურსი",
+     "ex_en": "She won a singing competition."
+    },
+    {
+     "en": "team",
+     "pos": "n",
+     "ka": "გუნდი",
+     "ex_en": "Our team plays every Saturday."
+    },
+    {
+     "en": "coach",
+     "pos": "n",
+     "ka": "მწვრთნელი",
+     "ex_en": "The coach was happy with the players."
+    },
+    {
+     "en": "win",
+     "pos": "v",
+     "ka": "მოგება",
+     "ex_en": "I hope our team will win the cup."
+    },
+    {
+     "en": "lose",
+     "pos": "v",
+     "ka": "წაგება",
+     "ex_en": "If we lose this match, we are out of the competition."
+    },
+    {
+     "en": "score",
+     "pos": "v",
+     "ka": "გატანა (გოლის), ქულის მოპოვება",
+     "ex_en": "He scored two goals."
+    },
+    {
+     "en": "match",
+     "pos": "n",
+     "ka": "მატჩი, თამაში",
+     "ex_en": "Did you watch the match last night?"
+    },
+    {
+     "en": "fan",
+     "pos": "n",
+     "ka": "გულშემატკივარი, თაყვანისმცემელი",
+     "ex_en": "Thousands of fans came to the stadium."
+    },
+    {
+     "en": "equipment",
+     "pos": "n",
+     "ka": "აღჭურვილობა",
+     "ex_en": "Skiing equipment is very expensive."
+    },
+    {
+     "en": "collect",
+     "pos": "v",
+     "ka": "შეგროვება, კოლექციონირება",
+     "ex_en": "He collects old coins."
+    },
+    {
+     "en": "relax",
+     "pos": "v",
+     "ka": "დასვენება, მოდუნება",
+     "ex_en": "I relax by listening to music."
+    },
+    {
+     "en": "join",
+     "pos": "v",
+     "ka": "გაწევრიანება, შეერთება",
+     "ex_en": "I joined the school chess club."
+    },
+    {
+     "en": "prize",
+     "pos": "n",
+     "ka": "პრიზი",
+     "ex_en": "The first prize is a new bike."
+    },
+    {
+     "en": "referee",
+     "pos": "n",
+     "ka": "მსაჯი",
+     "ex_en": "The referee gave him a yellow card."
+    },
+    {
+     "en": "championship",
+     "pos": "n",
+     "ka": "ჩემპიონატი",
+     "ex_en": "They won the European Championship."
+    },
+    {
+     "en": "train",
+     "pos": "v",
+     "ka": "ვარჯიში (რეგულარული)",
+     "ex_en": "She trains every day before school."
+    },
+    {
+     "en": "leisure",
+     "pos": "n",
+     "ka": "თავისუფალი დრო, დასვენება",
+     "ex_en": "What do you do in your leisure time?"
+    },
+    {
+     "en": "musical instrument",
+     "pos": "n",
+     "ka": "მუსიკალური ინსტრუმენტი",
+     "ex_en": "Do you play a musical instrument?"
+    },
+    {
+     "en": "member",
+     "pos": "n",
+     "ka": "წევრი",
+     "ex_en": "She is a member of the swimming club."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "title_ka": "ადამიანები და ურთიერთობები",
+   "title_en": "People and relationships",
+   "words": [
+    {
+     "en": "friendship",
+     "pos": "n",
+     "ka": "მეგობრობა",
+     "ex_en": "Their friendship started at school."
+    },
+    {
+     "en": "relative",
+     "pos": "n",
+     "ka": "ნათესავი",
+     "ex_en": "We visit our relatives at New Year."
+    },
+    {
+     "en": "generous",
+     "pos": "adj",
+     "ka": "გულუხვი",
+     "ex_en": "She is very generous with her time."
+    },
+    {
+     "en": "honest",
+     "pos": "adj",
+     "ka": "პატიოსანი, გულწრფელი",
+     "ex_en": "Please give me an honest answer."
+    },
+    {
+     "en": "shy",
+     "pos": "adj",
+     "ka": "მორცხვი",
+     "ex_en": "He is too shy to speak in class."
+    },
+    {
+     "en": "polite",
+     "pos": "adj",
+     "ka": "თავაზიანი",
+     "ex_en": "It's polite to say thank you."
+    },
+    {
+     "en": "rude",
+     "pos": "adj",
+     "ka": "უხეში, უზრდელი",
+     "ex_en": "Don't be rude to your teacher."
+    },
+    {
+     "en": "patient",
+     "pos": "adj",
+     "ka": "მომთმენი",
+     "ex_en": "Be patient — the bus will come soon."
+    },
+    {
+     "en": "confident",
+     "pos": "adj",
+     "ka": "თავდაჯერებული",
+     "ex_en": "She felt confident before the exam."
+    },
+    {
+     "en": "argue",
+     "pos": "v",
+     "ka": "კამათი, ჩხუბი (სიტყვიერი)",
+     "ex_en": "My brother and I argue about everything."
+    },
+    {
+     "en": "trust",
+     "pos": "v",
+     "ka": "ნდობა",
+     "ex_en": "I trust my best friend completely."
+    },
+    {
+     "en": "respect",
+     "pos": "n",
+     "ka": "პატივისცემა",
+     "ex_en": "Children should show respect to older people."
+    },
+    {
+     "en": "reliable",
+     "pos": "adj",
+     "ka": "საიმედო",
+     "ex_en": "He is a reliable friend — he always helps."
+    },
+    {
+     "en": "childhood",
+     "pos": "n",
+     "ka": "ბავშვობა",
+     "ex_en": "I spent my childhood in a village."
+    },
+    {
+     "en": "marry",
+     "pos": "v",
+     "ka": "დაქორწინება",
+     "ex_en": "They married in 2015."
+    },
+    {
+     "en": "similar",
+     "pos": "adj",
+     "ka": "მსგავსი",
+     "ex_en": "My sister and I have similar interests."
+    },
+    {
+     "en": "support",
+     "pos": "v",
+     "ka": "მხარდაჭერა",
+     "ex_en": "My parents always support me."
+    },
+    {
+     "en": "lonely",
+     "pos": "adj",
+     "ka": "მარტოსული",
+     "ex_en": "She felt lonely in the new city."
+    },
+    {
+     "en": "selfish",
+     "pos": "adj",
+     "ka": "ეგოისტი, თავკერძა",
+     "ex_en": "It was selfish of him to eat all the cake."
+    },
+    {
+     "en": "cheerful",
+     "pos": "adj",
+     "ka": "მხიარული, ხალისიანი",
+     "ex_en": "She is always cheerful in the morning."
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "title_ka": "საყიდლები და ფული",
+   "title_en": "Shopping and money",
+   "words": [
+    {
+     "en": "price",
+     "pos": "n",
+     "ka": "ფასი",
+     "ex_en": "The price of bread has gone up."
+    },
+    {
+     "en": "cheap",
+     "pos": "adj",
+     "ka": "იაფი",
+     "ex_en": "These shoes were really cheap."
+    },
+    {
+     "en": "expensive",
+     "pos": "adj",
+     "ka": "ძვირი",
+     "ex_en": "London is an expensive city."
+    },
+    {
+     "en": "discount",
+     "pos": "n",
+     "ka": "ფასდაკლება",
+     "ex_en": "Students get a ten per cent discount."
+    },
+    {
+     "en": "afford",
+     "pos": "v",
+     "ka": "(ფინანსურად) შეძლება",
+     "ex_en": "We can't afford a new car."
+    },
+    {
+     "en": "receipt",
+     "pos": "n",
+     "ka": "ქვითარი, ჩეკი",
+     "ex_en": "Keep the receipt in case you want to return it."
+    },
+    {
+     "en": "refund",
+     "pos": "n",
+     "ka": "თანხის დაბრუნება",
+     "ex_en": "The shop gave me a full refund."
+    },
+    {
+     "en": "cash",
+     "pos": "n",
+     "ka": "ნაღდი ფული",
+     "ex_en": "Can I pay in cash?"
+    },
+    {
+     "en": "spend",
+     "pos": "v",
+     "ka": "დახარჯვა",
+     "ex_en": "How much do you spend on clothes?"
+    },
+    {
+     "en": "save",
+     "pos": "v",
+     "ka": "(ფულის) დაზოგვა, შეგროვება",
+     "ex_en": "I want to save money for a new laptop."
+    },
+    {
+     "en": "bargain",
+     "pos": "n",
+     "ka": "იაფად ნაყიდი კარგი ნივთი (ხელსაყრელი შენაძენი)",
+     "ex_en": "This jacket was a real bargain."
+    },
+    {
+     "en": "queue",
+     "pos": "n",
+     "ka": "რიგი",
+     "ex_en": "There was a long queue at the checkout."
+    },
+    {
+     "en": "size",
+     "pos": "n",
+     "ka": "ზომა",
+     "ex_en": "Do you have these jeans in a bigger size?"
+    },
+    {
+     "en": "try on",
+     "pos": "v",
+     "ka": "მოზომება",
+     "ex_en": "Can I try on this dress?"
+    },
+    {
+     "en": "shop assistant",
+     "pos": "n",
+     "ka": "გამყიდველი (მაღაზიაში)",
+     "ex_en": "The shop assistant helped me find a present."
+    },
+    {
+     "en": "pay",
+     "pos": "v",
+     "ka": "გადახდა",
+     "ex_en": "You can pay by card or in cash."
+    },
+    {
+     "en": "wallet",
+     "pos": "n",
+     "ka": "საფულე",
+     "ex_en": "I left my wallet at home."
+    },
+    {
+     "en": "brand",
+     "pos": "n",
+     "ka": "ბრენდი, სავაჭრო ნიშანი",
+     "ex_en": "Which brand of phone do you have?"
+    },
+    {
+     "en": "cost",
+     "pos": "v",
+     "ka": "ღირს (ფასად)",
+     "ex_en": "How much does this book cost?"
+    },
+    {
+     "en": "waste",
+     "pos": "v",
+     "ka": "ფუჭად ხარჯვა",
+     "ex_en": "Don't waste your money on things you don't need."
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "title_ka": "კულტურა და ხელოვნება",
+   "title_en": "Culture and the arts",
+   "words": [
+    {
+     "en": "museum",
+     "pos": "n",
+     "ka": "მუზეუმი",
+     "ex_en": "The museum is closed on Mondays."
+    },
+    {
+     "en": "exhibition",
+     "pos": "n",
+     "ka": "გამოფენა",
+     "ex_en": "There's a photo exhibition at the gallery."
+    },
+    {
+     "en": "painting",
+     "pos": "n",
+     "ka": "ნახატი (ფერწერული)",
+     "ex_en": "This painting is by Pirosmani."
+    },
+    {
+     "en": "sculpture",
+     "pos": "n",
+     "ka": "ქანდაკება",
+     "ex_en": "There is a bronze sculpture in the square."
+    },
+    {
+     "en": "novel",
+     "pos": "n",
+     "ka": "რომანი",
+     "ex_en": "She is reading a novel by Dickens."
+    },
+    {
+     "en": "poem",
+     "pos": "n",
+     "ka": "ლექსი",
+     "ex_en": "We learned a poem by heart."
+    },
+    {
+     "en": "performance",
+     "pos": "n",
+     "ka": "წარმოდგენა, შესრულება",
+     "ex_en": "The performance starts at eight."
+    },
+    {
+     "en": "stage",
+     "pos": "n",
+     "ka": "სცენა",
+     "ex_en": "The band came onto the stage."
+    },
+    {
+     "en": "festival",
+     "pos": "n",
+     "ka": "ფესტივალი",
+     "ex_en": "The jazz festival takes place every summer."
+    },
+    {
+     "en": "tradition",
+     "pos": "n",
+     "ka": "ტრადიცია",
+     "ex_en": "It is a tradition to sing at the table."
+    },
+    {
+     "en": "celebrate",
+     "pos": "v",
+     "ka": "აღნიშვნა (დღესასწაულის, მოვლენის)",
+     "ex_en": "How do you celebrate New Year?"
+    },
+    {
+     "en": "century",
+     "pos": "n",
+     "ka": "საუკუნე",
+     "ex_en": "The church was built in the twelfth century."
+    },
+    {
+     "en": "ancient",
+     "pos": "adj",
+     "ka": "უძველესი, ანტიკური",
+     "ex_en": "We visited an ancient city."
+    },
+    {
+     "en": "famous",
+     "pos": "adj",
+     "ka": "ცნობილი",
+     "ex_en": "She is a famous singer."
+    },
+    {
+     "en": "award",
+     "pos": "n",
+     "ka": "ჯილდო",
+     "ex_en": "The film won three awards."
+    },
+    {
+     "en": "composer",
+     "pos": "n",
+     "ka": "კომპოზიტორი",
+     "ex_en": "Mozart was an Austrian composer."
+    },
+    {
+     "en": "director",
+     "pos": "n",
+     "ka": "რეჟისორი",
+     "ex_en": "The director chose young actors for the film."
+    },
+    {
+     "en": "author",
+     "pos": "n",
+     "ka": "ავტორი",
+     "ex_en": "Who is the author of this book?"
+    },
+    {
+     "en": "concert",
+     "pos": "n",
+     "ka": "კონცერტი",
+     "ex_en": "We went to a rock concert."
+    },
+    {
+     "en": "ticket",
+     "pos": "n",
+     "ka": "ბილეთი",
+     "ex_en": "Tickets for the concert are sold out."
+    }
+   ]
+  }
+ ],
+ "families": [
+  {
+   "key": "create",
+   "forms": [
+    {
+     "en": "create",
+     "pos": "v",
+     "ka": "შექმნა"
+    },
+    {
+     "en": "creation",
+     "pos": "n",
+     "ka": "შექმნა, ქმნილება"
+    },
+    {
+     "en": "creative",
+     "pos": "adj",
+     "ka": "შემოქმედებითი"
+    },
+    {
+     "en": "creatively",
+     "pos": "adv",
+     "ka": "შემოქმედებითად"
+    }
+   ]
+  },
+  {
+   "key": "decide",
+   "forms": [
+    {
+     "en": "decide",
+     "pos": "v",
+     "ka": "გადაწყვეტა"
+    },
+    {
+     "en": "decision",
+     "pos": "n",
+     "ka": "გადაწყვეტილება"
+    },
+    {
+     "en": "decisive",
+     "pos": "adj",
+     "ka": "გადამწყვეტი; მტკიცე"
+    }
+   ]
+  },
+  {
+   "key": "succeed",
+   "forms": [
+    {
+     "en": "succeed",
+     "pos": "v",
+     "ka": "წარმატების მიღწევა"
+    },
+    {
+     "en": "success",
+     "pos": "n",
+     "ka": "წარმატება"
+    },
+    {
+     "en": "successful",
+     "pos": "adj",
+     "ka": "წარმატებული"
+    },
+    {
+     "en": "successfully",
+     "pos": "adv",
+     "ka": "წარმატებით"
+    }
+   ]
+  },
+  {
+   "key": "danger",
+   "forms": [
+    {
+     "en": "danger",
+     "pos": "n",
+     "ka": "საფრთხე"
+    },
+    {
+     "en": "dangerous",
+     "pos": "adj",
+     "ka": "საშიში"
+    },
+    {
+     "en": "dangerously",
+     "pos": "adv",
+     "ka": "სახიფათოდ"
+    },
+    {
+     "en": "endanger",
+     "pos": "v",
+     "ka": "საფრთხის შექმნა"
+    }
+   ]
+  },
+  {
+   "key": "act",
+   "forms": [
+    {
+     "en": "act",
+     "pos": "v",
+     "ka": "მოქმედება"
+    },
+    {
+     "en": "action",
+     "pos": "n",
+     "ka": "მოქმედება, ქმედება"
+    },
+    {
+     "en": "active",
+     "pos": "adj",
+     "ka": "აქტიური"
+    },
+    {
+     "en": "activity",
+     "pos": "n",
+     "ka": "საქმიანობა, აქტივობა"
+    }
+   ]
+  },
+  {
+   "key": "beauty",
+   "forms": [
+    {
+     "en": "beauty",
+     "pos": "n",
+     "ka": "სილამაზე"
+    },
+    {
+     "en": "beautiful",
+     "pos": "adj",
+     "ka": "ლამაზი"
+    },
+    {
+     "en": "beautifully",
+     "pos": "adv",
+     "ka": "ლამაზად"
+    }
+   ]
+  },
+  {
+   "key": "care",
+   "forms": [
+    {
+     "en": "care",
+     "pos": "n",
+     "ka": "ზრუნვა, სიფრთხილე"
+    },
+    {
+     "en": "careful",
+     "pos": "adj",
+     "ka": "ფრთხილი"
+    },
+    {
+     "en": "careless",
+     "pos": "adj",
+     "ka": "დაუდევარი"
+    },
+    {
+     "en": "carefully",
+     "pos": "adv",
+     "ka": "ფრთხილად"
+    }
+   ]
+  },
+  {
+   "key": "differ",
+   "forms": [
+    {
+     "en": "differ",
+     "pos": "v",
+     "ka": "განსხვავება (ზმნა)"
+    },
+    {
+     "en": "difference",
+     "pos": "n",
+     "ka": "განსხვავება"
+    },
+    {
+     "en": "different",
+     "pos": "adj",
+     "ka": "განსხვავებული"
+    },
+    {
+     "en": "differently",
+     "pos": "adv",
+     "ka": "განსხვავებულად"
+    }
+   ]
+  },
+  {
+   "key": "employ",
+   "forms": [
+    {
+     "en": "employ",
+     "pos": "v",
+     "ka": "დასაქმება"
+    },
+    {
+     "en": "employee",
+     "pos": "n",
+     "ka": "დასაქმებული"
+    },
+    {
+     "en": "employer",
+     "pos": "n",
+     "ka": "დამსაქმებელი"
+    },
+    {
+     "en": "employment",
+     "pos": "n",
+     "ka": "დასაქმება"
+    },
+    {
+     "en": "unemployed",
+     "pos": "adj",
+     "ka": "უმუშევარი"
+    }
+   ]
+  },
+  {
+   "key": "nature",
+   "forms": [
+    {
+     "en": "nature",
+     "pos": "n",
+     "ka": "ბუნება"
+    },
+    {
+     "en": "natural",
+     "pos": "adj",
+     "ka": "ბუნებრივი"
+    },
+    {
+     "en": "naturally",
+     "pos": "adv",
+     "ka": "ბუნებრივად"
+    }
+   ]
+  },
+  {
+   "key": "inform",
+   "forms": [
+    {
+     "en": "inform",
+     "pos": "v",
+     "ka": "ინფორმირება, შეტყობინება"
+    },
+    {
+     "en": "information",
+     "pos": "n",
+     "ka": "ინფორმაცია"
+    },
+    {
+     "en": "informative",
+     "pos": "adj",
+     "ka": "ინფორმაციული, შინაარსიანი"
+    }
+   ]
+  },
+  {
+   "key": "educate",
+   "forms": [
+    {
+     "en": "educate",
+     "pos": "v",
+     "ka": "განათლების მიცემა"
+    },
+    {
+     "en": "education",
+     "pos": "n",
+     "ka": "განათლება"
+    },
+    {
+     "en": "educational",
+     "pos": "adj",
+     "ka": "საგანმანათლებლო"
+    },
+    {
+     "en": "educated",
+     "pos": "adj",
+     "ka": "განათლებული"
+    }
+   ]
+  },
+  {
+   "key": "health",
+   "forms": [
+    {
+     "en": "health",
+     "pos": "n",
+     "ka": "ჯანმრთელობა"
+    },
+    {
+     "en": "healthy",
+     "pos": "adj",
+     "ka": "ჯანსაღი"
+    },
+    {
+     "en": "unhealthy",
+     "pos": "adj",
+     "ka": "არაჯანსაღი"
+    },
+    {
+     "en": "healthily",
+     "pos": "adv",
+     "ka": "ჯანსაღად"
+    }
+   ]
+  },
+  {
+   "key": "help",
+   "forms": [
+    {
+     "en": "help",
+     "pos": "v",
+     "ka": "დახმარება"
+    },
+    {
+     "en": "helpful",
+     "pos": "adj",
+     "ka": "გამოსადეგი, დამხმარე"
+    },
+    {
+     "en": "helpless",
+     "pos": "adj",
+     "ka": "უმწეო"
+    },
+    {
+     "en": "helpfully",
+     "pos": "adv",
+     "ka": "დახმარების სურვილით"
+    }
+   ]
+  },
+  {
+   "key": "imagine",
+   "forms": [
+    {
+     "en": "imagine",
+     "pos": "v",
+     "ka": "წარმოდგენა"
+    },
+    {
+     "en": "imagination",
+     "pos": "n",
+     "ka": "წარმოსახვა, ფანტაზია"
+    },
+    {
+     "en": "imaginative",
+     "pos": "adj",
+     "ka": "ფანტაზიით სავსე, შემოქმედებითი"
+    },
+    {
+     "en": "imaginary",
+     "pos": "adj",
+     "ka": "წარმოსახვითი, გამოგონილი"
+    }
+   ]
+  },
+  {
+   "key": "agree",
+   "forms": [
+    {
+     "en": "agree",
+     "pos": "v",
+     "ka": "დათანხმება"
+    },
+    {
+     "en": "agreement",
+     "pos": "n",
+     "ka": "შეთანხმება"
+    },
+    {
+     "en": "disagree",
+     "pos": "v",
+     "ka": "არ დათანხმება"
+    }
+   ]
+  },
+  {
+   "key": "possible",
+   "forms": [
+    {
+     "en": "possible",
+     "pos": "adj",
+     "ka": "შესაძლებელი"
+    },
+    {
+     "en": "impossible",
+     "pos": "adj",
+     "ka": "შეუძლებელი"
+    },
+    {
+     "en": "possibility",
+     "pos": "n",
+     "ka": "შესაძლებლობა"
+    },
+    {
+     "en": "possibly",
+     "pos": "adv",
+     "ka": "შესაძლოა"
+    }
+   ]
+  },
+  {
+   "key": "friend",
+   "forms": [
+    {
+     "en": "friend",
+     "pos": "n",
+     "ka": "მეგობარი"
+    },
+    {
+     "en": "friendly",
+     "pos": "adj",
+     "ka": "მეგობრული"
+    },
+    {
+     "en": "unfriendly",
+     "pos": "adj",
+     "ka": "არამეგობრული"
+    },
+    {
+     "en": "friendship",
+     "pos": "n",
+     "ka": "მეგობრობა"
+    }
+   ]
+  },
+  {
+   "key": "comfort",
+   "forms": [
+    {
+     "en": "comfort",
+     "pos": "n",
+     "ka": "კომფორტი"
+    },
+    {
+     "en": "comfortable",
+     "pos": "adj",
+     "ka": "კომფორტული"
+    },
+    {
+     "en": "uncomfortable",
+     "pos": "adj",
+     "ka": "არაკომფორტული"
+    },
+    {
+     "en": "comfortably",
+     "pos": "adv",
+     "ka": "კომფორტულად"
+    }
+   ]
+  },
+  {
+   "key": "develop",
+   "forms": [
+    {
+     "en": "develop",
+     "pos": "v",
+     "ka": "განვითარება"
+    },
+    {
+     "en": "development",
+     "pos": "n",
+     "ka": "განვითარება (არსებითი)"
+    },
+    {
+     "en": "developed",
+     "pos": "adj",
+     "ka": "განვითარებული"
+    }
+   ]
+  },
+  {
+   "key": "achieve",
+   "forms": [
+    {
+     "en": "achieve",
+     "pos": "v",
+     "ka": "მიღწევა"
+    },
+    {
+     "en": "achievement",
+     "pos": "n",
+     "ka": "მიღწევა (არსებითი)"
+    },
+    {
+     "en": "achievable",
+     "pos": "adj",
+     "ka": "მისაღწევი"
+    }
+   ]
+  },
+  {
+   "key": "enjoy",
+   "forms": [
+    {
+     "en": "enjoy",
+     "pos": "v",
+     "ka": "სიამოვნების მიღება"
+    },
+    {
+     "en": "enjoyment",
+     "pos": "n",
+     "ka": "სიამოვნება"
+    },
+    {
+     "en": "enjoyable",
+     "pos": "adj",
+     "ka": "სასიამოვნო"
+    }
+   ]
+  },
+  {
+   "key": "use",
+   "forms": [
+    {
+     "en": "use",
+     "pos": "v",
+     "ka": "გამოყენება"
+    },
+    {
+     "en": "useful",
+     "pos": "adj",
+     "ka": "სასარგებლო"
+    },
+    {
+     "en": "useless",
+     "pos": "adj",
+     "ka": "უსარგებლო"
+    },
+    {
+     "en": "user",
+     "pos": "n",
+     "ka": "მომხმარებელი"
+    }
+   ]
+  },
+  {
+   "key": "perform",
+   "forms": [
+    {
+     "en": "perform",
+     "pos": "v",
+     "ka": "შესრულება"
+    },
+    {
+     "en": "performance",
+     "pos": "n",
+     "ka": "წარმოდგენა, შესრულება"
+    },
+    {
+     "en": "performer",
+     "pos": "n",
+     "ka": "შემსრულებელი"
+    }
+   ]
+  },
+  {
+   "key": "pollute",
+   "forms": [
+    {
+     "en": "pollute",
+     "pos": "v",
+     "ka": "დაბინძურება (ზმნა)"
+    },
+    {
+     "en": "pollution",
+     "pos": "n",
+     "ka": "დაბინძურება"
+    },
+    {
+     "en": "polluted",
+     "pos": "adj",
+     "ka": "დაბინძურებული"
+    }
+   ]
+  },
+  {
+   "key": "music",
+   "forms": [
+    {
+     "en": "music",
+     "pos": "n",
+     "ka": "მუსიკა"
+    },
+    {
+     "en": "musical",
+     "pos": "adj",
+     "ka": "მუსიკალური"
+    },
+    {
+     "en": "musician",
+     "pos": "n",
+     "ka": "მუსიკოსი"
+    }
+   ]
+  }
+ ],
+ "word_formation": [
+  {
+   "q_en": "The teacher praised Ana for her ___ ideas.",
+   "key": "CREATE",
+   "answer": "creative",
+   "wrong": [
+    "create",
+    "creation",
+    "creatively"
+   ],
+   "explain_ka": "არსებითის (ideas) წინ ზედსართავი — creative."
+  },
+  {
+   "q_en": "It was a difficult ___, but I think we chose well.",
+   "key": "DECIDE",
+   "answer": "decision",
+   "wrong": [
+    "decide",
+    "decisive"
+   ],
+   "explain_ka": "არტიკლის (a) და ზედსართავის შემდეგ არსებითი — decision."
+  },
+  {
+   "q_en": "The concert was a great ___ — all the tickets were sold.",
+   "key": "SUCCEED",
+   "answer": "success",
+   "wrong": [
+    "succeed",
+    "successful",
+    "successfully"
+   ],
+   "explain_ka": "a great + არსებითი — success."
+  },
+  {
+   "q_en": "She finished the project ___ and on time.",
+   "key": "SUCCEED",
+   "answer": "successfully",
+   "wrong": [
+    "succeed",
+    "success",
+    "successful"
+   ],
+   "explain_ka": "ზმნას (finished) ზმნიზედა ახასიათებს — successfully."
+  },
+  {
+   "q_en": "Swimming in this river is very ___.",
+   "key": "DANGER",
+   "answer": "dangerous",
+   "wrong": [
+    "danger",
+    "dangerously",
+    "endanger"
+   ],
+   "explain_ka": "is very + ზედსართავი — dangerous."
+  },
+  {
+   "q_en": "He was driving ___ fast when the police stopped him.",
+   "key": "DANGER",
+   "answer": "dangerously",
+   "wrong": [
+    "danger",
+    "dangerous",
+    "endanger"
+   ],
+   "explain_ka": "ზედსართავის (fast) წინ ზმნიზედა — dangerously."
+  },
+  {
+   "q_en": "Our school offers many after-school ___, such as chess and drama.",
+   "key": "ACT",
+   "answer": "activities",
+   "wrong": [
+    "act",
+    "actions",
+    "active"
+   ],
+   "explain_ka": "many + მრავლობითი არსებითი — activities."
+  },
+  {
+   "q_en": "My grandmother is still very ___ — she walks five kilometres a day.",
+   "key": "ACT",
+   "answer": "active",
+   "wrong": [
+    "act",
+    "action",
+    "activity"
+   ],
+   "explain_ka": "is very + ზედსართავი — active."
+  },
+  {
+   "q_en": "She sings ___.",
+   "key": "BEAUTY",
+   "answer": "beautifully",
+   "wrong": [
+    "beauty",
+    "beautiful"
+   ],
+   "explain_ka": "ზმნას (sings) ზმნიზედა ახასიათებს — beautifully."
+  },
+  {
+   "q_en": "Be ___ — the floor is wet.",
+   "key": "CARE",
+   "answer": "careful",
+   "wrong": [
+    "care",
+    "careless",
+    "carefully"
+   ],
+   "explain_ka": "be + ზედსართავი — careful."
+  },
+  {
+   "q_en": "He made a ___ mistake because he didn't check his work.",
+   "key": "CARE",
+   "answer": "careless",
+   "wrong": [
+    "care",
+    "careful",
+    "carefully"
+   ],
+   "explain_ka": "„არ შეამოწმა“ — უყურადღებო შეცდომა: careless."
+  },
+  {
+   "q_en": "Can you see the ___ between these two pictures?",
+   "key": "DIFFER",
+   "answer": "difference",
+   "wrong": [
+    "differ",
+    "different",
+    "differently"
+   ],
+   "explain_ka": "the + არსებითი — difference."
+  },
+  {
+   "q_en": "People in other countries often think ___.",
+   "key": "DIFFER",
+   "answer": "differently",
+   "wrong": [
+    "differ",
+    "difference",
+    "different"
+   ],
+   "explain_ka": "ზმნას (think) ზმნიზედა ახასიათებს — differently."
+  },
+  {
+   "q_en": "The factory has more than five hundred ___.",
+   "key": "EMPLOY",
+   "answer": "employees",
+   "wrong": [
+    "employ",
+    "employers",
+    "employments"
+   ],
+   "explain_ka": "რიცხვის შემდეგ მრავლობითი, „ვინც მუშაობს“ — employees."
+  },
+  {
+   "q_en": "Since the factory closed, many people in the town are ___.",
+   "key": "EMPLOY",
+   "answer": "unemployed",
+   "wrong": [
+    "employ",
+    "employee",
+    "employer"
+   ],
+   "explain_ka": "„ქარხანა დაიხურა“ — ხალხი უმუშევარია: unemployed."
+  },
+  {
+   "q_en": "This yoghurt contains only ___ ingredients.",
+   "key": "NATURE",
+   "answer": "natural",
+   "wrong": [
+    "nature",
+    "naturally"
+   ],
+   "explain_ka": "არსებითის წინ ზედსართავი — natural."
+  },
+  {
+   "q_en": "Thank you for the ___ — it was very useful.",
+   "key": "INFORM",
+   "answer": "information",
+   "wrong": [
+    "inform",
+    "informative"
+   ],
+   "explain_ka": "the + არსებითი; information უთვლადია."
+  },
+  {
+   "q_en": "The trip to the science museum was very ___ — we learned a lot.",
+   "key": "EDUCATE",
+   "answer": "educational",
+   "wrong": [
+    "educate",
+    "education",
+    "educated"
+   ],
+   "explain_ka": "„ბევრი ვისწავლეთ“ — საგანმანათლებლო: educational (educated — „განათლებული“ ადამიანზე ითქმის)."
+  },
+  {
+   "q_en": "Fast food is often very ___.",
+   "key": "HEALTH",
+   "answer": "unhealthy",
+   "wrong": [
+    "health",
+    "healthy",
+    "healthily"
+   ],
+   "explain_ka": "is very + ზედსართავი; სწრაფი კვება — არაჯანსაღი: unhealthy."
+  },
+  {
+   "q_en": "Thanks for your advice — it was really ___.",
+   "key": "HELP",
+   "answer": "helpful",
+   "wrong": [
+    "help",
+    "helpless",
+    "helpfully"
+   ],
+   "explain_ka": "is/was + ზედსართავი; „რჩევა გამომადგა“ — helpful."
+  },
+  {
+   "q_en": "Children have a wonderful ___.",
+   "key": "IMAGINE",
+   "answer": "imagination",
+   "wrong": [
+    "imagine",
+    "imaginative",
+    "imaginary"
+   ],
+   "explain_ka": "a wonderful + არსებითი — imagination."
+  },
+  {
+   "q_en": "Dragons are ___ animals — they don't really exist.",
+   "key": "IMAGINE",
+   "answer": "imaginary",
+   "wrong": [
+    "imagine",
+    "imagination",
+    "imaginative"
+   ],
+   "explain_ka": "„არ არსებობს“ — წარმოსახვითი: imaginary."
+  },
+  {
+   "q_en": "The two countries signed an ___ on trade.",
+   "key": "AGREE",
+   "answer": "agreement",
+   "wrong": [
+    "agree",
+    "disagree"
+   ],
+   "explain_ka": "an + არსებითი — agreement."
+  },
+  {
+   "q_en": "I'm afraid I ___ with you — I think you're wrong.",
+   "key": "AGREE",
+   "answer": "disagree",
+   "wrong": [
+    "agree",
+    "agreement"
+   ],
+   "explain_ka": "„ვფიქრობ, ცდები“ — არ გეთანხმები: disagree."
+  },
+  {
+   "q_en": "It's ___ to be in two places at the same time.",
+   "key": "POSSIBLE",
+   "answer": "impossible",
+   "wrong": [
+    "possible",
+    "possibility",
+    "possibly"
+   ],
+   "explain_ka": "ერთდროულად ორ ადგილას ყოფნა შეუძლებელია — impossible."
+  },
+  {
+   "q_en": "The people in this village are very ___ to visitors — they always smile and help.",
+   "key": "FRIEND",
+   "answer": "friendly",
+   "wrong": [
+    "friend",
+    "unfriendly",
+    "friendship"
+   ],
+   "explain_ka": "are very + ზედსართავი — friendly."
+  },
+  {
+   "q_en": "Their ___ lasted for fifty years.",
+   "key": "FRIEND",
+   "answer": "friendship",
+   "wrong": [
+    "friend",
+    "friendly",
+    "unfriendly"
+   ],
+   "explain_ka": "their + არსებითი; „ორმოცდაათი წელი გაგრძელდა“ — friendship."
+  },
+  {
+   "q_en": "These shoes are too small and very ___.",
+   "key": "COMFORT",
+   "answer": "uncomfortable",
+   "wrong": [
+    "comfort",
+    "comfortable",
+    "comfortably"
+   ],
+   "explain_ka": "პატარა ფეხსაცმელი — არაკომფორტული: uncomfortable."
+  },
+  {
+   "q_en": "The ___ of the internet changed the world.",
+   "key": "DEVELOP",
+   "answer": "development",
+   "wrong": [
+    "develop",
+    "developed"
+   ],
+   "explain_ka": "the + არსებითი + of — development."
+  },
+  {
+   "q_en": "Winning the championship was a great ___.",
+   "key": "ACHIEVE",
+   "answer": "achievement",
+   "wrong": [
+    "achieve",
+    "achievable"
+   ],
+   "explain_ka": "a great + არსებითი — achievement."
+  },
+  {
+   "q_en": "We had a very ___ holiday.",
+   "key": "ENJOY",
+   "answer": "enjoyable",
+   "wrong": [
+    "enjoy",
+    "enjoyment"
+   ],
+   "explain_ka": "არსებითის (holiday) წინ ზედსართავი — enjoyable."
+  },
+  {
+   "q_en": "This old phone is ___ — it doesn't work any more.",
+   "key": "USE",
+   "answer": "useless",
+   "wrong": [
+    "use",
+    "useful",
+    "user"
+   ],
+   "explain_ka": "„აღარ მუშაობს“ — უსარგებლო: useless."
+  },
+  {
+   "q_en": "The app has millions of ___ all over the world.",
+   "key": "USE",
+   "answer": "users",
+   "wrong": [
+    "use",
+    "useful",
+    "useless"
+   ],
+   "explain_ka": "millions of + მრავლობითი, „ვინც იყენებს“ — users."
+  },
+  {
+   "q_en": "The ___ lasted two hours, and the audience loved it.",
+   "key": "PERFORM",
+   "answer": "performance",
+   "wrong": [
+    "perform",
+    "performer"
+   ],
+   "explain_ka": "the + არსებითი — performance."
+  },
+  {
+   "q_en": "The river is so ___ that the fish have died.",
+   "key": "POLLUTE",
+   "answer": "polluted",
+   "wrong": [
+    "pollute",
+    "pollution"
+   ],
+   "explain_ka": "is so + ზედსართავი — polluted."
+  },
+  {
+   "q_en": "My brother is a talented ___ — he plays the guitar and the piano.",
+   "key": "MUSIC",
+   "answer": "musician",
+   "wrong": [
+    "music",
+    "musical"
+   ],
+   "explain_ka": "a talented + პიროვნება — musician."
+  },
+  {
+   "q_en": "My sister is very ___ — she can play three instruments.",
+   "key": "MUSIC",
+   "answer": "musical",
+   "wrong": [
+    "music",
+    "musician"
+   ],
+   "explain_ka": "is very + ზედსართავი — musical."
+  },
+  {
+   "q_en": "The train will ___ be late because of the snow.",
+   "key": "POSSIBLE",
+   "answer": "possibly",
+   "wrong": [
+    "possible",
+    "impossible",
+    "possibility"
+   ],
+   "explain_ka": "will-სა და ზმნას შორის ზმნიზედა; „შესაძლოა“ — possibly."
+  },
+  {
+   "q_en": "She was sitting ___ in an armchair, reading a book.",
+   "key": "COMFORT",
+   "answer": "comfortably",
+   "wrong": [
+    "comfort",
+    "comfortable",
+    "uncomfortable"
+   ],
+   "explain_ka": "ზმნას (was sitting) ზმნიზედა ახასიათებს — comfortably."
+  },
+  {
+   "q_en": "Ana is a ___ person — she always has new ideas.",
+   "key": "IMAGINE",
+   "answer": "imaginative",
+   "wrong": [
+    "imagine",
+    "imagination",
+    "imaginary"
+   ],
+   "explain_ka": "„ყოველთვის ახალი იდეები აქვს“ — imaginative."
+  }
+ ]
+}

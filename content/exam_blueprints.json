@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "note_ka": "ფორმატი მიახლოებულია ეროვნული გამოცდის სტრუქტურასთან (არჩევითი პასუხები, მოკლე პასუხები, რთული ამოცანები). ქულები სავარჯიშო შკალაა და ოფიციალურ შეფასებას არ ემთხვევა.",
+  "blueprints": [
+    {
+      "id": "full",
+      "name_ka": "სრული სიმულაცია",
+      "description_ka": "30 ამოცანა ყველა განყოფილებიდან — გამოცდის მსგავსი ხანგრძლივობა და დატვირთვა.",
+      "minutes": 150,
+      "scope": "all",
+      "sections": [
+        {"id": "A", "name_ka": "I ნაწილი — არჩევითი პასუხი", "format": "choice", "count": 12, "points": 1, "difficulty": [1, 3]},
+        {"id": "B", "name_ka": "II ნაწილი — მოკლე პასუხი", "format": "open", "count": 12, "points": 2, "difficulty": [3, 5]},
+        {"id": "C", "name_ka": "III ნაწილი — რთული ამოცანები", "format": "open", "count": 6, "points": 4, "difficulty": [5, 6]}
+      ]
+    },
+    {
+      "id": "short",
+      "name_ka": "მოკლე სიმულაცია",
+      "description_ka": "15 ამოცანა, 60 წუთი — იგივე სამი ნაწილი, ნახევარი მოცულობით.",
+      "minutes": 60,
+      "scope": "all",
+      "sections": [
+        {"id": "A", "name_ka": "I ნაწილი — არჩევითი პასუხი", "format": "choice", "count": 6, "points": 1, "difficulty": [1, 3]},
+        {"id": "B", "name_ka": "II ნაწილი — მოკლე პასუხი", "format": "open", "count": 6, "points": 2, "difficulty": [3, 5]},
+        {"id": "C", "name_ka": "III ნაწილი — რთული ამოცანები", "format": "open", "count": 3, "points": 4, "difficulty": [5, 6]}
+      ]
+    },
+    {
+      "id": "section",
+      "name_ka": "განყოფილების ტესტი",
+      "description_ka": "10 ამოცანა ერთი განყოფილებიდან, 30 წუთი — სუსტი განყოფილების შესამოწმებლად.",
+      "minutes": 30,
+      "scope": "category",
+      "sections": [
+        {"id": "A", "name_ka": "I ნაწილი — არჩევითი პასუხი", "format": "choice", "count": 4, "points": 1, "difficulty": [1, 3]},
+        {"id": "B", "name_ka": "II ნაწილი — მოკლე პასუხი", "format": "open", "count": 4, "points": 2, "difficulty": [3, 5]},
+        {"id": "C", "name_ka": "III ნაწილი — რთული ამოცანები", "format": "open", "count": 2, "points": 4, "difficulty": [5, 6]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "arc-length",
+  "name_ka": "რკალის სიგრძე",
+  "category": "geometry",
+  "topics": [
+    "arcs-sectors",
+    "circle"
+  ],
+  "latex": "l = \\frac{\\pi R\\alpha}{180^\\circ} \\qquad (\\text{რადიანებში: } l = R\\varphi)",
+  "symbols": [
+    {
+      "symbol_latex": "l",
+      "meaning_ka": "რკალის სიგრძე"
+    },
+    {
+      "symbol_latex": "R",
+      "meaning_ka": "რადიუსი"
+    },
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "რკალის (ცენტრალური კუთხის) გრადუსული ზომა"
+    },
+    {
+      "symbol_latex": "\\varphi",
+      "meaning_ka": "იგივე კუთხე რადიანებში"
+    }
+  ],
+  "when_to_use_ka": "როცა წრეწირის ნაწილის სიგრძე გვჭირდება. მთელი წრეწირი 360°-იანი რკალია, ამიტომ რკალი მისი α/360 ნაწილია.",
+  "why_it_works_ka": "მთელი წრეწირის სიგრძე 2πR-ია და შეესაბამება 360°-ს. α გრადუსიანი რკალი მისი α/360 ნაწილია: l = 2πR · α/360 = πRα/180. რადიანი სწორედ ისეა შერჩეული, რომ φ რადიანიან კუთხეზე რკალი R · φ იყოს.",
+  "examples": {
+    "simple": {
+      "statement_ka": "R = 6, რკალი 60°-იანია. იპოვე მისი სიგრძე.",
+      "given": [
+        "R = 6",
+        "\\alpha = 60^\\circ"
+      ],
+      "find": "l",
+      "why_this_formula_ka": "რადიუსი და ცენტრალური კუთხე ცნობილია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "l = \\frac{\\pi\\cdot 6\\cdot 60}{180} = 2\\pi"
+        }
+      ],
+      "answer_latex": "l = 2\\pi",
+      "check": [
+        {
+          "expr": "pi*6*60/180",
+          "equals": "2*pi"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "R = 9, ცენტრალური კუთხე 120°. იპოვე რკალის სიგრძე.",
+      "given": [
+        "R = 9",
+        "\\alpha = 120^\\circ"
+      ],
+      "find": "l",
+      "why_this_formula_ka": "იგივე ფორმულა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "l = \\frac{\\pi\\cdot 9\\cdot 120}{180} = 6\\pi"
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "120° წრეწირის მესამედია: 2π · 9 : 3 = 6π ✓",
+          "latex": null
+        }
+      ],
+      "answer_latex": "l = 6\\pi",
+      "check": [
+        {
+          "expr": "pi*9*120/180",
+          "equals": "6*pi"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "რკალის სიგრძე 5π-ია, რადიუსი — 15. იპოვე ცენტრალური კუთხე.",
+      "given": [
+        "l = 5\\pi",
+        "R = 15"
+      ],
+      "find": "\\alpha",
+      "why_this_formula_ka": "ფორმულაში უცნობია α — გამოვსახავთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გამოვსახოთ:",
+          "latex": "\\alpha = \\frac{180^\\circ\\cdot l}{\\pi R} = \\frac{180^\\circ\\cdot 5\\pi}{15\\pi}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "\\alpha = 60^\\circ"
+        }
+      ],
+      "answer_latex": "\\alpha = 60^\\circ",
+      "check": [
+        {
+          "expr": "180*5*pi/(pi*15)",
+          "equals": "60"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "l = \\pi R\\alpha",
+      "explanation_ka": "გრადუსებში 180-ზე გაყოფის დავიწყება. φ რადიანისთვის კი l = Rφ."
+    },
+    {
+      "explanation_ka": "რკალის სიგრძისა და სექტორის ფართობის აღრევა (ფართობში R²-ია)."
+    }
+  ],
+  "related": [
+    "sector-area",
+    "circle-area",
+    "degrees-radians"
+  ],
+  "aliases": [
+    "რკალის სიგრძე",
+    "რკალი",
+    "πRα/180"
+  ],
+  "review": {
+    "prompt_ka": "α გრადუსიანი რკალის სიგრძე:",
+    "prompt_latex": "l = \\;?",
+    "answer_latex": "\\frac{\\pi R\\alpha}{180^\\circ}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "pi*R*360/180",
+      "rhs": "2*pi*R",
+      "vars": {
+        "R": [
+          1,
+          20
+        ]
+      }
+    },
+    {
+      "lhs": "pi*R*a/180",
+      "rhs": "R*(a*pi/180)",
+      "vars": {
+        "R": [
+          1,
+          20
+        ],
+        "a": [
+          1,
+          359
+        ]
+      }
+    }
+  ]
+}

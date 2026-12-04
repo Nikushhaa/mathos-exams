@@ -1,0 +1,142 @@
+{
+  "id": "arrangements",
+  "name_ka": "წყობა",
+  "category": "probability-statistics",
+  "topics": [
+    "combinatorics"
+  ],
+  "latex": "A_n^k = \\frac{n!}{(n - k)!} = n(n - 1)\\cdots(n - k + 1)",
+  "symbols": [
+    {
+      "symbol_latex": "A_n^k",
+      "meaning_ka": "n ელემენტიდან k-ს არჩევა და დალაგება (რიგი მნიშვნელოვანია)"
+    },
+    {
+      "symbol_latex": "n",
+      "meaning_ka": "სულ ელემენტები"
+    },
+    {
+      "symbol_latex": "k",
+      "meaning_ka": "რამდენს ვირჩევთ, k ≤ n"
+    }
+  ],
+  "when_to_use_ka": "როცა n-დან k ელემენტს ვირჩევთ და რიგს მნიშვნელობა აქვს: პრიზიორები (1-ლი, მე-2, მე-3 ადგილი), კოდები, რიცხვები სხვადასხვა ციფრებით, თანამდებობები.",
+  "why_it_works_ka": "გამრავლების წესი: პირველ ადგილზე n არჩევანი, მეორეზე n − 1, … k-ურზე n − k + 1. ეს ნამრავლი n!-ის „დასაწყისია“: n!/(n − k)! — ბოლო (n − k)! მამრავლი იკვეცება.",
+  "examples": {
+    "simple": {
+      "statement_ka": "10 მონაწილიდან რამდენნაირად შეიძლება 1-ლი, მე-2 და მე-3 ადგილების განაწილება?",
+      "given": [
+        "n = 10",
+        "k = 3"
+      ],
+      "find": "A_{10}^3",
+      "why_this_formula_ka": "3 ადამიანი ირჩევა და მათ შორის რიგი (ადგილი) მნიშვნელოვანია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "A_{10}^3 = 10\\cdot 9\\cdot 8 = 720"
+        }
+      ],
+      "answer_latex": "720",
+      "check": [
+        {
+          "expr": "factorial(10)/factorial(7)",
+          "equals": "720"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "რამდენი სამნიშნა რიცხვი შეიძლება შედგეს 1, 2, 3, 4, 5 ციფრებით, თუ ციფრები არ მეორდება?",
+      "given": [
+        "n = 5",
+        "k = 3"
+      ],
+      "find": "A_5^3",
+      "why_this_formula_ka": "ციფრების რიგი რიცხვს ცვლის — წყობაა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "A_5^3 = 5\\cdot 4\\cdot 3 = 60"
+        }
+      ],
+      "answer_latex": "60",
+      "check": [
+        {
+          "expr": "factorial(5)/factorial(2)",
+          "equals": "60"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "რამდენი ოთხნიშნა კოდი არსებობს განსხვავებული ციფრებით (0–9), რომელიც 0-ით არ იწყება?",
+      "given": [
+        "10\\ \\text{ციფრი}",
+        "k = 4"
+      ],
+      "find": "\\text{რაოდენობა}",
+      "why_this_formula_ka": "პირველ პოზიციას დამატებითი შეზღუდვა აქვს — ჯერ მას ვავსებთ, შემდეგ დანარჩენებს (გამრავლების წესი).",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "პირველი ციფრი (0-ის გარდა):",
+          "latex": "9"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "დანარჩენი 3 პოზიცია დარჩენილი 9 ციფრიდან:",
+          "latex": "A_9^3 = 9\\cdot 8\\cdot 7 = 504"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "სულ:",
+          "latex": "9\\cdot 504 = 4536"
+        }
+      ],
+      "answer_latex": "4536",
+      "check": [
+        {
+          "expr": "9*factorial(9)/factorial(6)",
+          "equals": "4536"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "explanation_ka": "წყობისა და ჯუფთების აღრევა: თუ რიგს მნიშვნელობა არ აქვს (უბრალოდ ჯგუფი), ჯუფთება გვჭირდება."
+    },
+    {
+      "wrong_latex": "A_n^k = \\frac{n!}{k!}",
+      "explanation_ka": "მნიშვნელში (n − k)!-ია."
+    }
+  ],
+  "related": [
+    "permutations",
+    "combinations"
+  ],
+  "aliases": [
+    "წყობა",
+    "A_n^k",
+    "არჩევა რიგით",
+    "arrangements"
+  ],
+  "review": {
+    "prompt_ka": "n-დან k ელემენტის წყობათა რაოდენობა:",
+    "prompt_latex": "A_n^k = \\;?",
+    "answer_latex": "\\frac{n!}{(n - k)!}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "factorial(n)/factorial(n-3)",
+      "rhs": "n*(n-1)*(n-2)",
+      "vars": {
+        "n": [
+          3,
+          15
+        ]
+      }
+    }
+  ]
+}

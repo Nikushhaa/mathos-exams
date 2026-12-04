@@ -1,0 +1,163 @@
+{
+  "id": "law-of-sines",
+  "name_ka": "სინუსების თეორემა",
+  "category": "trigonometry",
+  "topics": [
+    "law-of-sines"
+  ],
+  "latex": "\\frac{a}{\\sin\\alpha} = \\frac{b}{\\sin\\beta} = \\frac{c}{\\sin\\gamma} = 2R",
+  "symbols": [
+    {
+      "symbol_latex": "a,\\ b,\\ c",
+      "meaning_ka": "სამკუთხედის გვერდები"
+    },
+    {
+      "symbol_latex": "\\alpha,\\ \\beta,\\ \\gamma",
+      "meaning_ka": "მათი მოპირდაპირე კუთხეები"
+    },
+    {
+      "symbol_latex": "R",
+      "meaning_ka": "შემოხაზული წრეწირის რადიუსი"
+    }
+  ],
+  "when_to_use_ka": "ნებისმიერ სამკუთხედში, როცა ცნობილია გვერდი და მისი მოპირდაპირე კუთხე (კიდევ ერთ ელემენტთან ერთად), ან როცა შემოხაზული წრეწირის რადიუსი გვჭირდება. კუთხის პოვნისას გაითვალისწინე, რომ sin α = sin(180° − α) — შეიძლება ორი ამონახსნი იყოს.",
+  "why_it_works_ka": "გავავლოთ შემოხაზული წრეწირის დიამეტრი B წვეროდან (BD = 2R). ჩახაზული კუთხეები A და D ერთსა და იმავე BC რკალს ეყრდნობა, ამიტომ ტოლია. BCD სამკუთხედი მართკუთხაა (დიამეტრზე დაყრდნობილი C), ამიტომ a = BC = BD · sin D = 2R sin α. იგივე სამართლიანია b-სა და c-სთვის.",
+  "examples": {
+    "simple": {
+      "statement_ka": "a = 10, α = 30°, β = 45°. იპოვე b.",
+      "given": [
+        "a = 10",
+        "\\alpha = 30^\\circ",
+        "\\beta = 45^\\circ"
+      ],
+      "find": "b",
+      "why_this_formula_ka": "ცნობილია გვერდი, მისი მოპირდაპირე კუთხე და b-ს მოპირდაპირე კუთხე.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "თეორემით:",
+          "latex": "\\frac{10}{\\sin 30^\\circ} = \\frac{b}{\\sin 45^\\circ}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვსახოთ:",
+          "latex": "b = \\frac{10\\cdot\\frac{\\sqrt{2}}{2}}{\\frac{1}{2}} = 10\\sqrt{2}"
+        }
+      ],
+      "answer_latex": "b = 10\\sqrt{2}",
+      "check": [
+        {
+          "expr": "10*sin(pi/4)/sin(pi/6)",
+          "equals": "10*sqrt(2)"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "a = 6, α = 30°. იპოვე შემოხაზული წრეწირის რადიუსი.",
+      "given": [
+        "a = 6",
+        "\\alpha = 30^\\circ"
+      ],
+      "find": "R",
+      "why_this_formula_ka": "თეორემის ბოლო ნაწილი გვერდსა და კუთხეს R-თან აკავშირებს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "თეორემით:",
+          "latex": "2R = \\frac{6}{\\sin 30^\\circ} = 12"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "რადიუსი:",
+          "latex": "R = 6"
+        }
+      ],
+      "answer_latex": "R = 6",
+      "check": [
+        {
+          "expr": "6/sin(pi/6)/2",
+          "equals": "6"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "a = 5, b = 5√2, α = 30°. იპოვე β.",
+      "given": [
+        "a = 5",
+        "b = 5\\sqrt{2}",
+        "\\alpha = 30^\\circ"
+      ],
+      "find": "\\beta",
+      "why_this_formula_ka": "ცნობილია ორი გვერდი და ერთი მათგანის მოპირდაპირე კუთხე — სინუსების თეორემა sin β-ს გვაძლევს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "თეორემით:",
+          "latex": "\\sin\\beta = \\frac{b\\sin\\alpha}{a} = \\frac{5\\sqrt{2}\\cdot\\frac{1}{2}}{5} = \\frac{\\sqrt{2}}{2}"
+        },
+        {
+          "title_ka": "ორი კუთხე, რომლის სინუსია √2/2:",
+          "text_ka": "\\beta = 45^\\circ\\ \\text{ან}\\ \\beta = 135^\\circ",
+          "latex": null
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "ორივე შესაძლებელია: 30° + 135° = 165° < 180° ✓ (b > a, ამიტომ β > α)",
+          "latex": null
+        }
+      ],
+      "answer_latex": "45^\\circ\\ \\text{ან}\\ 135^\\circ",
+      "check": [
+        {
+          "expr": "5*sqrt(2)*sin(pi/6)/5",
+          "equals": "sqrt(2)/2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\frac{a}{\\sin\\beta} = \\frac{b}{\\sin\\alpha}",
+      "explanation_ka": "გვერდი თავისი მოპირდაპირე კუთხის სინუსთან უნდა იყოს."
+    },
+    {
+      "explanation_ka": "კუთხის პოვნისას ბლაგვი ამონახსნის დაკარგვა (ან, პირიქით, შეუძლებლის დატოვება — კუთხეების ჯამი 180°-ზე ნაკლები უნდა იყოს)."
+    }
+  ],
+  "related": [
+    "law-of-cosines",
+    "circumscribed-circle-radius",
+    "triangle-area-sine"
+  ],
+  "aliases": [
+    "სინუსების თეორემა",
+    "a/sinA",
+    "2R",
+    "სინუსების"
+  ],
+  "review": {
+    "prompt_ka": "სინუსების თეორემა:",
+    "prompt_latex": "\\frac{a}{\\sin\\alpha} = \\;?",
+    "answer_latex": "\\frac{b}{\\sin\\beta} = \\frac{c}{\\sin\\gamma} = 2R"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sqrt((p-c)^2+q^2)/sin(acos(p/sqrt(p^2+q^2)))",
+      "rhs": "sqrt(p^2+q^2)/sin(acos((c-p)/sqrt((c-p)^2+q^2)))",
+      "vars": {
+        "p": [
+          -3,
+          8
+        ],
+        "q": [
+          0.5,
+          6
+        ],
+        "c": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

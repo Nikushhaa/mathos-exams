@@ -1,0 +1,535 @@
+{
+ "version": 1,
+ "task": 4,
+ "note_ka": "ტექსტები აპისთვის არის დაწერილი გამოცდის მე-4 დავალების ფორმატით (12 გამოტოვება, 14 სიტყვა, ორი ზედმეტი); NAEC-ის ნიმუშებიდან არ არის აღებული.",
+ "texts": [
+  {
+   "id": "festivals",
+   "title_en": "Summer music festivals",
+   "topic_ka": "ფესტივალები",
+   "text_en": "Every summer, thousands of music fans {1} to small towns across Europe to attend open-air festivals. Some of these events have a long {2}, while others started only a few years ago. Most visitors {3} in tents near the main {4}, and many of them bring their own food to {5} money.\n\nFor the organisers, the most {6} part of the job is keeping everyone safe. Thousands of {7} help them: they check tickets, give directions and pick up rubbish, and in return they can watch the concerts for {8}.\n\nFestivals are also good for the local {9}: hotels, cafés and shops are full for a week. However, not all residents are happy. Some {10} about the noise and the {11} in the streets, and many festivals now try to be more {12} friendly.",
+   "words": [
+    "borrowed",
+    "complain",
+    "crowds",
+    "difficult",
+    "economy",
+    "environmentally",
+    "free",
+    "history",
+    "quietly",
+    "save",
+    "stage",
+    "stay",
+    "travel",
+    "volunteers"
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "travel",
+     "explain_ka": "travel to … — „მიემგზავრებიან“; to-ს წინ მოძრაობის ზმნა სჭირდება."
+    },
+    {
+     "n": 2,
+     "answer": "history",
+     "explain_ka": "a long history — „დიდი ისტორია“: ზოგი ფესტივალი ძველია, ზოგი — ახალი."
+    },
+    {
+     "n": 3,
+     "answer": "stay",
+     "explain_ka": "stay in tents — „კარვებში ცხოვრობენ (რჩებიან)“."
+    },
+    {
+     "n": 4,
+     "answer": "stage",
+     "explain_ka": "the main stage — მთავარი სცენა, სადაც კონცერტებია."
+    },
+    {
+     "n": 5,
+     "answer": "save",
+     "explain_ka": "save money — „ფულის დაზოგვა“; to-ს შემდეგ ზმნის ფუძე."
+    },
+    {
+     "n": 6,
+     "answer": "difficult",
+     "explain_ka": "the most + ზედსართავი: the most difficult part — „ყველაზე რთული ნაწილი“."
+    },
+    {
+     "n": 7,
+     "answer": "volunteers",
+     "explain_ka": "Thousands of + მრავლობითი; ბილეთებს ამოწმებენ და სანაცვლოდ უფასოდ უყურებენ — მოხალისეები."
+    },
+    {
+     "n": 8,
+     "answer": "free",
+     "explain_ka": "for free — „უფასოდ“."
+    },
+    {
+     "n": 9,
+     "answer": "economy",
+     "explain_ka": "the local economy — ადგილობრივი ეკონომიკა: სასტუმროები და მაღაზიები სავსეა."
+    },
+    {
+     "n": 10,
+     "answer": "complain",
+     "explain_ka": "complain about — „უჩივიან“ ხმაურს."
+    },
+    {
+     "n": 11,
+     "answer": "crowds",
+     "explain_ka": "the noise and the crowds — ხმაური და ხალხმრავლობა (ბრბო) ქუჩებში."
+    },
+    {
+     "n": 12,
+     "answer": "environmentally",
+     "explain_ka": "environmentally friendly — „გარემოსთვის უსაფრთხო“; ზედსართავის (friendly) წინ ზმნიზედა."
+    }
+   ],
+   "extra": [
+    "borrowed",
+    "quietly"
+   ]
+  },
+  {
+   "id": "museums",
+   "title_en": "A museum for curious minds",
+   "topic_ka": "მუზეუმები",
+   "text_en": "Museums are no longer quiet places where visitors just look at old objects. Today many of them {1} interactive exhibitions, where people can touch things and {2} part in experiments. The Science Museum in our city is a good {3}.\n\nLast year it {4} more than a million visitors, most of them families with young children. The museum's most {5} exhibition is about space: visitors can see a real {6} engine and find out what astronauts eat. Entrance is free, but visitors are {7} to give a small {8} to help the museum.\n\nAnother hall shows how everyday {9}, such as the telephone and the light bulb, have {10} our lives. The museum also organises {11} for school groups, and teachers say that pupils {12} much more after a visit than after an ordinary lesson.",
+   "words": [
+    "attracted",
+    "changed",
+    "donation",
+    "encouraged",
+    "example",
+    "guilty",
+    "inventions",
+    "offer",
+    "popular",
+    "rarely",
+    "remember",
+    "rocket",
+    "take",
+    "workshops"
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "offer",
+     "explain_ka": "offer exhibitions — „სთავაზობენ“ (აქვთ) გამოფენებს; many of them + აწმყოს ზმნა."
+    },
+    {
+     "n": 2,
+     "answer": "take",
+     "explain_ka": "take part in — „მონაწილეობის მიღება“ (მყარი შესიტყვება)."
+    },
+    {
+     "n": 3,
+     "answer": "example",
+     "explain_ka": "a good example — „კარგი მაგალითი“."
+    },
+    {
+     "n": 4,
+     "answer": "attracted",
+     "explain_ka": "attract visitors — „სტუმრების მოზიდვა“; Last year — წარსული: attracted."
+    },
+    {
+     "n": 5,
+     "answer": "popular",
+     "explain_ka": "the most popular exhibition — „ყველაზე პოპულარული გამოფენა“."
+    },
+    {
+     "n": 6,
+     "answer": "rocket",
+     "explain_ka": "a real rocket engine — რაკეტის ძრავა (თემაა კოსმოსი)."
+    },
+    {
+     "n": 7,
+     "answer": "encouraged",
+     "explain_ka": "be encouraged to do — „მოუწოდებენ, ურჩევენ“ (ვნებითი გვარი)."
+    },
+    {
+     "n": 8,
+     "answer": "donation",
+     "explain_ka": "give a small donation — „მცირე შემოწირულობა“, რომ მუზეუმს დაეხმაროს."
+    },
+    {
+     "n": 9,
+     "answer": "inventions",
+     "explain_ka": "everyday inventions, such as the telephone — გამოგონებები; such as-ით ჩამოთვლილია ტელეფონი და ნათურა."
+    },
+    {
+     "n": 10,
+     "answer": "changed",
+     "explain_ka": "have changed our lives — Present Perfect: „შეცვალა ჩვენი ცხოვრება“."
+    },
+    {
+     "n": 11,
+     "answer": "workshops",
+     "explain_ka": "organises workshops for school groups — სასწავლო სემინარები (პრაქტიკული მეცადინეობები)."
+    },
+    {
+     "n": 12,
+     "answer": "remember",
+     "explain_ka": "pupils remember much more — „ბევრად მეტი ახსოვთ“."
+    }
+   ],
+   "extra": [
+    "rarely",
+    "guilty"
+   ]
+  },
+  {
+   "id": "sleep",
+   "title_en": "Why teenagers need more sleep",
+   "topic_ka": "ჯანმრთელობა",
+   "text_en": "Scientists say that teenagers need between eight and ten hours of sleep a night, but most of them {1} much less. One {2} is that many young people use their phones in bed. The light from the {3} tells the brain that it is still day, so it is {4} to fall asleep.\n\nA lack of sleep can {5} your mood, your memory and even your {6}. Students who are {7} find it difficult to {8} in class, and their marks often get worse.\n\nDoctors {9} a few simple rules: go to bed at the same time every night, avoid coffee in the evening and keep your bedroom cool and dark. Doing some {10} during the day also helps, but not just before bed. If you still have {11} sleeping after a few weeks, it is a good idea to make an {12} with your doctor.",
+   "words": [
+    "affect",
+    "appointment",
+    "concentrate",
+    "exercise",
+    "get",
+    "harder",
+    "invited",
+    "loudly",
+    "problems",
+    "reason",
+    "recommend",
+    "screen",
+    "tired",
+    "weight"
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "get",
+     "explain_ka": "get (much) less sleep — „ბევრად ნაკლებს იძინებენ“ (sleep-ს „იღებენ“)."
+    },
+    {
+     "n": 2,
+     "answer": "reason",
+     "explain_ka": "One reason is that … — „ერთ-ერთი მიზეზი ის არის, რომ …“."
+    },
+    {
+     "n": 3,
+     "answer": "screen",
+     "explain_ka": "the light from the screen — ტელეფონის ეკრანის შუქი."
+    },
+    {
+     "n": 4,
+     "answer": "harder",
+     "explain_ka": "it is harder to fall asleep — „უფრო ძნელია ჩაძინება“ (შედარებითი ხარისხი)."
+    },
+    {
+     "n": 5,
+     "answer": "affect",
+     "explain_ka": "can affect your mood — „შეიძლება იმოქმედოს განწყობაზე“; can + ზმნის ფუძე."
+    },
+    {
+     "n": 6,
+     "answer": "weight",
+     "explain_ka": "your mood, your memory and even your weight — წონაც კი."
+    },
+    {
+     "n": 7,
+     "answer": "tired",
+     "explain_ka": "Students who are tired — დაღლილი მოსწავლეები."
+    },
+    {
+     "n": 8,
+     "answer": "concentrate",
+     "explain_ka": "find it difficult to concentrate — „უჭირთ კონცენტრირება“."
+    },
+    {
+     "n": 9,
+     "answer": "recommend",
+     "explain_ka": "Doctors recommend a few rules — „ექიმები გვირჩევენ“."
+    },
+    {
+     "n": 10,
+     "answer": "exercise",
+     "explain_ka": "Doing some exercise — „ცოტა ვარჯიში“ დღის განმავლობაში."
+    },
+    {
+     "n": 11,
+     "answer": "problems",
+     "explain_ka": "have problems sleeping — „ძილის პრობლემები აქვს“."
+    },
+    {
+     "n": 12,
+     "answer": "appointment",
+     "explain_ka": "make an appointment with your doctor — „ექიმთან ჩაწერა“."
+    }
+   ],
+   "extra": [
+    "loudly",
+    "invited"
+   ]
+  },
+  {
+   "id": "part-time-jobs",
+   "title_en": "Studying and working",
+   "topic_ka": "სამუშაო",
+   "text_en": "More and more students in Britain have part-time jobs. Some work in cafés or shops at the weekend; others {1} food on their bikes in the evenings. For many of them the main reason is money: {2} in big cities are very high, and parents cannot always {3} to help.\n\nBut a job can also give young people useful {4}. They learn how to deal with {5}, how to work in a {6} and how to manage their time. Employers often say that they prefer to {7} graduates who have already worked.\n\nOn the other hand, working too many hours can be {8}. Students who work more than fifteen hours a week often {9} lectures and get lower {10}. Universities {11} students to find a balance and to ask for help if they feel {12}.",
+   "words": [
+    "advise",
+    "afford",
+    "customers",
+    "deliver",
+    "experience",
+    "grades",
+    "harmful",
+    "hire",
+    "miss",
+    "rents",
+    "slowly",
+    "stressed",
+    "team",
+    "wooden"
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "deliver",
+     "explain_ka": "deliver food — „საჭმლის მიტანა (კურიერად)“."
+    },
+    {
+     "n": 2,
+     "answer": "rents",
+     "explain_ka": "rents in big cities are very high — ქირა დიდ ქალაქებში ძალიან მაღალია (მრავლობითი — are)."
+    },
+    {
+     "n": 3,
+     "answer": "afford",
+     "explain_ka": "cannot afford to help — „ფინანსურად ვერ ახერხებენ დახმარებას“."
+    },
+    {
+     "n": 4,
+     "answer": "experience",
+     "explain_ka": "useful experience — „სასარგებლო გამოცდილება“."
+    },
+    {
+     "n": 5,
+     "answer": "customers",
+     "explain_ka": "deal with customers — „მომხმარებლებთან ურთიერთობა“."
+    },
+    {
+     "n": 6,
+     "answer": "team",
+     "explain_ka": "work in a team — „გუნდში მუშაობა“."
+    },
+    {
+     "n": 7,
+     "answer": "hire",
+     "explain_ka": "prefer to hire graduates — „ირჩევენ, დაიქირაონ კურსდამთავრებულები“."
+    },
+    {
+     "n": 8,
+     "answer": "harmful",
+     "explain_ka": "can be harmful — „შეიძლება მავნე იყოს“; be + ზედსართავი."
+    },
+    {
+     "n": 9,
+     "answer": "miss",
+     "explain_ka": "miss lectures — „ლექციებს აცდენენ“."
+    },
+    {
+     "n": 10,
+     "answer": "grades",
+     "explain_ka": "get lower grades — „დაბალ ნიშნებს იღებენ“."
+    },
+    {
+     "n": 11,
+     "answer": "advise",
+     "explain_ka": "advise smb to do — „ურჩევენ“; Universities + აწმყოს ზმნა."
+    },
+    {
+     "n": 12,
+     "answer": "stressed",
+     "explain_ka": "feel stressed — „სტრესს განიცდიან“; feel + ზედსართავი."
+    }
+   ],
+   "extra": [
+    "wooden",
+    "slowly"
+   ]
+  },
+  {
+   "id": "plastic",
+   "title_en": "A world full of plastic",
+   "topic_ka": "გარემო",
+   "text_en": "Every year people around the world {1} away millions of tonnes of plastic. Only a small {2} of it is recycled. The rest ends up in the ground or in the {3}, where it can stay for hundreds of years. Sea animals often {4} plastic bags for food, and many of them die.\n\nSome countries have already {5} single-use plastic bags, and in others shops now {6} customers for each bag. Many young people are also changing their {7}: they carry reusable bottles and {8} plastic straws in cafés.\n\nScientists are working on new {9} that can disappear naturally in a few months. However, experts {10} that technology alone will not {11} the problem. We need to buy less and use the things we have for {12}.",
+   "words": [
+    "amount",
+    "banned",
+    "charge",
+    "cheerful",
+    "habits",
+    "kindly",
+    "longer",
+    "materials",
+    "mistake",
+    "ocean",
+    "refuse",
+    "solve",
+    "throw",
+    "warn"
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "throw",
+     "explain_ka": "throw away — „გადაგდება“ (ფრაზული ზმნა)."
+    },
+    {
+     "n": 2,
+     "answer": "amount",
+     "explain_ka": "a small amount of it — „მცირე რაოდენობა“ (უთვლადთან: amount)."
+    },
+    {
+     "n": 3,
+     "answer": "ocean",
+     "explain_ka": "in the ground or in the ocean — მიწაში ან ოკეანეში; შემდეგ ზღვის ცხოველებზეა საუბარი."
+    },
+    {
+     "n": 4,
+     "answer": "mistake",
+     "explain_ka": "mistake A for B — „A-ს B-ში შეშლა“: ცხოველები პარკს საკვები ჰგონიათ."
+    },
+    {
+     "n": 5,
+     "answer": "banned",
+     "explain_ka": "have already banned — Present Perfect: „უკვე აკრძალეს“."
+    },
+    {
+     "n": 6,
+     "answer": "charge",
+     "explain_ka": "charge customers for each bag — „თითო პარკში ფულს ახდევინებენ“."
+    },
+    {
+     "n": 7,
+     "answer": "habits",
+     "explain_ka": "changing their habits — „ჩვევებს იცვლიან“."
+    },
+    {
+     "n": 8,
+     "answer": "refuse",
+     "explain_ka": "refuse plastic straws — „უარს ამბობენ პლასტმასის საწრუპზე“."
+    },
+    {
+     "n": 9,
+     "answer": "materials",
+     "explain_ka": "new materials that can disappear naturally — ახალი მასალები."
+    },
+    {
+     "n": 10,
+     "answer": "warn",
+     "explain_ka": "experts warn that … — „ექსპერტები აფრთხილებენ, რომ …“."
+    },
+    {
+     "n": 11,
+     "answer": "solve",
+     "explain_ka": "solve the problem — „პრობლემის გადაჭრა“; will not + ფუძე."
+    },
+    {
+     "n": 12,
+     "answer": "longer",
+     "explain_ka": "use things for longer — „ნივთების უფრო დიდხანს გამოყენება“."
+    }
+   ],
+   "extra": [
+    "cheerful",
+    "kindly"
+   ]
+  },
+  {
+   "id": "languages",
+   "title_en": "Learning languages today",
+   "topic_ka": "განათლება",
+   "text_en": "Learning a foreign language has never been easier. With a smartphone you can {1} an app and practise for ten minutes a day on the way to school. Most apps turn learning into a game: you {2} points for every correct answer and lose them when you make a {3}. Video calls also let students talk to {4} speakers in other countries.\n\nHowever, teachers say that apps cannot {5} real conversation. To speak {6}, you need to use the language in different {7} — ordering food, asking for directions or making new friends. Reading is important too: books and {8} help you learn new {9} in context.\n\nExperts also {10} watching films with subtitles. The most important thing, however, is to be {11}. Nobody learns a language in a month, but if you practise {12}, you will see progress.",
+   "words": [
+    "articles",
+    "beneath",
+    "download",
+    "earn",
+    "fluently",
+    "frozen",
+    "mistake",
+    "native",
+    "patient",
+    "regularly",
+    "replace",
+    "situations",
+    "suggest",
+    "vocabulary"
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "download",
+     "explain_ka": "download an app — „აპლიკაციის ჩამოტვირთვა“; can + ფუძე."
+    },
+    {
+     "n": 2,
+     "answer": "earn",
+     "explain_ka": "earn points — „ქულების მოგროვება (მოპოვება)“; საპირისპიროა lose them."
+    },
+    {
+     "n": 3,
+     "answer": "mistake",
+     "explain_ka": "make a mistake — „შეცდომის დაშვება“ (მყარი შესიტყვება)."
+    },
+    {
+     "n": 4,
+     "answer": "native",
+     "explain_ka": "native speakers — „მშობლიური ენის მატარებლები“."
+    },
+    {
+     "n": 5,
+     "answer": "replace",
+     "explain_ka": "cannot replace real conversation — „ვერ ჩაანაცვლებს ნამდვილ საუბარს“."
+    },
+    {
+     "n": 6,
+     "answer": "fluently",
+     "explain_ka": "speak fluently — „თავისუფლად ლაპარაკი“; ზმნას ზმნიზედა ახასიათებს."
+    },
+    {
+     "n": 7,
+     "answer": "situations",
+     "explain_ka": "in different situations — „სხვადასხვა სიტუაციაში“; შემდეგ მაგალითებია."
+    },
+    {
+     "n": 8,
+     "answer": "articles",
+     "explain_ka": "books and articles — წიგნები და სტატიები (საკითხავი)."
+    },
+    {
+     "n": 9,
+     "answer": "vocabulary",
+     "explain_ka": "learn new vocabulary in context — „ახალი ლექსიკა კონტექსტში“."
+    },
+    {
+     "n": 10,
+     "answer": "suggest",
+     "explain_ka": "suggest + -ing: suggest watching films — „გვირჩევენ ფილმების ყურებას“."
+    },
+    {
+     "n": 11,
+     "answer": "patient",
+     "explain_ka": "be patient — „მომთმენი იყავი“: ენას ერთ თვეში ვერავინ სწავლობს."
+    },
+    {
+     "n": 12,
+     "answer": "regularly",
+     "explain_ka": "practise regularly — „რეგულარულად ვარჯიში“; ზმნას ზმნიზედა ახასიათებს."
+    }
+   ],
+   "extra": [
+    "frozen",
+    "beneath"
+   ]
+  }
+ ]
+}

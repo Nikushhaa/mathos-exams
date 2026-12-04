@@ -1,0 +1,202 @@
+{
+  "id": "trig-equations",
+  "name_ka": "უმარტივესი ტრიგონომეტრიული განტოლებები",
+  "category": "trigonometry",
+  "topics": [
+    "trig-equations"
+  ],
+  "latex": "\\sin x = a \\Rightarrow x = (-1)^n\\arcsin a + \\pi n;\\quad \\cos x = a \\Rightarrow x = \\pm\\arccos a + 2\\pi n;\\quad \\operatorname{tg} x = a \\Rightarrow x = \\operatorname{arctg} a + \\pi n",
+  "symbols": [
+    {
+      "symbol_latex": "n",
+      "meaning_ka": "ნებისმიერი მთელი რიცხვი (n ∈ ℤ)"
+    },
+    {
+      "symbol_latex": "a",
+      "meaning_ka": "sin-ისა და cos-ისთვის −1 ≤ a ≤ 1, თორემ ამონახსნი არ არსებობს; tg-ისთვის — ნებისმიერი"
+    },
+    {
+      "symbol_latex": "\\arcsin a",
+      "meaning_ka": "კუთხე [−π/2; π/2]-დან, რომლის სინუსია a (arccos — [0; π]-დან, arctg — (−π/2; π/2)-დან)"
+    }
+  ],
+  "when_to_use_ka": "ყველა ტრიგონომეტრიული განტოლება ბოლოს ამ სახეზე დადის. რთული განტოლებებისთვის: ჯერ ჩანაცვლება (t = sin x) ან დაშლა მამრავლებად, შემდეგ — ეს ფორმულები.",
+  "why_it_works_ka": "ფუნქციები პერიოდულია: sin და cos მეორდება ყოველ 2π-ზე, tg — π-ზე. sin x = a-ს ერთ პერიოდში ორი ამონახსნი აქვს: arcsin a და π − arcsin a (ერთეულოვან წრეწირზე ერთ სიმაღლეზე ორი წერტილია); ორივე ოჯახი ერთ ჩანაწერში (−1)ⁿ arcsin a + πn ერთიანდება. cos-ისთვის წერტილები x ღერძის მიმართაა სიმეტრიული: ±arccos a.",
+  "examples": {
+    "simple": {
+      "statement_ka": "ამოხსენი: sin x = 1/2",
+      "given": [
+        "\\sin x = \\frac{1}{2}"
+      ],
+      "find": "x",
+      "why_this_formula_ka": "უმარტივესი განტოლებაა; arcsin(1/2) ცხრილიდან ვიცით.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "arcsin ½:",
+          "latex": "\\arcsin\\frac{1}{2} = \\frac{\\pi}{6}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ფორმულით:",
+          "latex": "x = (-1)^n\\frac{\\pi}{6} + \\pi n,\\ n \\in \\mathbb{Z}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "შემოწმება",
+          "latex": "n = 0: x = π/6, sin = ½ ✓; n = 1: x = 5π/6, sin = ½ ✓"
+        }
+      ],
+      "answer_latex": "x = (-1)^n\\frac{\\pi}{6} + \\pi n",
+      "check": [
+        {
+          "expr": "sin(pi/6)",
+          "equals": "1/2"
+        },
+        {
+          "expr": "sin(5*pi/6)",
+          "equals": "1/2"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "ამოხსენი: cos x = −1/2",
+      "given": [
+        "\\cos x = -\\frac{1}{2}"
+      ],
+      "find": "x",
+      "why_this_formula_ka": "arccos(−a) = π − arccos a.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "arccos:",
+          "latex": "\\arccos\\left(-\\frac{1}{2}\\right) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ფორმულით:",
+          "latex": "x = \\pm\\frac{2\\pi}{3} + 2\\pi n,\\ n \\in \\mathbb{Z}"
+        }
+      ],
+      "answer_latex": "x = \\pm\\frac{2\\pi}{3} + 2\\pi n",
+      "check": [
+        {
+          "expr": "cos(2*pi/3)",
+          "equals": "-1/2"
+        },
+        {
+          "expr": "cos(-2*pi/3)",
+          "equals": "-1/2"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "ამოხსენი: 2sin²x − sin x − 1 = 0",
+      "given": [
+        "2\\sin^2 x - \\sin x - 1 = 0"
+      ],
+      "find": "x",
+      "why_this_formula_ka": "sin x-ის მიმართ კვადრატული განტოლებაა — ჩანაცვლებით ვიყვანთ უმარტივეებზე.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "t = sin x:",
+          "latex": "2t^2 - t - 1 = 0 \\;\\Rightarrow\\; t_1 = 1,\\ t_2 = -\\frac{1}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "sin x = 1:",
+          "latex": "x = \\frac{\\pi}{2} + 2\\pi n"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "sin x = −½:",
+          "latex": "x = (-1)^{n+1}\\frac{\\pi}{6} + \\pi n"
+        },
+        {
+          "title_ka": "ნაბიჯი 4",
+          "text_ka": "შემოწმება",
+          "latex": "t = 1: 2 − 1 − 1 = 0 ✓; t = −½: 2 · ¼ + ½ − 1 = 0 ✓"
+        }
+      ],
+      "answer_latex": "x = \\frac{\\pi}{2} + 2\\pi n;\\ \\ x = (-1)^{n+1}\\frac{\\pi}{6} + \\pi n",
+      "check": [
+        {
+          "expr": "2*1^2-1-1",
+          "equals": "0"
+        },
+        {
+          "expr": "2*(-1/2)^2-(-1/2)-1",
+          "equals": "0"
+        },
+        {
+          "expr": "sin(-pi/6)",
+          "equals": "-1/2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\sin x = \\frac{1}{2} \\Rightarrow x = \\frac{\\pi}{6}",
+      "explanation_ka": "მხოლოდ ერთი ამონახსნის ჩაწერა — განტოლებას უსასრულოდ ბევრი ამონახსნი აქვს (+ πn)."
+    },
+    {
+      "wrong_latex": "\\sin x = 2 \\Rightarrow x = \\arcsin 2",
+      "explanation_ka": "|a| > 1-ისას sin x = a-ს ამონახსნი არ აქვს."
+    },
+    {
+      "explanation_ka": "cos-ისთვის πn-ის დაწერა 2πn-ის ნაცვლად."
+    }
+  ],
+  "related": [
+    "trig-values",
+    "reduction-formulas",
+    "quadratic-formula"
+  ],
+  "aliases": [
+    "ტრიგონომეტრიული განტოლება",
+    "sin x = a",
+    "cos x = a",
+    "arcsin",
+    "arccos",
+    "arctg"
+  ],
+  "review": {
+    "prompt_ka": "cos x = a განტოლების ამონახსნი:",
+    "prompt_latex": "x = \\;?",
+    "answer_latex": "\\pm\\arccos a + 2\\pi n"
+  },
+  "formula_checks": [
+    {
+      "lhs": "sin(pi - asin(a))",
+      "rhs": "a",
+      "vars": {
+        "a": [
+          -0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "lhs": "cos(-acos(a) + 2*pi)",
+      "rhs": "a",
+      "vars": {
+        "a": [
+          -0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "lhs": "tan(atan(a) + pi)",
+      "rhs": "a",
+      "vars": {
+        "a": [
+          -9,
+          9
+        ]
+      }
+    }
+  ]
+}

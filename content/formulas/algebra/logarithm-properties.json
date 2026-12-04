@@ -1,0 +1,186 @@
+{
+  "id": "logarithm-properties",
+  "name_ka": "ლოგარითმის თვისებები",
+  "category": "algebra",
+  "topics": [
+    "logarithms"
+  ],
+  "latex": "\\log_a (xy) = \\log_a x + \\log_a y,\\quad \\log_a \\frac{x}{y} = \\log_a x - \\log_a y,\\quad \\log_a x^k = k\\log_a x",
+  "symbols": [
+    {
+      "symbol_latex": "x,\\ y",
+      "meaning_ka": "დადებითი რიცხვები"
+    },
+    {
+      "symbol_latex": "a",
+      "meaning_ka": "ფუძე: a > 0, a ≠ 1"
+    },
+    {
+      "symbol_latex": "k",
+      "meaning_ka": "ნებისმიერი ნამდვილი რიცხვი"
+    }
+  ],
+  "when_to_use_ka": "ლოგარითმების ჯამის/სხვაობის გამოსათვლელად, როცა ცალ-ცალკე ისინი „არალამაზია“ (lg 2 + lg 5), ლოგარითმული განტოლებების გასამარტივებლად. ჯამის ლოგარითმისთვის log(x + y) ასეთი წესი არ არსებობს.",
+  "why_it_works_ka": "ლოგარითმი მაჩვენებელია, მაჩვენებლები კი ხარისხების გამრავლებისას იკრიბება. თუ x = aᵐ და y = aⁿ, მაშინ xy = aᵐ⁺ⁿ, ანუ log_a(xy) = m + n = log_a x + log_a y. გაყოფისას მაჩვენებლები აკლდება, ხარისხში აყვანისას — მრავლდება: xᵏ = aᵐᵏ.",
+  "examples": {
+    "simple": {
+      "statement_ka": "გამოთვალე: lg 2 + lg 5",
+      "given": [
+        "\\lg 2 + \\lg 5"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "ცალ-ცალკე ლოგარითმები მთელი არ არის, მაგრამ ჯამი ნამრავლის ლოგარითმად ერთიანდება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ლოგარითმების ჯამი = ნამრავლის ლოგარითმი:",
+          "latex": "\\lg 2 + \\lg 5 = \\lg (2\\cdot 5) = \\lg 10"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "10¹ = 10:",
+          "latex": "\\lg 10 = 1"
+        }
+      ],
+      "answer_latex": "1",
+      "check": [
+        {
+          "expr": "lg(2)+lg(5)",
+          "equals": "1"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "გამოთვალე: log₂ 48 − log₂ 3",
+      "given": [
+        "\\log_2 48 - \\log_2 3"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "სხვაობა განაყოფის ლოგარითმად გადადის და 48 : 3 = 16 — 2-ის ხარისხი.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "სხვაობა = განაყოფის ლოგარითმი:",
+          "latex": "\\log_2 \\frac{48}{3} = \\log_2 16"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "2⁴ = 16:",
+          "latex": "\\log_2 16 = 4"
+        }
+      ],
+      "answer_latex": "4",
+      "check": [
+        {
+          "expr": "ln(48)/ln(2)-ln(3)/ln(2)",
+          "equals": "4"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "გამოთვალე: 3·log₅ 10 − log₅ 8",
+      "given": [
+        "3\\log_5 10 - \\log_5 8"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "სამივე თვისება ერთად: კოეფიციენტი ხარისხად შედის, შემდეგ სხვაობა განაყოფად.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "კოეფიციენტი შევიტანოთ ხარისხად:",
+          "latex": "3\\log_5 10 = \\log_5 10^3 = \\log_5 1000"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "სხვაობა — განაყოფი:",
+          "latex": "\\log_5 1000 - \\log_5 8 = \\log_5 \\frac{1000}{8} = \\log_5 125"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "5³ = 125:",
+          "latex": "\\log_5 125 = 3"
+        }
+      ],
+      "answer_latex": "3",
+      "check": [
+        {
+          "expr": "3*ln(10)/ln(5)-ln(8)/ln(5)",
+          "equals": "3"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\log_a (x + y) = \\log_a x + \\log_a y",
+      "explanation_ka": "ჯამის ლოგარითმისთვის ასეთი წესი არ არსებობს; ლოგარითმების ჯამი ნამრავლის ლოგარითმია."
+    },
+    {
+      "wrong_latex": "\\frac{\\log_a x}{\\log_a y} = \\log_a x - \\log_a y",
+      "explanation_ka": "ლოგარითმების განაყოფი და განაყოფის ლოგარითმი სხვადასხვა რამაა."
+    },
+    {
+      "wrong_latex": "(\\log_a x)^2 = 2\\log_a x",
+      "explanation_ka": "კვადრატში ლოგარითმი აიყვანება და არა ლოგარითმქვეშა რიცხვი: log x² = 2 log x, ხოლო (log x)² — სხვაა."
+    }
+  ],
+  "related": [
+    "logarithm-definition",
+    "change-of-base"
+  ],
+  "aliases": [
+    "ლოგარითმის თვისებები",
+    "ნამრავლის ლოგარითმი",
+    "log xy",
+    "ლოგარითმების ჯამი"
+  ],
+  "review": {
+    "prompt_ka": "რას უდრის ნამრავლის ლოგარითმი?",
+    "prompt_latex": "\\log_a (xy) = \\;?",
+    "answer_latex": "\\log_a x + \\log_a y"
+  },
+  "formula_checks": [
+    {
+      "lhs": "ln(x*y)",
+      "rhs": "ln(x)+ln(y)",
+      "vars": {
+        "x": [
+          0.1,
+          50
+        ],
+        "y": [
+          0.1,
+          50
+        ]
+      }
+    },
+    {
+      "lhs": "ln(x/y)",
+      "rhs": "ln(x)-ln(y)",
+      "vars": {
+        "x": [
+          0.1,
+          50
+        ],
+        "y": [
+          0.1,
+          50
+        ]
+      }
+    },
+    {
+      "lhs": "ln(x^k)",
+      "rhs": "k*ln(x)",
+      "vars": {
+        "x": [
+          0.1,
+          50
+        ],
+        "k": [
+          -4,
+          4
+        ]
+      }
+    }
+  ]
+}

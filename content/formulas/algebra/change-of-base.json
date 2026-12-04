@@ -1,0 +1,167 @@
+{
+  "id": "change-of-base",
+  "name_ka": "ლოგარითმის ახალ ფუძეზე გადასვლა",
+  "category": "algebra",
+  "topics": [
+    "logarithms"
+  ],
+  "latex": "\\log_a b = \\frac{\\log_c b}{\\log_c a}, \\qquad \\log_a b = \\frac{1}{\\log_b a}",
+  "symbols": [
+    {
+      "symbol_latex": "a,\\ c",
+      "meaning_ka": "ფუძეები: დადებითი და ≠ 1"
+    },
+    {
+      "symbol_latex": "b",
+      "meaning_ka": "დადებითი რიცხვი (მეორე ფორმულაში b ≠ 1)"
+    }
+  ],
+  "when_to_use_ka": "როცა ლოგარითმებს სხვადასხვა ფუძე აქვთ და უნდა შევადაროთ, შევკრიბოთ ან გავამრავლოთ, ან როცა ფუძე და რიცხვი ერთი და იმავე რიცხვის ხარისხებია (log₄ 8 — ორივე 2-ის ხარისხია).",
+  "why_it_works_ka": "ვთქვათ log_a b = x, ანუ aˣ = b. ორივე მხრიდან ავიღოთ ლოგარითმი c ფუძით: log_c(aˣ) = log_c b. ხარისხის თვისებით x · log_c a = log_c b, საიდანაც x = log_c b / log_c a. თუ c = b, მივიღებთ log_a b = 1/log_b a.",
+  "examples": {
+    "simple": {
+      "statement_ka": "გამოთვალე: log₄ 8",
+      "given": [
+        "\\log_4 8"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "4 და 8 ორივე 2-ის ხარისხია — გადავიდეთ 2 ფუძეზე.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ახალ ფუძეზე (2):",
+          "latex": "\\log_4 8 = \\frac{\\log_2 8}{\\log_2 4}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "\\frac{3}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "შემოწმება",
+          "latex": "4^(3/2) = (√4)³ = 2³ = 8 ✓"
+        }
+      ],
+      "answer_latex": "\\frac{3}{2}",
+      "check": [
+        {
+          "expr": "ln(8)/ln(4)",
+          "equals": "3/2"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "გამოთვალე: log₈ 32",
+      "given": [
+        "\\log_8 32"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "8 = 2³ და 32 = 2⁵ — ისევ 2 ფუძე გვაძლევს მთელ რიცხვებს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ახალ ფუძეზე (2):",
+          "latex": "\\log_8 32 = \\frac{\\log_2 32}{\\log_2 8} = \\frac{5}{3}"
+        }
+      ],
+      "answer_latex": "\\frac{5}{3}",
+      "check": [
+        {
+          "expr": "ln(32)/ln(8)",
+          "equals": "5/3"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "გამოთვალე: log₂ 3 · log₃ 4",
+      "given": [
+        "\\log_2 3\\cdot\\log_3 4"
+      ],
+      "find": "\\text{მნიშვნელობა}",
+      "why_this_formula_ka": "ფუძეები განსხვავებულია — ორივე გადავიყვანოთ ერთ ფუძეზე და „შუა“ ლოგარითმი შეიკვეცება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ორივე გადავიყვანოთ 10-ფუძიან (lg) ლოგარითმებზე:",
+          "latex": "\\frac{\\lg 3}{\\lg 2}\\cdot\\frac{\\lg 4}{\\lg 3}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "lg 3 იკვეცება:",
+          "latex": "\\frac{\\lg 4}{\\lg 2} = \\log_2 4"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "2² = 4:",
+          "latex": "\\log_2 4 = 2"
+        }
+      ],
+      "answer_latex": "2",
+      "check": [
+        {
+          "expr": "ln(3)/ln(2)*ln(4)/ln(3)",
+          "equals": "2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "\\log_a b = \\frac{\\log_c a}{\\log_c b}",
+      "explanation_ka": "მრიცხველისა და მნიშვნელის აღრევა: მრიცხველში ლოგარითმქვეშა რიცხვია, მნიშვნელში — ძველი ფუძე."
+    },
+    {
+      "wrong_latex": "\\frac{\\log_2 8}{\\log_2 4} = \\log_2 \\frac{8}{4}",
+      "explanation_ka": "ლოგარითმების განაყოფი არ არის განაყოფის ლოგარითმი: 3/2 ≠ log₂ 2 = 1."
+    }
+  ],
+  "related": [
+    "logarithm-definition",
+    "logarithm-properties"
+  ],
+  "aliases": [
+    "ახალ ფუძეზე გადასვლა",
+    "ფუძის შეცვლა",
+    "log_a b = log_c b / log_c a"
+  ],
+  "review": {
+    "prompt_ka": "როგორ გადავიდეთ log_a b-ში c ფუძეზე?",
+    "prompt_latex": "\\log_a b = \\;?",
+    "answer_latex": "\\frac{\\log_c b}{\\log_c a}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "(ln(b)/ln(c))/(ln(a)/ln(c))",
+      "rhs": "ln(b)/ln(a)",
+      "vars": {
+        "a": [
+          2,
+          9
+        ],
+        "b": [
+          0.5,
+          30
+        ],
+        "c": [
+          2,
+          9
+        ]
+      }
+    },
+    {
+      "lhs": "ln(b)/ln(a)",
+      "rhs": "1/(ln(a)/ln(b))",
+      "vars": {
+        "a": [
+          2,
+          9
+        ],
+        "b": [
+          2,
+          30
+        ]
+      }
+    }
+  ]
+}

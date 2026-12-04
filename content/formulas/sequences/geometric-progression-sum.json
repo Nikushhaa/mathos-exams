@@ -1,0 +1,182 @@
+{
+  "id": "geometric-progression-sum",
+  "name_ka": "გეომეტრიული პროგრესიის ჯამი",
+  "category": "sequences",
+  "topics": [
+    "geometric-progression"
+  ],
+  "latex": "S_n = \\frac{b_1\\left(q^{\\,n} - 1\\right)}{q - 1}, \\quad q \\ne 1",
+  "symbols": [
+    {
+      "symbol_latex": "S_n",
+      "meaning_ka": "პირველი n წევრის ჯამი"
+    },
+    {
+      "symbol_latex": "b_1",
+      "meaning_ka": "პირველი წევრი"
+    },
+    {
+      "symbol_latex": "q",
+      "meaning_ka": "მნიშვნელი (q = 1-ისას Sₙ = n · b₁)"
+    }
+  ],
+  "when_to_use_ka": "როცა უნდა შევკრიბოთ გეომეტრიული პროგრესიის რამდენიმე წევრი — მაგ. გაორმაგების ამოცანებში ან როცა ყოველდღე წინაზე მეტი ემატება.",
+  "why_it_works_ka": "Sₙ = b₁ + b₁q + … + b₁qⁿ⁻¹. გავამრავლოთ q-ზე: qSₙ = b₁q + b₁q² + … + b₁qⁿ. გამოვაკლოთ პირველი მეორეს — თითქმის ყველა წევრი გაბათილდება: qSₙ − Sₙ = b₁qⁿ − b₁. აქედან Sₙ(q − 1) = b₁(qⁿ − 1).",
+  "examples": {
+    "simple": {
+      "statement_ka": "იპოვე 1 + 2 + 4 + … + 2⁹ (10 წევრი).",
+      "given": [
+        "b_1 = 1",
+        "q = 2",
+        "n = 10"
+      ],
+      "find": "S_{10}",
+      "why_this_formula_ka": "ყოველი წევრი წინაზე 2-ჯერ მეტია — გეომეტრიული პროგრესიაა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S_{10} = \\frac{1\\cdot(2^{10} - 1)}{2 - 1}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "2¹⁰ = 1024:",
+          "latex": "S_{10} = 1023"
+        }
+      ],
+      "answer_latex": "1023",
+      "check": [
+        {
+          "expr": "(2^10-1)/(2-1)",
+          "equals": "1023"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "b₁ = 3, q = 3. იპოვე პირველი 4 წევრის ჯამი.",
+      "given": [
+        "b_1 = 3",
+        "q = 3",
+        "n = 4"
+      ],
+      "find": "S_4",
+      "why_this_formula_ka": "ფორმულის პირდაპირი გამოყენება; შედეგს პირდაპირი შეკრებით შევამოწმებთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S_4 = \\frac{3(3^4 - 1)}{3 - 1} = \\frac{3\\cdot 80}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "120"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "შემოწმება",
+          "latex": "3 + 9 + 27 + 81 = 120 ✓"
+        }
+      ],
+      "answer_latex": "S_4 = 120",
+      "check": [
+        {
+          "expr": "3*(3^4-1)/(3-1)",
+          "equals": "120"
+        },
+        {
+          "expr": "3+9+27+81",
+          "equals": "120"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "b₁ = 16, q = 1/2. იპოვე პირველი 5 წევრის ჯამი.",
+      "given": [
+        "b_1 = 16",
+        "q = \\frac{1}{2}",
+        "n = 5"
+      ],
+      "find": "S_5",
+      "why_this_formula_ka": "q < 1 — ფორმულა იგივეა; მრიცხველი და მნიშვნელი ორივე უარყოფითი გამოვა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S_5 = \\frac{16\\left(\\frac{1}{32} - 1\\right)}{\\frac{1}{2} - 1} = \\frac{16\\cdot\\left(-\\frac{31}{32}\\right)}{-\\frac{1}{2}}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "\\frac{-\\frac{31}{2}}{-\\frac{1}{2}} = 31"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "შემოწმება",
+          "latex": "16 + 8 + 4 + 2 + 1 = 31 ✓"
+        }
+      ],
+      "answer_latex": "S_5 = 31",
+      "check": [
+        {
+          "expr": "16*((1/2)^5-1)/(1/2-1)",
+          "equals": "31"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "S_n = \\frac{b_1(q^{n-1} - 1)}{q - 1}",
+      "explanation_ka": "მაჩვენებლის აღრევა: ჯამის ფორმულაში qⁿ-ა (n-ური წევრის ფორმულაში qⁿ⁻¹)."
+    },
+    {
+      "explanation_ka": "q = 1 შემთხვევაში ფორმულის გამოყენება (0/0). მაშინ ყველა წევრი ერთნაირია: Sₙ = n · b₁."
+    }
+  ],
+  "related": [
+    "geometric-progression-nth-term",
+    "infinite-geometric-series",
+    "arithmetic-progression-sum"
+  ],
+  "aliases": [
+    "გეომეტრიული პროგრესიის ჯამი",
+    "S_n",
+    "გაორმაგება"
+  ],
+  "review": {
+    "prompt_ka": "გეომეტრიული პროგრესიის პირველი n წევრის ჯამი:",
+    "prompt_latex": "S_n = \\;?",
+    "answer_latex": "\\frac{b_1(q^n - 1)}{q - 1}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "b*(q^4-1)/(q-1)",
+      "rhs": "b+b*q+b*q^2+b*q^3",
+      "vars": {
+        "b": [
+          -9,
+          9
+        ],
+        "q": [
+          1.1,
+          3
+        ]
+      }
+    },
+    {
+      "lhs": "b*(q^5-1)/(q-1)",
+      "rhs": "b+b*q+b*q^2+b*q^3+b*q^4",
+      "vars": {
+        "b": [
+          -9,
+          9
+        ],
+        "q": [
+          -3,
+          0.9
+        ]
+      }
+    }
+  ]
+}

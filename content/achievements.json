@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "achievements": [
+    {"id": "first-solve", "name_ka": "პირველი ნაბიჯი",     "description_ka": "ამოხსენი პირველი ამოცანა სწორად.", "icon": "target", "condition": {"type": "correct_total", "value": 1}},
+    {"id": "solved-10",   "name_ka": "პირველი 10 ამოცანა", "description_ka": "ამოხსენი 10 ამოცანა სწორად.",   "icon": "target", "condition": {"type": "correct_total", "value": 10}},
+    {"id": "solved-100",  "name_ka": "100 ამოცანა",        "description_ka": "ამოხსენი 100 ამოცანა სწორად.",  "icon": "target", "condition": {"type": "correct_total", "value": 100}},
+    {"id": "solved-500",  "name_ka": "500 ამოცანა",        "description_ka": "ამოხსენი 500 ამოცანა სწორად.",  "icon": "target", "condition": {"type": "correct_total", "value": 500}},
+    {"id": "solved-1000", "name_ka": "1000 ამოცანა",       "description_ka": "ამოხსენი 1000 ამოცანა სწორად.", "icon": "trophy", "condition": {"type": "correct_total", "value": 1000}},
+    {"id": "streak-3",    "name_ka": "3 დღე ზედიზედ",      "description_ka": "იმეცადინე 3 დღე ზედიზედ.", "icon": "flame", "condition": {"type": "streak", "value": 3}},
+    {"id": "streak-7",    "name_ka": "7 დღე ზედიზედ",      "description_ka": "იმეცადინე 7 დღე ერთი გამოტოვების გარეშე.",  "icon": "flame", "condition": {"type": "streak", "value": 7}},
+    {"id": "streak-30",   "name_ka": "30 დღე ზედიზედ",     "description_ka": "იმეცადინე 30 დღე ერთი გამოტოვების გარეშე.", "icon": "flame", "condition": {"type": "streak", "value": 30}},
+    {"id": "accuracy-90", "name_ka": "90% სიზუსტე",        "description_ka": "მიაღწიე 90%-იან სიზუსტეს მინიმუმ 100 ამოცანაზე.", "icon": "star", "condition": {"type": "accuracy", "value": 0.9, "min_attempts": 100}},
+    {"id": "master-trigonometry", "name_ka": "ტრიგონომეტრიის ოსტატი", "description_ka": "ტრიგონომეტრიის ათვისება აიყვანე 90%-მდე.", "icon": "trophy", "condition": {"type": "category_mastery", "category": "trigonometry", "value": 0.9}},
+    {"id": "master-geometry", "name_ka": "გეომეტრიის ოსტატი", "description_ka": "პლანიმეტრიის ათვისება აიყვანე 90%-მდე.", "icon": "trophy", "condition": {"type": "category_mastery", "category": "geometry", "value": 0.9}},
+    {"id": "mission-1",   "name_ka": "პირველი მისია",     "description_ka": "შეასრულე დღის დავალება ბოლომდე.", "icon": "calendar", "condition": {"type": "missions_completed", "value": 1}},
+    {"id": "mission-7",   "name_ka": "კვირის მისიები",    "description_ka": "შეასრულე დღის დავალება 7-ჯერ.", "icon": "calendar", "condition": {"type": "missions_completed", "value": 7}},
+    {"id": "mistakes-10", "name_ka": "შეცდომებზე ვსწავლობ", "description_ka": "გამოასწორე 10 შეცდომა „ჩემი შეცდომების“ რვეულიდან.", "icon": "repeat", "condition": {"type": "mistakes_fixed", "value": 10}},
+    {"id": "hard-10",     "name_ka": "გამოცდის გამოწვევა", "description_ka": "ამოხსენი 10 ამოცანა მე-6 (ეროვნული გამოცდის) სირთულით.", "icon": "star", "condition": {"type": "hard_solved", "value": 10}},
+    {"id": "reviews-50",  "name_ka": "ფორმულების მარათონი", "description_ka": "გაიმეორე ფორმულის ბარათი 50-ჯერ.", "icon": "repeat", "condition": {"type": "reviews_done", "value": 50}},
+    {"id": "formulas-10", "name_ka": "პირველი 10 ფორმულა", "description_ka": "10 ფორმულა გაიმეორე წარმატებით მინიმუმ სამჯერ.", "icon": "sigma", "condition": {"type": "formulas_learned", "value": 10}},
+    {"id": "exam-1",      "name_ka": "პირველი გამოცდა",   "description_ka": "დაასრულე გამოცდის სიმულაცია.", "icon": "pen", "condition": {"type": "exams_completed", "value": 1}},
+    {"id": "exam-80",     "name_ka": "გამოცდისთვის მზად",  "description_ka": "სრულ ან მოკლე სიმულაციაში აიღე ქულების 80% მაინც.", "icon": "trophy", "condition": {"type": "exam_best_percent", "value": 0.8}},
+    {"id": "formula-expert", "name_ka": "ფორმულების მცოდნე", "description_ka": "30 ფორმულა გაიმეორე წარმატებით მინიმუმ სამჯერ.", "icon": "sigma", "condition": {"type": "formulas_learned", "value": 30}}
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "triangle-area-sine",
+  "name_ka": "სამკუთხედის ფართობი ორი გვერდითა და კუთხით",
+  "category": "geometry",
+  "topics": [
+    "triangles",
+    "perimeter-area",
+    "law-of-sines"
+  ],
+  "latex": "S = \\frac{1}{2}\\, a b \\sin\\gamma",
+  "symbols": [
+    {
+      "symbol_latex": "a,\\ b",
+      "meaning_ka": "სამკუთხედის ორი გვერდი"
+    },
+    {
+      "symbol_latex": "\\gamma",
+      "meaning_ka": "კუთხე ამ ორ გვერდს შორის"
+    }
+  ],
+  "when_to_use_ka": "როცა ცნობილია ორი გვერდი და მათ შორის მდებარე კუთხე (და არა სიმაღლე). ასევე ფართობის ცნობით კუთხის საპოვნელად.",
+  "why_it_works_ka": "ჩვეულებრივი ფორმულით S = ½ · a · h, სადაც h არის a გვერდზე დაშვებული სიმაღლე. ეს სიმაღლე b გვერდის მოპირდაპირე კათეტია მართკუთხა სამკუთხედში, სადაც b ჰიპოტენუზაა და γ — კუთხე: h = b · sin γ. ჩასმით S = ½ab sin γ.",
+  "examples": {
+    "simple": {
+      "statement_ka": "a = 6, b = 8, მათ შორის კუთხე 30°. იპოვე ფართობი.",
+      "given": [
+        "a = 6",
+        "b = 8",
+        "\\gamma = 30^\\circ"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "ცნობილია ორი გვერდი და მათ შორის კუთხე — ზუსტად ფორმულის მონაცემები.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ (sin 30° = ½):",
+          "latex": "S = \\frac{1}{2}\\cdot 6\\cdot 8\\cdot\\frac{1}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "S = 12"
+        }
+      ],
+      "answer_latex": "S = 12",
+      "check": [
+        {
+          "expr": "1/2*6*8*sin(pi/6)",
+          "equals": "12"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "იპოვე ტოლგვერდა სამკუთხედის ფართობი, თუ გვერდი 10-ია.",
+      "given": [
+        "a = b = 10",
+        "\\gamma = 60^\\circ"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "ტოლგვერდა სამკუთხედში ყველა კუთხე 60°-ია, ამიტომ ორი გვერდი და მათ შორის კუთხე ცნობილია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ (sin 60° = √3/2):",
+          "latex": "S = \\frac{1}{2}\\cdot 10\\cdot 10\\cdot\\frac{\\sqrt{3}}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "გამოვთვალოთ:",
+          "latex": "S = 25\\sqrt{3}"
+        }
+      ],
+      "answer_latex": "S = 25\\sqrt{3}",
+      "check": [
+        {
+          "expr": "1/2*10*10*sin(pi/3)",
+          "equals": "25*sqrt(3)"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "სამკუთხედის ფართობია 12√2, ორი გვერდი 6 და 8. იპოვე მათ შორის კუთხე.",
+      "given": [
+        "S = 12\\sqrt{2}",
+        "a = 6",
+        "b = 8"
+      ],
+      "find": "\\gamma",
+      "why_this_formula_ka": "ფორმულაში უცნობია sin γ — მისგან კუთხეს ვპოულობთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გამოვსახოთ sin γ:",
+          "latex": "\\sin\\gamma = \\frac{2S}{ab} = \\frac{24\\sqrt{2}}{48} = \\frac{\\sqrt{2}}{2}"
+        },
+        {
+          "title_ka": "sin γ = √2/2 ორ კუთხეს აქვს 0°-დან 180°-მდე:",
+          "text_ka": "\\gamma = 45^\\circ\\ \\text{ან}\\ \\gamma = 135^\\circ",
+          "latex": null
+        }
+      ],
+      "answer_latex": "45^\\circ\\ \\text{ან}\\ 135^\\circ",
+      "check": [
+        {
+          "expr": "2*12*sqrt(2)/(6*8)",
+          "equals": "sqrt(2)/2"
+        },
+        {
+          "expr": "sin(pi/4)",
+          "equals": "sqrt(2)/2"
+        },
+        {
+          "expr": "sin(3*pi/4)",
+          "equals": "sqrt(2)/2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "explanation_ka": "კუთხის აღება, რომელიც მოცემულ გვერდებს შორის არ არის. γ აუცილებლად a-სა და b-ს შორის კუთხეა."
+    },
+    {
+      "explanation_ka": "კუთხის პოვნისას მეორე (ბლაგვი) ამონახსნის დაკარგვა: sin γ = sin(180° − γ)."
+    },
+    {
+      "wrong_latex": "S = ab\\sin\\gamma",
+      "explanation_ka": "½-ის დავიწყება (ab sin γ პარალელოგრამის ფართობია)."
+    }
+  ],
+  "related": [
+    "triangle-area",
+    "law-of-sines",
+    "parallelogram-area"
+  ],
+  "aliases": [
+    "ფართობი სინუსით",
+    "S=1/2 ab sin C",
+    "ორი გვერდი და კუთხე",
+    "სამკუთხედის ფართობი"
+  ],
+  "review": {
+    "prompt_ka": "სამკუთხედის ფართობი ორი გვერდითა და მათ შორის კუთხით:",
+    "prompt_latex": "S = \\;?",
+    "answer_latex": "\\frac{1}{2}ab\\sin\\gamma"
+  },
+  "formula_checks": [
+    {
+      "lhs": "1/2*a*b*sin(t)",
+      "rhs": "abs(a*(b*sin(t)) - 0*(b*cos(t)))/2",
+      "vars": {
+        "a": [
+          1,
+          10
+        ],
+        "b": [
+          1,
+          10
+        ],
+        "t": [
+          0.1,
+          3
+        ]
+      }
+    }
+  ]
+}

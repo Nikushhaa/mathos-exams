@@ -1,0 +1,120 @@
+/* Reusable components */
+
+.page-head { display: flex; align-items: flex-end; gap: var(--s-4); margin-bottom: var(--s-6); }
+.page-head p { color: var(--c-chalk-2); margin-top: var(--s-2); max-width: 64ch; }
+.page-head .actions { margin-left: auto; display: flex; gap: var(--s-2); }
+
+.crumbs { font-size: var(--t-sm); color: var(--c-muted); margin-bottom: var(--s-3); }
+.crumbs a { color: var(--c-muted); }
+.crumbs a:hover { color: var(--c-chalk); }
+
+/* panels — primary surfaces */
+.panel {
+  background: var(--c-panel);
+  border: 1px solid var(--c-line-soft);
+  border-radius: var(--r-lg);
+  padding: var(--s-5);
+}
+.panel + .panel { margin-top: var(--s-4); }
+.panel-title { font-size: var(--t-md); font-weight: 650; margin-bottom: var(--s-3); }
+.panel-quiet { background: transparent; border-style: dashed; border-color: var(--c-line); }
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  height: 40px; padding: 0 var(--s-4);
+  border-radius: var(--r-md); border: 1px solid var(--c-line);
+  background: var(--c-panel-2); color: var(--c-chalk);
+  font-size: var(--t-sm); font-weight: 600; cursor: pointer;
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+.btn:hover { border-color: var(--c-chalk-2); text-decoration: none; }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--c-amber); color: var(--c-amber-ink); border-color: var(--c-amber); }
+.btn-primary:hover { background: #ffc85c; border-color: #ffc85c; }
+.btn-ghost { background: transparent; border-color: transparent; color: var(--c-chalk-2); }
+.btn-ghost:hover { background: var(--c-panel); border-color: transparent; }
+.btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+
+/* chips / tags */
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 26px; padding: 0 10px; border-radius: var(--r-pill);
+  font-size: var(--t-xs); font-weight: 550;
+  background: var(--c-panel-2); color: var(--c-chalk-2); border: 1px solid var(--c-line-soft);
+}
+.chip.is-info  { background: var(--c-info-soft);  color: var(--c-info);  border-color: transparent; }
+.chip.is-amber { background: var(--c-amber-soft); color: var(--c-amber); border-color: transparent; }
+.chip-link:hover { border-color: var(--c-chalk-2); color: var(--c-chalk); text-decoration: none; }
+
+/* exam weight dots: how often the topic appears on the exam */
+.weight { display: inline-flex; gap: 3px; vertical-align: middle; }
+.weight i { width: 6px; height: 6px; border-radius: 50%; background: var(--c-line); }
+.weight i.on { background: var(--c-amber); }
+
+/* grids */
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); }
+@media (max-width: 1000px) { .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* rows / lists */
+.row-list { display: flex; flex-direction: column; }
+.row {
+  display: flex; align-items: center; gap: var(--s-4);
+  padding: 12px var(--s-2);
+  border-top: 1px solid var(--c-line-soft);
+  color: var(--c-chalk);
+}
+.row:first-child { border-top: none; }
+a.row:hover { background: var(--c-panel-2); text-decoration: none; border-radius: var(--r-sm); }
+.row .row-main { min-width: 0; }
+.row .row-title { font-weight: 550; font-size: var(--t-sm); }
+.row .row-sub { color: var(--c-muted); font-size: var(--t-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row .row-end { margin-left: auto; display: flex; align-items: center; gap: var(--s-3); flex: none; }
+
+/* stat blocks */
+.stat-value { font-size: var(--t-2xl); font-weight: 700; line-height: 1.1; }
+.stat-label { color: var(--c-muted); font-size: var(--t-sm); }
+
+/* notices */
+.notice {
+  display: flex; gap: var(--s-3); align-items: flex-start;
+  padding: var(--s-4); border-radius: var(--r-md);
+  background: var(--c-info-soft); color: var(--c-chalk-2); font-size: var(--t-sm);
+}
+.notice.is-error { background: var(--c-wrong-soft); }
+.notice strong { color: var(--c-chalk); }
+
+/* form controls */
+.field { display: flex; flex-direction: column; gap: var(--s-2); }
+.field label { font-size: var(--t-sm); font-weight: 600; }
+.field .hint { font-size: var(--t-xs); color: var(--c-muted); }
+.input, .select {
+  height: 40px; padding: 0 var(--s-3);
+  border-radius: var(--r-md); border: 1px solid var(--c-line);
+  background: var(--c-ink-2); color: var(--c-chalk); font: inherit; font-size: var(--t-sm);
+}
+.input:focus, .select:focus { outline: none; border-color: var(--c-amber); }
+.input.is-math { font-family: var(--f-mono); font-size: var(--t-md); }
+
+.switch { display: inline-flex; align-items: center; gap: var(--s-3); cursor: pointer; font-size: var(--t-sm); }
+.switch input { appearance: none; width: 38px; height: 22px; border-radius: 22px; background: var(--c-line); position: relative; cursor: pointer; transition: background var(--dur) var(--ease); }
+.switch input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--c-chalk); transition: transform var(--dur) var(--ease); }
+.switch input:checked { background: var(--c-amber); }
+.switch input:checked::after { transform: translateX(16px); background: var(--c-amber-ink); }
+
+/* toast */
+.toast {
+  position: fixed; bottom: 24px; right: 24px; z-index: 50;
+  padding: 12px 18px; border-radius: var(--r-md);
+  background: var(--c-panel-2); border: 1px solid var(--c-line); font-size: var(--t-sm);
+  box-shadow: 0 12px 30px rgba(3, 6, 14, 0.5);
+  animation: view-in var(--dur) var(--ease);
+}
+
+/* loading skeleton */
+.skeleton { height: 18px; border-radius: 6px; background: linear-gradient(90deg, var(--c-panel) 0%, var(--c-panel-2) 50%, var(--c-panel) 100%); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+/* panels inside grids are spaced by the grid gap, not by sibling margins */
+.grid-2 > .panel, .grid-3 > .panel, .dash-top > .panel, .dash-bottom > .panel { margin-top: 0; }

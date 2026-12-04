@@ -1,0 +1,2574 @@
+{
+ "version": 1,
+ "note_ka": "წესები, მაგალითები და სავარჯიშოები აპისთვის არის დაწერილი.",
+ "topics": [
+  {
+   "id": "nouns",
+   "title_ka": "არსებითი სახელი: სახეები, თვლადი და უთვლადი, რიცხვი, კუთვნილებითი ბრუნვა",
+   "rules_ka": [
+    "სახეები: საკუთარი (London, Mary — დიდი ასოთი), საზოგადო (city, girl), აბსტრაქტული (happiness, freedom), ნივთიერებათა (water, gold, bread).",
+    "თვლადს აქვს მრავლობითი და ერწყმის a/an-ს და რიცხვს: a book — two books. უთვლადს მრავლობითი არ აქვს და a/an არ ერთვის: information, advice, news, furniture, luggage, money, homework, bread, water.",
+    "much/little — უთვლადთან (much money, little time), many/few — მრავლობით თვლადთან (many books, few friends). a piece of advice, a loaf of bread — უთვლადის „დათვლა“.",
+    "მრავლობითი: -s (cats), -es სისინა ბგერების შემდეგ (boxes, buses, watches), თანხმოვანი + y → -ies (city → cities), -f/-fe ხშირად → -ves (knife → knives, leaf → leaves; თუმცა roof → roofs, chief → chiefs). არაწესიერი: man → men, woman → women, child → children, tooth → teeth, foot → feet, mouse → mice; sheep, fish — უცვლელი.",
+    "news ზმნას მხოლობითში იღებს: The news is good.",
+    "კუთვნილებითი ბრუნვა: 's — მხოლობითში და -s-ზე არდამთავრებულ მრავლობითში (my sister's room, the children's toys); მხოლოდ ' — -s-ზე დამთავრებულ მრავლობითში (my parents' house). საგნებთან ხშირად of: the end of the film."
+   ],
+   "examples": [
+    {
+     "en": "I need some advice.",
+     "note_ka": "advice უთვლადია — არა „an advice“, „advices“."
+    },
+    {
+     "en": "How much money? — How many coins?",
+     "note_ka": "much — უთვლადთან, many — თვლადთან."
+    },
+    {
+     "en": "my parents' car",
+     "note_ka": "ორი მშობელი: s' ."
+    },
+    {
+     "en": "The news is on at nine.",
+     "note_ka": "news — მხოლობითი."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "informations",
+     "right_en": "information",
+     "note_ka": "უთვლადია — მრავლობითი არ აქვს."
+    },
+    {
+     "wrong_en": "childrens",
+     "right_en": "children",
+     "note_ka": "children უკვე მრავლობითია."
+    },
+    {
+     "wrong_en": "The news are good.",
+     "right_en": "The news is good.",
+     "note_ka": "news მხოლობითია."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "We need some ___ about the trip.",
+     "answer": "information",
+     "wrong": [
+      "informations",
+      "an information",
+      "a informations"
+     ],
+     "explain_ka": "information უთვლადია: არც მრავლობითი აქვს, არც a/an."
+    },
+    {
+     "q_en": "The news ___ good today.",
+     "answer": "is",
+     "wrong": [
+      "are",
+      "were"
+     ],
+     "explain_ka": "news ზმნას მხოლობითში იღებს."
+    },
+    {
+     "q_en": "The plural of 'knife' is ___.",
+     "answer": "knives",
+     "wrong": [
+      "knifes",
+      "knifs",
+      "kniffs"
+     ],
+     "explain_ka": "knife-ის მრავლობითში -fe იცვლება -ves-ით: knife → knives."
+    },
+    {
+     "q_en": "The plural of 'child' is ___.",
+     "answer": "children",
+     "wrong": [
+      "childs",
+      "childrens",
+      "childes"
+     ],
+     "explain_ka": "child-ის მრავლობითი არაწესიერია: children."
+    },
+    {
+     "q_en": "How ___ money do you have?",
+     "answer": "much",
+     "wrong": [
+      "many",
+      "few",
+      "a few"
+     ],
+     "explain_ka": "money უთვლადია → much."
+    },
+    {
+     "q_en": "There are only a ___ apples left.",
+     "answer": "few",
+     "wrong": [
+      "little",
+      "much",
+      "less"
+     ],
+     "explain_ka": "apples თვლადი მრავლობითია → a few."
+    },
+    {
+     "q_en": "This is my ___ room. (I have one sister.)",
+     "answer": "sister's",
+     "wrong": [
+      "sisters'",
+      "sisters",
+      "sister"
+     ],
+     "explain_ka": "ერთი და → 's: my sister's room."
+    },
+    {
+     "q_en": "The ___ toys are everywhere. (many children)",
+     "answer": "children's",
+     "wrong": [
+      "childrens'",
+      "children'",
+      "childrens"
+     ],
+     "explain_ka": "children -s-ზე არ მთავრდება → 's."
+    },
+    {
+     "q_en": "Which noun is uncountable?",
+     "answer": "furniture",
+     "wrong": [
+      "chair",
+      "table",
+      "sofa"
+     ],
+     "explain_ka": "furniture (ავეჯი) უთვლადია; chair, table, sofa თვლადია."
+    },
+    {
+     "q_en": "Can you give me a piece of ___?",
+     "answer": "advice",
+     "wrong": [
+      "advices",
+      "an advice",
+      "the advices"
+     ],
+     "explain_ka": "advice უთვლადია: a piece of advice."
+    },
+    {
+     "q_en": "Which of these is an abstract noun?",
+     "answer": "happiness",
+     "wrong": [
+      "happy",
+      "happily",
+      "chair"
+     ],
+     "explain_ka": "happiness (ბედნიერება) აბსტრაქტული არსებითი სახელია; happy — ზედსართავი, happily — ზმნიზედა."
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "title_ka": "არტიკლი: a/an, the და ნულოვანი არტიკლი",
+   "rules_ka": [
+    "a/an — მხოლობით თვლადთან, როცა საგანს პირველად ვახსენებთ ან „ერთ-ერთზე“ ვლაპარაკობთ, აგრეთვე პროფესიასთან: She is a doctor.",
+    "a თანხმოვან ბგერამდე, an — ხმოვან ბგერამდე (მთავარია ბგერა და არა ასო): an apple, an hour, an honest man; a university, a European country.",
+    "the — როცა ცნობილია, რომელზეა საუბარი (უკვე ნახსენებია, ერთადერთია ან კონტექსტით ჩანს): I saw a dog. The dog was big. The sun, the sky; უფროობით ხარისხთან: the best day; მდინარეებთან, ოკეანეებთან, მთაგრეხილებთან: the Nile, the Atlantic, the Alps.",
+    "ნულოვანი არტიკლი (არტიკლის გარეშე): მრავლობითი და უთვლადი ზოგადი მნიშვნელობით (Dogs are friendly. Water is important), ჭამის დროები (have breakfast), ენები და სპორტი (speak French, play football), უმეტესი ქვეყნის სახელი (Georgia, France), go to school/bed/work (დანიშნულებით)."
+   ],
+   "examples": [
+    {
+     "en": "an hour, a university",
+     "note_ka": "ბგერაზეა დამოკიდებული: hour იწყება ხმოვანი ბგერით, university — [j] ბგერით."
+    },
+    {
+     "en": "I bought a book. The book is interesting.",
+     "note_ka": "მეორედ ნახსენები — the."
+    },
+    {
+     "en": "She plays tennis and speaks English.",
+     "note_ka": "სპორტი და ენა — არტიკლის გარეშე."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "a hour",
+     "right_en": "an hour",
+     "note_ka": "h არ გამოითქმის — ხმოვანი ბგერა."
+    },
+    {
+     "wrong_en": "I have a breakfast at eight.",
+     "right_en": "I have breakfast at eight.",
+     "note_ka": "ჭამის დროები არტიკლის გარეშე."
+    },
+    {
+     "wrong_en": "He is best student.",
+     "right_en": "He is the best student.",
+     "note_ka": "უფროობით ხარისხთან — the."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "I waited for ___ hour.",
+     "answer": "an",
+     "wrong": [
+      "a",
+      "— (no article)"
+     ],
+     "explain_ka": "hour-ში h არ გამოითქმის, სიტყვა ხმოვანი ბგერით იწყება → an."
+    },
+    {
+     "q_en": "She is ___ university student.",
+     "answer": "a",
+     "wrong": [
+      "an",
+      "— (no article)"
+     ],
+     "explain_ka": "university [ju:] ბგერით იწყება (თანხმოვანი ბგერა) → a."
+    },
+    {
+     "q_en": "___ sun rises in the east.",
+     "answer": "The",
+     "wrong": [
+      "A",
+      "— (no article)"
+     ],
+     "explain_ka": "მზე ერთადერთია → the."
+    },
+    {
+     "q_en": "___ Nile is the longest river in Africa.",
+     "answer": "The",
+     "wrong": [
+      "A",
+      "— (no article)"
+     ],
+     "explain_ka": "მდინარეების სახელებთან — the."
+    },
+    {
+     "q_en": "I usually have ___ breakfast at eight.",
+     "answer": "— (no article)",
+     "wrong": [
+      "a",
+      "the"
+     ],
+     "explain_ka": "ჭამის დროების სახელებთან (breakfast, lunch, dinner) არტიკლი არ იხმარება."
+    },
+    {
+     "q_en": "Can you pass me ___ salt, please?",
+     "answer": "the",
+     "wrong": [
+      "a",
+      "— (no article)"
+     ],
+     "explain_ka": "სუფრაზე მყოფი კონკრეტული მარილი — the."
+    },
+    {
+     "q_en": "She speaks ___ French fluently.",
+     "answer": "— (no article)",
+     "wrong": [
+      "the",
+      "a"
+     ],
+     "explain_ka": "ენების სახელებთან არტიკლი არ იხმარება."
+    },
+    {
+     "q_en": "It was ___ best day of my life.",
+     "answer": "the",
+     "wrong": [
+      "a",
+      "— (no article)"
+     ],
+     "explain_ka": "უფროობით ხარისხთან — the."
+    },
+    {
+     "q_en": "I saw a dog in the street. ___ dog was very big.",
+     "answer": "The",
+     "wrong": [
+      "A",
+      "— (no article)"
+     ],
+     "explain_ka": "უკვე ნახსენები საგანი — the."
+    },
+    {
+     "q_en": "He is ___ honest man.",
+     "answer": "an",
+     "wrong": [
+      "a",
+      "— (no article)"
+     ],
+     "explain_ka": "honest-ში h არ გამოითქმის → an."
+    },
+    {
+     "q_en": "My brother wants to be ___ engineer.",
+     "answer": "an",
+     "wrong": [
+      "a",
+      "— (no article)"
+     ],
+     "explain_ka": "პროფესიასთან a/an; engineer ხმოვანი ბგერით იწყება → an."
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "title_ka": "ზედსართავი სახელი: შედარების ხარისხები, ზედსართავთა თანმიმდევრობა",
+   "rules_ka": [
+    "ერთმარცვლიანი: -er / -est (tall → taller → the tallest). -e-ზე დამთავრებულს -r/-st (nice → nicer). მოკლე ხმოვანი + ერთი თანხმოვანი — თანხმოვანი ორმაგდება (big → bigger, hot → hotter).",
+    "ორმარცვლიანი -y-ზე: -ier / -iest (happy → happier → the happiest). დანარჩენი ორმარცვლიანი და გრძელი: more / the most (more interesting, the most beautiful).",
+    "არაწესიერი: good → better → the best; bad → worse → the worst; far → farther/further → the farthest/furthest; little → less → the least; much/many → more → the most.",
+    "შედარება: taller than me; as tall as; not as (so) tall as. უფროობითთან — the: the best in the class, the most interesting of all. „more“ და „-er“ ერთად არ იხმარება.",
+    "რამდენიმე ზედსართავის რიგი არსებითის წინ: შეფასება → ზომა → ასაკი → ფორმა → ფერი → წარმომავლობა → მასალა → დანიშნულება + არსებითი: a beautiful old wooden table, a lovely long red silk dress.",
+    "-ed ზედსართავი ადამიანის განცდას აღნიშნავს (I'm bored, interested), -ing — იმას, რაც ამ განცდას იწვევს (The film is boring, interesting)."
+   ],
+   "examples": [
+    {
+     "en": "This box is heavier than that one.",
+     "note_ka": "თანხმოვანი + y → ier."
+    },
+    {
+     "en": "She is as tall as her mother.",
+     "note_ka": "თანაბრობა: as … as."
+    },
+    {
+     "en": "a small old brown leather bag",
+     "note_ka": "ზომა → ასაკი → ფერი → მასალა."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "more better",
+     "right_en": "better",
+     "note_ka": "ორი შედარებითი ფორმა ერთად."
+    },
+    {
+     "wrong_en": "the most tall",
+     "right_en": "the tallest",
+     "note_ka": "ერთმარცვლიანი — -est."
+    },
+    {
+     "wrong_en": "I was very boring in the lesson.",
+     "right_en": "I was very bored in the lesson.",
+     "note_ka": "განცდა — -ed."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "This book is ___ than that one.",
+     "answer": "more interesting",
+     "wrong": [
+      "interestinger",
+      "most interesting",
+      "more interestinger"
+     ],
+     "explain_ka": "გრძელი ზედსართავი: more + ზედსართავი + than."
+    },
+    {
+     "q_en": "Today is ___ than yesterday.",
+     "answer": "hotter",
+     "wrong": [
+      "more hot",
+      "hoter",
+      "hottest"
+     ],
+     "explain_ka": "hot — მოკლე ხმოვანი + ერთი თანხმოვანი: t ორმაგდება → hotter."
+    },
+    {
+     "q_en": "She is the ___ student in our class.",
+     "answer": "best",
+     "wrong": [
+      "better",
+      "goodest",
+      "most good"
+     ],
+     "explain_ka": "good-ის უფროობითი: the best."
+    },
+    {
+     "q_en": "My bag is ___ heavy as yours.",
+     "answer": "as",
+     "wrong": [
+      "than",
+      "more",
+      "so much"
+     ],
+     "explain_ka": "თანაბრობის კონსტრუქცია: as … as."
+    },
+    {
+     "q_en": "This is the ___ film I have ever seen.",
+     "answer": "worst",
+     "wrong": [
+      "baddest",
+      "worse",
+      "most bad"
+     ],
+     "explain_ka": "bad არაწესიერია: bad → worse → the worst."
+    },
+    {
+     "q_en": "This exercise is ___ than the last one.",
+     "answer": "easier",
+     "wrong": [
+      "more easy",
+      "easyer",
+      "easiest"
+     ],
+     "explain_ka": "easy ორმარცვლიანია და y-ზე მთავრდება: y → ier, easier."
+    },
+    {
+     "q_en": "Which order is correct?",
+     "answer": "a beautiful old wooden table",
+     "wrong": [
+      "a wooden old beautiful table",
+      "an old wooden beautiful table",
+      "a beautiful wooden old table"
+     ],
+     "explain_ka": "რიგი: შეფასება (beautiful) → ასაკი (old) → მასალა (wooden)."
+    },
+    {
+     "q_en": "I was very ___ during the long lecture.",
+     "answer": "bored",
+     "wrong": [
+      "boring",
+      "bore",
+      "boredly"
+     ],
+     "explain_ka": "ადამიანის განცდა — -ed: bored."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "He is taller than me.",
+     "wrong": [
+      "He is more tall than me.",
+      "He is more taller than me.",
+      "He is tallest than me."
+     ],
+     "explain_ka": "tall — ერთმარცვლიანი: taller than."
+    },
+    {
+     "q_en": "Mount Everest is ___ mountain in the world.",
+     "answer": "the highest",
+     "wrong": [
+      "the most high",
+      "higher",
+      "the higher"
+     ],
+     "explain_ka": "უფროობითი ხარისხი: the highest."
+    }
+   ]
+  },
+  {
+   "id": "numerals",
+   "title_ka": "რიცხვითი სახელი: რაოდენობითი და რიგობითი",
+   "rules_ka": [
+    "რაოდენობითი: one, two … twelve, thirteen … nineteen, twenty, twenty-one (დეფისით), forty (არა „fourty“), a/one hundred, a thousand, a million.",
+    "hundred, thousand, million რიცხვის შემდეგ -s-ს არ იღებს: two hundred people, three thousand dollars. -s და of — მხოლოდ განუსაზღვრელ რაოდენობაზე: hundreds of people, thousands of books.",
+    "რიგობითი: the first, second, third; დანარჩენი -th: fourth, fifth (არა „fiveth“), sixth, eighth, ninth (არა „nineth“), twelfth, twentieth, twenty-first, hundredth. ციფრით: 1st, 2nd, 3rd, 4th, 21st, 22nd.",
+    "თარიღი: on the fifth of May / on 5 May / on May 5th; წელი: in 2008 (two thousand and eight). სართული: on the third floor."
+   ],
+   "examples": [
+    {
+     "en": "two hundred students — hundreds of students",
+     "note_ka": "კონკრეტული რიცხვი — -s-ის გარეშე."
+    },
+    {
+     "en": "the twenty-first century",
+     "note_ka": "რიგობითი ციფრით: 21st."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "fiveth",
+     "right_en": "fifth",
+     "note_ka": "არაწესიერი რიგობითი."
+    },
+    {
+     "wrong_en": "three hundreds people",
+     "right_en": "three hundred people",
+     "note_ka": "რიცხვის შემდეგ -s არ ერთვის."
+    },
+    {
+     "wrong_en": "fourty",
+     "right_en": "forty",
+     "note_ka": "u არ იწერება."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "She lives on the ___ floor.",
+     "answer": "fifth",
+     "wrong": [
+      "five",
+      "fiveth",
+      "fifty"
+     ],
+     "explain_ka": "რიგობითი: five → fifth."
+    },
+    {
+     "q_en": "There were two ___ people at the concert.",
+     "answer": "hundred",
+     "wrong": [
+      "hundreds",
+      "hundreds of",
+      "hundred of"
+     ],
+     "explain_ka": "კონკრეტული რიცხვის შემდეგ hundred უცვლელია."
+    },
+    {
+     "q_en": "___ of people came to see the match.",
+     "answer": "Hundreds",
+     "wrong": [
+      "Hundred",
+      "Two hundreds",
+      "A hundreds"
+     ],
+     "explain_ka": "განუსაზღვრელი რაოდენობა: hundreds of."
+    },
+    {
+     "q_en": "The ordinal number of nine is ___.",
+     "answer": "ninth",
+     "wrong": [
+      "nineth",
+      "nineteenth",
+      "ninety"
+     ],
+     "explain_ka": "nine → ninth (e იკარგება)."
+    },
+    {
+     "q_en": "The ordinal number of twelve is ___.",
+     "answer": "twelfth",
+     "wrong": [
+      "twelveth",
+      "twelvth",
+      "twelfeth"
+     ],
+     "explain_ka": "რიგობითში ve → f: twelve → twelfth."
+    },
+    {
+     "q_en": "21st is read as ___.",
+     "answer": "twenty-first",
+     "wrong": [
+      "twenty-one",
+      "twentieth-first",
+      "twenty-oneth"
+     ],
+     "explain_ka": "რთულ რიგობითში რიგობითია მხოლოდ ბოლო ნაწილი: twenty-first."
+    },
+    {
+     "q_en": "My birthday is ___ 3rd of June.",
+     "answer": "on the",
+     "wrong": [
+      "in the",
+      "at the",
+      "on"
+     ],
+     "explain_ka": "თარიღთან — on the third of June."
+    },
+    {
+     "q_en": "How do you spell 40?",
+     "answer": "forty",
+     "wrong": [
+      "fourty",
+      "fourteen",
+      "fortie"
+     ],
+     "explain_ka": "40 იწერება forty (u-ს გარეშე), თუმცა 4 — four, 14 — fourteen."
+    },
+    {
+     "q_en": "She came ___ in the race.",
+     "answer": "second",
+     "wrong": [
+      "two",
+      "the two",
+      "secondth"
+     ],
+     "explain_ka": "ადგილი შეჯიბრში — რიგობითი: second."
+    }
+   ]
+  },
+  {
+   "id": "pronouns",
+   "title_ka": "ნაცვალსახელი: პირის, კუთვნილებითი, ჩვენებითი, კითხვითი, განუსაზღვრელობითი, უკუქცევითი, ემფატური, მიმართებითი",
+   "rules_ka": [
+    "პირის — ქვემდებარედ: I, you, he, she, it, we, they; დამატებად: me, you, him, her, it, us, them (She helped me).",
+    "კუთვნილებითი არსებითის წინ: my, your, his, her, its, our, their (my book); დამოუკიდებლად: mine, yours, his, hers, ours, theirs (The book is mine). its — „მისი“ (საგნის), it's = it is.",
+    "ჩვენებითი: this/these — ახლოს, that/those — შორს (these books, those birds).",
+    "კითხვითი: who (ვინ), whom (ვის — ოფიციალურად), whose (ვისი), what (რა), which (რომელი — არჩევანიდან).",
+    "განუსაზღვრელობითი: some- (მტკიცებითში), any- (კითხვასა და უარყოფაში), no- (უარყოფითი მნიშვნელობით, ზმნა დადებით ფორმაში), every-: somebody, anything, nowhere, everyone. ორმაგი უარყოფა არ შეიძლება: I didn't see anybody (არა „didn't see nobody“).",
+    "უკუქცევითი (-self/-selves) — როცა მოქმედება საკუთარ თავზე ბრუნდება: He hurt himself. They enjoyed themselves. ემფატური — იგივე ფორმა ხაზგასასმელად: I made it myself.",
+    "მიმართებითი: who — ადამიანზე, which — საგანზე, that — ორივეზე, whose — კუთვნილებაზე, where — ადგილზე: the man whose car …, the house where I was born."
+   ],
+   "examples": [
+    {
+     "en": "This pen is mine.",
+     "note_ka": "დამოუკიდებელი კუთვნილებითი."
+    },
+    {
+     "en": "The dog wagged its tail.",
+     "note_ka": "its — „მისი“; it's = it is."
+    },
+    {
+     "en": "The girl who lives next door is my friend.",
+     "note_ka": "ადამიანზე — who."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "Me and my friend went …",
+     "right_en": "My friend and I went …",
+     "note_ka": "ქვემდებარე — I."
+    },
+    {
+     "wrong_en": "hisself",
+     "right_en": "himself",
+     "note_ka": "ასეთი სიტყვა არ არსებობს."
+    },
+    {
+     "wrong_en": "I didn't see nobody.",
+     "right_en": "I didn't see anybody.",
+     "note_ka": "ორმაგი უარყოფა."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "This pen is ___.",
+     "answer": "mine",
+     "wrong": [
+      "my",
+      "me",
+      "mines"
+     ],
+     "explain_ka": "არსებითის გარეშე — დამოუკიდებელი ფორმა mine."
+    },
+    {
+     "q_en": "She and ___ went to the cinema.",
+     "answer": "I",
+     "wrong": [
+      "me",
+      "myself",
+      "mine"
+     ],
+     "explain_ka": "ქვემდებარის ნაწილია → I."
+    },
+    {
+     "q_en": "He hurt ___ while playing football.",
+     "answer": "himself",
+     "wrong": [
+      "him",
+      "his",
+      "hisself"
+     ],
+     "explain_ka": "მოქმედება საკუთარ თავზე ბრუნდება → himself."
+    },
+    {
+     "q_en": "There isn't ___ milk left.",
+     "answer": "any",
+     "wrong": [
+      "some",
+      "no",
+      "none"
+     ],
+     "explain_ka": "უარყოფით წინადადებაში — any."
+    },
+    {
+     "q_en": "The man ___ car was stolen called the police.",
+     "answer": "whose",
+     "wrong": [
+      "who",
+      "which",
+      "who's"
+     ],
+     "explain_ka": "კუთვნილება — whose."
+    },
+    {
+     "q_en": "This is the house ___ I was born.",
+     "answer": "where",
+     "wrong": [
+      "which",
+      "who",
+      "what"
+     ],
+     "explain_ka": "ადგილი — where (= in which)."
+    },
+    {
+     "q_en": "___ of these bags is yours?",
+     "answer": "Which",
+     "wrong": [
+      "What",
+      "Who",
+      "Whose"
+     ],
+     "explain_ka": "არჩევანი რამდენიმედან — which."
+    },
+    {
+     "q_en": "Look at ___ birds in the sky!",
+     "answer": "those",
+     "wrong": [
+      "that",
+      "this",
+      "these"
+     ],
+     "explain_ka": "მრავლობითი და შორს — those."
+    },
+    {
+     "q_en": "Did you make this cake ___?",
+     "answer": "yourself",
+     "wrong": [
+      "you",
+      "your",
+      "yours"
+     ],
+     "explain_ka": "ემფატური ნაცვალსახელი — yourself („თვითონ“)."
+    },
+    {
+     "q_en": "They really enjoyed ___ at the party.",
+     "answer": "themselves",
+     "wrong": [
+      "them",
+      "theirs",
+      "themself"
+     ],
+     "explain_ka": "enjoy oneself — „კარგად გაატარა დრო“; they-ს უკუქცევითი ფორმა — themselves."
+    },
+    {
+     "q_en": "The cat is drinking ___ milk.",
+     "answer": "its",
+     "wrong": [
+      "it's",
+      "its'",
+      "it"
+     ],
+     "explain_ka": "კუთვნილებითი — its; it's = it is."
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title_ka": "ზმნა: წესიერი და არაწესიერი, დამხმარე, მაერთი, გარდამავალი, მოდალური, ფრაზული, უპირო ფორმები",
+   "rules_ka": [
+    "წესიერი ზმნის Past და Past Participle -ed-ით იწარმოება (work → worked); არაწესიერს საკუთარი ფორმები აქვს: go – went – gone, write – wrote – written, see – saw – seen, take – took – taken.",
+    "დამხმარე ზმნები be, do, have დროებსა და კითხვა-უარყოფაში მონაწილეობს: Does she work? I have finished.",
+    "მაერთი ზმნები (be, become, seem, look, feel, smell, taste, sound) — მათ შემდეგ ზედსართავი დგას და არა ზმნიზედა: It tastes delicious. You look tired.",
+    "გარდამავალს პირდაპირი დამატება სჭირდება (She opened the door), გარდაუვალს — არა (He arrived). arrive at/in, listen to — წინდებულით.",
+    "მოდალური ზმნების (can, could, may, might, must, should) შემდეგ — ზმნის ფუძე to-ს გარეშე: She can swim. mustn't — აკრძალვა; don't have to / needn't — „საჭირო არ არის“.",
+    "ფრაზული ზმნა = ზმნა + ნაწილაკი/წინდებული, ახალი მნიშვნელობით: look for (ეძებს), look after (უვლის), give up (თავს ანებებს), turn on/off (ჩართავს/გამორთავს), find out (გაიგებს), put on (ჩაიცვამს).",
+    "უპირო ფორმები: infinitive (to do) — want, decide, hope, plan შემდეგ; gerund (-ing) — enjoy, finish, avoid, mind და წინდებულის შემდეგ; to-ს გარეშე — make/let smb do."
+   ],
+   "examples": [
+    {
+     "en": "You mustn't park here. — You don't have to come.",
+     "note_ka": "აკრძალვა ≠ „არ არის საჭირო“."
+    },
+    {
+     "en": "I enjoy reading. I want to read.",
+     "note_ka": "enjoy-ს შემდეგ -ing, want-ის შემდეგ to + ფუძე."
+    },
+    {
+     "en": "The soup smells good.",
+     "note_ka": "მაერთი ზმნა + ზედსართავი."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "She can speaks …",
+     "right_en": "She can speak …",
+     "note_ka": "მოდალურის შემდეგ — ფუძე."
+    },
+    {
+     "wrong_en": "I enjoy to swim.",
+     "right_en": "I enjoy swimming.",
+     "note_ka": "enjoy-ს შემდეგ ზმნა -ing ფორმით დგას."
+    },
+    {
+     "wrong_en": "It smells well.",
+     "right_en": "It smells good.",
+     "note_ka": "მაერთი ზმნის შემდეგ — ზედსართავი."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "The past simple of 'write' is ___.",
+     "answer": "wrote",
+     "wrong": [
+      "writed",
+      "written",
+      "writ"
+     ],
+     "explain_ka": "write არაწესიერი ზმნაა: write – wrote – written."
+    },
+    {
+     "q_en": "The past participle of 'go' is ___.",
+     "answer": "gone",
+     "wrong": [
+      "went",
+      "goed",
+      "going"
+     ],
+     "explain_ka": "go არაწესიერი ზმნაა: go – went – gone; V3 არის gone."
+    },
+    {
+     "q_en": "You ___ smoke here. It's forbidden.",
+     "answer": "mustn't",
+     "wrong": [
+      "don't have to",
+      "needn't",
+      "don't need"
+     ],
+     "explain_ka": "აკრძალვა — mustn't."
+    },
+    {
+     "q_en": "You ___ come tomorrow; we have enough people.",
+     "answer": "don't have to",
+     "wrong": [
+      "mustn't",
+      "can't",
+      "shouldn't to"
+     ],
+     "explain_ka": "„საჭირო არ არის“ — don't have to."
+    },
+    {
+     "q_en": "She can ___ three languages.",
+     "answer": "speak",
+     "wrong": [
+      "to speak",
+      "speaks",
+      "speaking"
+     ],
+     "explain_ka": "მოდალურის შემდეგ — ზმნის ფუძე."
+    },
+    {
+     "q_en": "This soup tastes ___.",
+     "answer": "delicious",
+     "wrong": [
+      "deliciously",
+      "more deliciously",
+      "delicious taste"
+     ],
+     "explain_ka": "taste მაერთი ზმნაა → ზედსართავი."
+    },
+    {
+     "q_en": "I enjoy ___ in the sea.",
+     "answer": "swimming",
+     "wrong": [
+      "to swim",
+      "swim",
+      "swam"
+     ],
+     "explain_ka": "enjoy-ს შემდეგ ზმნა -ing ფორმით დგას."
+    },
+    {
+     "q_en": "I want ___ a doctor.",
+     "answer": "to become",
+     "wrong": [
+      "becoming",
+      "become",
+      "became"
+     ],
+     "explain_ka": "want-ის შემდეგ — to + ფუძე (to-infinitive)."
+    },
+    {
+     "q_en": "It's dark in here. Please turn ___ the light.",
+     "answer": "on",
+     "wrong": [
+      "off",
+      "out"
+     ],
+     "explain_ka": "ჩართვა — turn on."
+    },
+    {
+     "q_en": "I'm looking ___ my keys. Have you seen them?",
+     "answer": "for",
+     "wrong": [
+      "after",
+      "at",
+      "up"
+     ],
+     "explain_ka": "look for — ეძებს."
+    },
+    {
+     "q_en": "She gave ___ smoking last year.",
+     "answer": "up",
+     "wrong": [
+      "in",
+      "out",
+      "away"
+     ],
+     "explain_ka": "give up — თავს ანებებს."
+    },
+    {
+     "q_en": "My parents made me ___ my room.",
+     "answer": "clean",
+     "wrong": [
+      "to clean",
+      "cleaning",
+      "cleaned"
+     ],
+     "explain_ka": "make smb do — to-ს გარეშე."
+    }
+   ]
+  },
+  {
+   "id": "tenses-active",
+   "title_ka": "ზმნის დროები მოქმედებით გვარში",
+   "rules_ka": [
+    "Present Simple — ჩვევა, ზოგადი ჭეშმარიტება, განრიგი: She works every day. Water boils at 100 °C. მე-3 პირის მხოლობითში -s. Present Continuous (am/is/are + -ing) — ახლა მიმდინარე ან დროებითი მოქმედება: Look! It's raining.",
+    "მდგომარეობის ზმნები (know, like, love, want, need, understand, believe) ჩვეულებრივ Continuous-ში არ იხმარება: I know (არა „I am knowing“).",
+    "Past Simple — დასრულებული მოქმედება წარსულში, დროის მითითებით (yesterday, in 2010, ago): I saw him yesterday. Past Continuous (was/were + -ing) — წარსულში მიმდინარე მოქმედება, რომელიც სხვამ შეაწყვეტინა: I was watching TV when the phone rang.",
+    "Present Perfect (have/has + V3) — წარსული, რომელიც აწმყოს უკავშირდება: გამოცდილება (I have been to London three times), შედეგი (I've lost my key), since/for, just/already/yet. დასრულებული დროის მითითებასთან (yesterday, last year) არ იხმარება.",
+    "Present Perfect Continuous (have/has been + -ing) — ხანგრძლივი მოქმედება, რომელიც ახლაც გრძელდება ან ახლახან დასრულდა: I've been waiting for an hour. Past Perfect (had + V3) — მოქმედება, რომელიც სხვა წარსულზე ადრე მოხდა: When I arrived, the film had started. Past Perfect Continuous (had been + -ing) — წარსულში რაღაც მომენტამდე გრძელი მოქმედება.",
+    "Future Simple (will + V) — წინასწარმეტყველება, გადაწყვეტილება ლაპარაკის მომენტში, დაპირება. Future Continuous (will be + -ing) — მომავლის კონკრეტულ მომენტში მიმდინარე მოქმედება: This time tomorrow I'll be flying. Future Perfect (will have + V3) — მომავლის მომენტამდე დასრულებული: By June I'll have finished school.",
+    "Future in the Past (would + V) — წარსულიდან დანახული მომავალი, ხშირად ირიბ თქმაში: She said she would come."
+   ],
+   "examples": [
+    {
+     "en": "I have known her since 2015.",
+     "note_ka": "since — მომენტიდან, for — ხანგრძლივობა."
+    },
+    {
+     "en": "While I was cooking, he arrived.",
+     "note_ka": "გრძელი ფონი — Past Continuous, მოკლე მოქმედება — Past Simple."
+    },
+    {
+     "en": "Have you finished yet? — I've just finished.",
+     "note_ka": "yet კითხვაში, just — „ახლახან“."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "I have seen him yesterday.",
+     "right_en": "I saw him yesterday.",
+     "note_ka": "yesterday — Past Simple."
+    },
+    {
+     "wrong_en": "I am knowing the answer.",
+     "right_en": "I know the answer.",
+     "note_ka": "know — მდგომარეობის ზმნა."
+    },
+    {
+     "wrong_en": "She live here since 2020.",
+     "right_en": "She has lived here since 2020.",
+     "note_ka": "since — Present Perfect."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "Water ___ at 100 degrees Celsius.",
+     "answer": "boils",
+     "wrong": [
+      "is boiling",
+      "boiled",
+      "has boiled"
+     ],
+     "explain_ka": "ზოგადი ჭეშმარიტება — Present Simple."
+    },
+    {
+     "q_en": "Listen! Someone ___ at the door.",
+     "answer": "is knocking",
+     "wrong": [
+      "knocks",
+      "knocked",
+      "has knocked"
+     ],
+     "explain_ka": "ახლა მიმდინარე — Present Continuous."
+    },
+    {
+     "q_en": "I ___ the answer now.",
+     "answer": "know",
+     "wrong": [
+      "am knowing",
+      "knowing",
+      "have knowing"
+     ],
+     "explain_ka": "know მდგომარეობის ზმნაა — Continuous-ში არ იხმარება."
+    },
+    {
+     "q_en": "While I ___ TV, the phone rang.",
+     "answer": "was watching",
+     "wrong": [
+      "watched",
+      "am watching",
+      "have watched"
+     ],
+     "explain_ka": "წარსულში მიმდინარე მოქმედება, რომელიც შეწყდა — Past Continuous."
+    },
+    {
+     "q_en": "I ___ to London three times.",
+     "answer": "have been",
+     "wrong": [
+      "am",
+      "have gone",
+      "was being"
+     ],
+     "explain_ka": "გამოცდილება (რამდენჯერ) — Present Perfect; have gone ნიშნავს, რომ ახლაც იქ არის."
+    },
+    {
+     "q_en": "She ___ here since 2020.",
+     "answer": "has lived",
+     "wrong": [
+      "lives",
+      "lived",
+      "is living"
+     ],
+     "explain_ka": "since + დღემდე — Present Perfect."
+    },
+    {
+     "q_en": "I ___ him yesterday.",
+     "answer": "saw",
+     "wrong": [
+      "have seen",
+      "see",
+      "had seen"
+     ],
+     "explain_ka": "yesterday — დასრულებული დრო → Past Simple."
+    },
+    {
+     "q_en": "When I arrived at the cinema, the film ___.",
+     "answer": "had already started",
+     "wrong": [
+      "already starts",
+      "has already started",
+      "already starting"
+     ],
+     "explain_ka": "უფრო ადრინდელი წარსული — Past Perfect."
+    },
+    {
+     "q_en": "By next June, I ___ school.",
+     "answer": "will have finished",
+     "wrong": [
+      "finish",
+      "have finished",
+      "am finishing"
+     ],
+     "explain_ka": "„მომავლის მომენტისთვის“ (by) — Future Perfect."
+    },
+    {
+     "q_en": "This time tomorrow I ___ on the beach.",
+     "answer": "will be lying",
+     "wrong": [
+      "lie",
+      "am lying",
+      "have lain"
+     ],
+     "explain_ka": "მომავლის კონკრეტულ მომენტში მიმდინარე — Future Continuous."
+    },
+    {
+     "q_en": "I'm tired because I ___ for three hours.",
+     "answer": "have been running",
+     "wrong": [
+      "run",
+      "am running",
+      "had run"
+     ],
+     "explain_ka": "ხანგრძლივი მოქმედება, რომლის შედეგი ახლა ჩანს — Present Perfect Continuous."
+    },
+    {
+     "q_en": "She was exhausted because she ___ all day.",
+     "answer": "had been working",
+     "wrong": [
+      "has been working",
+      "is working",
+      "works"
+     ],
+     "explain_ka": "წარსულის მომენტამდე (was exhausted) გრძელი მოქმედება — Past Perfect Continuous."
+    },
+    {
+     "q_en": "She said that she ___ come the next day.",
+     "answer": "would",
+     "wrong": [
+      "will",
+      "is going",
+      "would to"
+     ],
+     "explain_ka": "წარსულიდან დანახული მომავალი — Future in the Past: would + V."
+    },
+    {
+     "q_en": "Have you finished your homework ___?",
+     "answer": "yet",
+     "wrong": [
+      "still",
+      "ago",
+      "since"
+     ],
+     "explain_ka": "კითხვასა და უარყოფაში — yet."
+    },
+    {
+     "q_en": "I ___ my homework. Can I go out now?",
+     "answer": "have just finished",
+     "wrong": [
+      "just finish",
+      "am just finishing",
+      "had just finished"
+     ],
+     "explain_ka": "ახლახან დასრულებული, შედეგი ახლა — Present Perfect + just."
+    }
+   ]
+  },
+  {
+   "id": "tenses-passive",
+   "title_ka": "ზმნის დროები ვნებით გვარში",
+   "rules_ka": [
+    "ვნებითი გვარი = be (საჭირო დროში) + Past Participle (V3). აქცენტი მოქმედებაზე ან ობიექტზეა და არა მოქმედ პირზე; მოქმედი პირი by-თი: Hamlet was written by Shakespeare.",
+    "Simple დროები: Present — is/are done (English is spoken here), Past — was/were done (The bridge was built in 1990), Future — will be done (The letters will be sent tomorrow).",
+    "Continuous დროები: Present — is/are being done (The house is being painted), Past — was/were being done (The road was being repaired).",
+    "Perfect დროები: Present — has/have been done (The car hasn't been repaired yet), Past — had been done (The room had been cleaned before we arrived).",
+    "აქტიურიდან ვნებითში: აქტიურის დამატება ხდება ქვემდებარე, ზმნა იღებს be + V3 იმავე დროში: They grow rice in China → Rice is grown in China."
+   ],
+   "examples": [
+    {
+     "en": "The windows are cleaned every week.",
+     "note_ka": "ვნებითი გვარი, Present Simple."
+    },
+    {
+     "en": "The thief was caught by the police.",
+     "note_ka": "by — მოქმედი პირი."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "The bridge built in 1990.",
+     "right_en": "The bridge was built in 1990.",
+     "note_ka": "be აკლია."
+    },
+    {
+     "wrong_en": "The letters will be send.",
+     "right_en": "The letters will be sent.",
+     "note_ka": "V3: sent."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "This bridge ___ in 1990.",
+     "answer": "was built",
+     "wrong": [
+      "built",
+      "is built",
+      "has built"
+     ],
+     "explain_ka": "წარსულში, ვნებითი: was + V3."
+    },
+    {
+     "q_en": "English ___ all over the world.",
+     "answer": "is spoken",
+     "wrong": [
+      "speaks",
+      "is speaking",
+      "spoken"
+     ],
+     "explain_ka": "ზოგადი ფაქტი, ვნებითი: is + V3."
+    },
+    {
+     "q_en": "The letters ___ tomorrow.",
+     "answer": "will be sent",
+     "wrong": [
+      "will send",
+      "will be send",
+      "sends"
+     ],
+     "explain_ka": "მომავალი, ვნებითი: will be + V3 (sent)."
+    },
+    {
+     "q_en": "Our house ___ at the moment.",
+     "answer": "is being painted",
+     "wrong": [
+      "is painting",
+      "is painted",
+      "paints"
+     ],
+     "explain_ka": "ახლა მიმდინარე, ვნებითი: is being + V3."
+    },
+    {
+     "q_en": "My car ___ yet.",
+     "answer": "hasn't been repaired",
+     "wrong": [
+      "hasn't repaired",
+      "isn't repairing",
+      "wasn't repair"
+     ],
+     "explain_ka": "yet — Present Perfect; ვნებითი: has been + V3."
+    },
+    {
+     "q_en": "When we arrived, the room ___.",
+     "answer": "had been cleaned",
+     "wrong": [
+      "had cleaned",
+      "was cleaning",
+      "has been cleaned"
+     ],
+     "explain_ka": "ჩვენს მოსვლამდე დასრულებული, ვნებითი: had been + V3."
+    },
+    {
+     "q_en": "The thief ___ by the police yesterday.",
+     "answer": "was caught",
+     "wrong": [
+      "caught",
+      "is caught",
+      "has been caught"
+     ],
+     "explain_ka": "yesterday — Past Simple; ვნებითი: was + V3."
+    },
+    {
+     "q_en": "The road ___ when I drove past.",
+     "answer": "was being repaired",
+     "wrong": [
+      "was repairing",
+      "repaired",
+      "has been repaired"
+     ],
+     "explain_ka": "წარსულში მიმდინარე, ვნებითი: was being + V3."
+    },
+    {
+     "q_en": "'They grow rice in China.' In the passive: ___",
+     "answer": "Rice is grown in China.",
+     "wrong": [
+      "Rice grows in China by them.",
+      "Rice was grown in China.",
+      "Rice is growing in China."
+     ],
+     "explain_ka": "აქტიური Present Simple ვნებითში ხდება is + V3; rice ქვემდებარე ხდება."
+    },
+    {
+     "q_en": "'Hamlet' ___ by Shakespeare.",
+     "answer": "was written",
+     "wrong": [
+      "wrote",
+      "was wrote",
+      "has written"
+     ],
+     "explain_ka": "წარსული, ვნებითი: was + written."
+    }
+   ]
+  },
+  {
+   "id": "adverbs",
+   "title_ka": "ზმნიზედა: სახეები, წარმოება, შედარების ხარისხები, ადგილი წინადადებაში",
+   "rules_ka": [
+    "სახეები: დროის (yesterday, soon, now), ადგილის (here, there, outside), ვითარების (quickly, carefully), ხარისხის (very, quite, too, enough), სიხშირის (always, usually, often, sometimes, never).",
+    "ვითარების ზმნიზედა ზედსართავისგან -ly-ით: quick → quickly, careful → carefully, happy → happily. არაწესიერი: good → well; fast, hard, late — უცვლელი. hardly = „ძლივს, თითქმის არა“, lately = „ბოლო დროს“.",
+    "შედარება: ერთმარცვლიანი -er/-est (faster, harder), -ly-ზე დამთავრებული — more/most (more carefully); well → better → best, badly → worse → worst.",
+    "სიხშირის ზმნიზედა მთავარი ზმნის წინ, მაგრამ be-ს შემდეგ: She often plays tennis. She is always late.",
+    "enough — ზედსართავის შემდეგ (old enough), too — ზედსართავის წინ, „ზედმეტად“ (too hot to drink)."
+   ],
+   "examples": [
+    {
+     "en": "She drives carefully.",
+     "note_ka": "ზმნას ზმნიზედა ახასიათებს."
+    },
+    {
+     "en": "He works hard. He hardly works.",
+     "note_ka": "მნიშვნელობა განსხვავდება!"
+    },
+    {
+     "en": "I am never late.",
+     "note_ka": "be-ს შემდეგ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "She speaks English very good.",
+     "right_en": "She speaks English very well.",
+     "note_ka": "good — ზედსართავი, well — ზმნიზედა."
+    },
+    {
+     "wrong_en": "I go often to the cinema.",
+     "right_en": "I often go to the cinema.",
+     "note_ka": "სიხშირის ზმნიზედა მთავარი ზმნის წინ."
+    },
+    {
+     "wrong_en": "He is enough old.",
+     "right_en": "He is old enough.",
+     "note_ka": "enough — ზედსართავის შემდეგ."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "She drives very ___.",
+     "answer": "carefully",
+     "wrong": [
+      "careful",
+      "carefuly",
+      "more careful"
+     ],
+     "explain_ka": "ზმნას (drives) ზმნიზედა ახასიათებს: carefully."
+    },
+    {
+     "q_en": "He works ___ — ten hours a day.",
+     "answer": "hard",
+     "wrong": [
+      "hardly",
+      "hardy",
+      "harder than"
+     ],
+     "explain_ka": "hard = „ბევრს, ძლიერად“; hardly = „ძლივს“."
+    },
+    {
+     "q_en": "She speaks English very ___.",
+     "answer": "well",
+     "wrong": [
+      "good",
+      "goodly",
+      "best"
+     ],
+     "explain_ka": "good-ის ზმნიზედა — well."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "He is always late.",
+     "wrong": [
+      "He always is late.",
+      "Always he is late.",
+      "He is late always."
+     ],
+     "explain_ka": "be-ს შემდეგ: is always."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "I often go to the cinema.",
+     "wrong": [
+      "I go often to the cinema.",
+      "Often I go often to the cinema.",
+      "I go to often the cinema."
+     ],
+     "explain_ka": "სიხშირის ზმნიზედა მთავარი ზმნის წინ."
+    },
+    {
+     "q_en": "She isn't old ___ to drive.",
+     "answer": "enough",
+     "wrong": [
+      "too",
+      "very",
+      "so"
+     ],
+     "explain_ka": "ზედსართავის შემდეგ — enough."
+    },
+    {
+     "q_en": "The coffee is ___ hot to drink.",
+     "answer": "too",
+     "wrong": [
+      "enough",
+      "so",
+      "much"
+     ],
+     "explain_ka": "„ზედმეტად“ — too + ზედსართავი + to-infinitive."
+    },
+    {
+     "q_en": "Can you speak a bit ___?",
+     "answer": "more slowly",
+     "wrong": [
+      "slowlier",
+      "more slow",
+      "slowliest"
+     ],
+     "explain_ka": "-ly-ზე დამთავრებული: more slowly."
+    },
+    {
+     "q_en": "I can ___ hear you. Please speak louder.",
+     "answer": "hardly",
+     "wrong": [
+      "hard",
+      "hardy",
+      "harder"
+     ],
+     "explain_ka": "„ძლივს“ — hardly."
+    },
+    {
+     "q_en": "He ran ___ than his brother.",
+     "answer": "faster",
+     "wrong": [
+      "more fast",
+      "fastly",
+      "more faster"
+     ],
+     "explain_ka": "fast-ის შედარებითი — faster."
+    }
+   ]
+  },
+  {
+   "id": "prepositions",
+   "title_ka": "წინდებული: დროის, ადგილის, მიმართულების; მყარი შესიტყვებები",
+   "rules_ka": [
+    "დროის: at — საათი და მომენტი (at 5 o'clock, at night, at the weekend); on — დღე და თარიღი (on Monday, on 5 May, on my birthday); in — თვე, წელი, სეზონი, დღის ნაწილი (in May, in 2008, in winter, in the morning).",
+    "ადგილის: at — წერტილი (at the bus stop, at school), in — სივრცის შიგნით (in the room, in London), on — ზედაპირზე (on the table, on the wall).",
+    "მიმართულების: to (go to school), into (ში შესვლა), out of, through, across, along, from.",
+    "მყარი შესიტყვებები: good at, interested in, afraid of, proud of, depend on, listen to, wait for, look at, different from, arrive at/in."
+   ],
+   "examples": [
+    {
+     "en": "I get up at 7 on weekdays and at 9 on Sundays.",
+     "note_ka": ""
+    },
+    {
+     "en": "She is good at maths and interested in music.",
+     "note_ka": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "in Monday",
+     "right_en": "on Monday",
+     "note_ka": "დღე — on."
+    },
+    {
+     "wrong_en": "arrive to the station",
+     "right_en": "arrive at the station",
+     "note_ka": "arrive at/in."
+    },
+    {
+     "wrong_en": "depend of",
+     "right_en": "depend on",
+     "note_ka": ""
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "The lesson starts ___ 9 o'clock.",
+     "answer": "at",
+     "wrong": [
+      "in",
+      "on",
+      "by the"
+     ],
+     "explain_ka": "საათი — at."
+    },
+    {
+     "q_en": "I was born ___ 2008.",
+     "answer": "in",
+     "wrong": [
+      "on",
+      "at",
+      "by"
+     ],
+     "explain_ka": "წელი — in."
+    },
+    {
+     "q_en": "We have a test ___ Monday.",
+     "answer": "on",
+     "wrong": [
+      "in",
+      "at",
+      "by"
+     ],
+     "explain_ka": "კვირის დღე — on."
+    },
+    {
+     "q_en": "I'll see you ___ the morning.",
+     "answer": "in",
+     "wrong": [
+      "on",
+      "at",
+      "by"
+     ],
+     "explain_ka": "დღის ნაწილი — in the morning."
+    },
+    {
+     "q_en": "There's a picture ___ the wall.",
+     "answer": "on",
+     "wrong": [
+      "in",
+      "at",
+      "into"
+     ],
+     "explain_ka": "ზედაპირზე — on."
+    },
+    {
+     "q_en": "She is very good ___ maths.",
+     "answer": "at",
+     "wrong": [
+      "in",
+      "on",
+      "for"
+     ],
+     "explain_ka": "good-ს წინდებული at ერთვის: good at."
+    },
+    {
+     "q_en": "Are you interested ___ music?",
+     "answer": "in",
+     "wrong": [
+      "on",
+      "at",
+      "for"
+     ],
+     "explain_ka": "interested-ს წინდებული in ერთვის: interested in."
+    },
+    {
+     "q_en": "He walked ___ the room and sat down.",
+     "answer": "into",
+     "wrong": [
+      "onto",
+      "at",
+      "of"
+     ],
+     "explain_ka": "შიგნით შესვლა (მოძრაობა) — into."
+    },
+    {
+     "q_en": "It depends ___ the weather.",
+     "answer": "on",
+     "wrong": [
+      "of",
+      "from",
+      "at"
+     ],
+     "explain_ka": "depend-ს წინდებული on ერთვის: depend on."
+    },
+    {
+     "q_en": "I'm afraid ___ spiders.",
+     "answer": "of",
+     "wrong": [
+      "from",
+      "for",
+      "on"
+     ],
+     "explain_ka": "afraid-ს წინდებული of ერთვის: afraid of."
+    },
+    {
+     "q_en": "Wait ___ me! I'm coming.",
+     "answer": "for",
+     "wrong": [
+      "to",
+      "at",
+      "on"
+     ],
+     "explain_ka": "wait-ს წინდებული for ერთვის: wait for."
+    }
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "title_ka": "კავშირი: მაკავშირებელი და მაქვემდებარებელი",
+   "rules_ka": [
+    "მაკავშირებელი (and, but, or, so) თანაბარ ნაწილებს აერთებს: I was tired, so I went to bed. (so — შედეგი).",
+    "მაქვემდებარებელი დამოკიდებულ წინადადებას აერთებს: because (მიზეზი), although/though (დათმობა), when, while, before, after, until, as soon as (დრო), if (პირობა), where (ადგილი).",
+    "because — მიზეზი, so — შედეგი: I stayed home because it was cold = It was cold, so I stayed home. although და but ერთად არ იხმარება.",
+    "დროისა და პირობის კავშირების (when, as soon as, until, before, after, if) შემდეგ მომავალზე ლაპარაკისას — Present Simple და არა will: I'll call you as soon as I get home.",
+    "წყვილი კავშირები: both … and, either … or, neither … nor (neither Tom nor Ann came)."
+   ],
+   "examples": [
+    {
+     "en": "Although it was raining, we went out.",
+     "note_ka": "დათმობა."
+    },
+    {
+     "en": "I'll wait until you come back.",
+     "note_ka": "until-ის შემდეგ მომავალზეც Present Simple."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "Although it was late, but we continued.",
+     "right_en": "Although it was late, we continued.",
+     "note_ka": "although + but ერთად არა."
+    },
+    {
+     "wrong_en": "as soon as I will arrive",
+     "right_en": "as soon as I arrive",
+     "note_ka": "დროის კავშირის შემდეგ — Present."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "I was tired, ___ I went to bed early.",
+     "answer": "so",
+     "wrong": [
+      "because",
+      "although",
+      "or"
+     ],
+     "explain_ka": "შედეგი — so."
+    },
+    {
+     "q_en": "I went to bed early ___ I was tired.",
+     "answer": "because",
+     "wrong": [
+      "so",
+      "but",
+      "although"
+     ],
+     "explain_ka": "მიზეზი — because."
+    },
+    {
+     "q_en": "___ it was raining, we went for a walk.",
+     "answer": "Although",
+     "wrong": [
+      "Because",
+      "So",
+      "Unless"
+     ],
+     "explain_ka": "დათმობა (მიუხედავად) — although."
+    },
+    {
+     "q_en": "I'll call you as soon as I ___ home.",
+     "answer": "get",
+     "wrong": [
+      "will get",
+      "got",
+      "am getting to"
+     ],
+     "explain_ka": "as soon as-ის შემდეგ მომავალზე — Present Simple."
+    },
+    {
+     "q_en": "Wait here until I ___ back.",
+     "answer": "come",
+     "wrong": [
+      "will come",
+      "came",
+      "would come"
+     ],
+     "explain_ka": "until-ის შემდეგ — Present Simple."
+    },
+    {
+     "q_en": "You can have tea ___ coffee, but not both.",
+     "answer": "or",
+     "wrong": [
+      "and",
+      "but",
+      "so"
+     ],
+     "explain_ka": "არჩევანი — or."
+    },
+    {
+     "q_en": "She is clever ___ lazy.",
+     "answer": "but",
+     "wrong": [
+      "so",
+      "because",
+      "or so"
+     ],
+     "explain_ka": "დაპირისპირება — but."
+    },
+    {
+     "q_en": "Neither Tom ___ Ann came to the party.",
+     "answer": "nor",
+     "wrong": [
+      "or",
+      "and",
+      "neither"
+     ],
+     "explain_ka": "წყვილი კავშირი: neither … nor („არც … არც“)."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "Although it was late, we continued working.",
+     "wrong": [
+      "Although it was late, but we continued working.",
+      "Although it was late, so we continued working.",
+      "But although it was late, we continued working."
+     ],
+     "explain_ka": "although და but ერთად არ იხმარება."
+    },
+    {
+     "q_en": "If it ___ tomorrow, we'll stay at home.",
+     "answer": "rains",
+     "wrong": [
+      "will rain",
+      "rained",
+      "would rain"
+     ],
+     "explain_ka": "if-ის შემდეგ მომავალზე — Present Simple."
+    }
+   ]
+  },
+  {
+   "id": "particles",
+   "title_ka": "ნაწილაკი: no, not, too, only, even, just, still, also/either",
+   "rules_ka": [
+    "not — ზმნის, ზედსართავის უარყოფა (I'm not hungry; She doesn't know); no — არსებითის წინ, „არცერთი“ (There is no milk), აგრეთვე „არა“ პასუხად.",
+    "too — „-ც“ დადებით წინადადებაში, ბოლოს (I like it too); either — უარყოფით წინადადებაში (I don't like it either).",
+    "just — „ახლახან“ (She has just arrived) ან „მხოლოდ“; still — „ჯერ კიდევ“ (It's still raining); yet — კითხვა-უარყოფაში „ჯერ“; already — „უკვე“.",
+    "only — „მხოლოდ“ (Only two students passed); even — „კი, თვითონ კი“ ხაზგასასმელად (He didn't even say goodbye)."
+   ],
+   "examples": [
+    {
+     "en": "I'm not tired. — There's no time.",
+     "note_ka": ""
+    },
+    {
+     "en": "She can swim. I can swim too. — He can't swim. I can't either.",
+     "note_ka": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "I don't like it too.",
+     "right_en": "I don't like it either.",
+     "note_ka": "უარყოფაში — either."
+    },
+    {
+     "wrong_en": "There is not milk.",
+     "right_en": "There is no milk.",
+     "note_ka": "არსებითის წინ — no."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "There is ___ milk in the fridge.",
+     "answer": "no",
+     "wrong": [
+      "not",
+      "none",
+      "nothing"
+     ],
+     "explain_ka": "არსებითის წინ — no."
+    },
+    {
+     "q_en": "I'm ___ hungry, thank you.",
+     "answer": "not",
+     "wrong": [
+      "no",
+      "none",
+      "nor"
+     ],
+     "explain_ka": "ზედსართავის უარყოფა — not."
+    },
+    {
+     "q_en": "I like pizza, and my sister likes it ___.",
+     "answer": "too",
+     "wrong": [
+      "either",
+      "neither",
+      "yet"
+     ],
+     "explain_ka": "დადებით წინადადებაში — too."
+    },
+    {
+     "q_en": "I don't like coffee, and my brother doesn't like it ___.",
+     "answer": "either",
+     "wrong": [
+      "too",
+      "neither",
+      "also"
+     ],
+     "explain_ka": "უარყოფით წინადადებაში — either."
+    },
+    {
+     "q_en": "She has ___ arrived — she's taking off her coat now.",
+     "answer": "just",
+     "wrong": [
+      "yet",
+      "still",
+      "ever"
+     ],
+     "explain_ka": "„ახლახან“ — just."
+    },
+    {
+     "q_en": "Is it ___ raining? I thought it had stopped.",
+     "answer": "still",
+     "wrong": [
+      "yet",
+      "already",
+      "just"
+     ],
+     "explain_ka": "„ჯერ კიდევ“ — still."
+    },
+    {
+     "q_en": "He didn't ___ say goodbye. How rude!",
+     "answer": "even",
+     "wrong": [
+      "too",
+      "yet",
+      "either"
+     ],
+     "explain_ka": "ხაზგასმა („კი“) — even."
+    },
+    {
+     "q_en": "___ two students passed the test; the rest failed.",
+     "answer": "Only",
+     "wrong": [
+      "Even",
+      "Still",
+      "Too"
+     ],
+     "explain_ka": "„მხოლოდ“ — only."
+    },
+    {
+     "q_en": "I have ___ finished the book, so you can borrow it.",
+     "answer": "already",
+     "wrong": [
+      "yet",
+      "still",
+      "ever"
+     ],
+     "explain_ka": "„უკვე“ დადებით წინადადებაში — already."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "title_ka": "წინადადება: კითხვითი, უარყოფითი, ბრძანებითი; მარტივი და რთული; პირობითი I, II",
+   "rules_ka": [
+    "კითხვა: დამხმარე ზმნა ქვემდებარის წინ (Are you …? Can she …?). Present/Past Simple-ში — do/does/did: Where do you live? Did she call? ქვემდებარის შესახებ კითხვაში (Who/What + ზმნა) do არ იხმარება: Who broke the window?",
+    "უარყოფა: don't/doesn't/didn't + ფუძე (He doesn't like it); be/modal-ს შემდეგ — not (She isn't here, I can't swim).",
+    "ბრძანებითი: ზმნის ფუძე (Open the door!), უარყოფითი — Don't + ფუძე (Don't touch it!).",
+    "მარტივი — ერთი გრამატიკული ცენტრი; რთული თანწყობილი — თანაბარი ნაწილები (and, but, so); რთული ქვეწყობილი — მთავარი + დამოკიდებული (because, when, if, which …).",
+    "Conditional I (რეალური მომავალი): If + Present Simple, will + ფუძე: If it rains, we will stay at home. Conditional II (წარმოსახვითი აწმყო/მომავალი): If + Past Simple, would + ფუძე: If I had money, I would buy it. be-ს შემთხვევაში ყველა პირთან were: If I were you …",
+    "ზოგადი ჭეშმარიტება (zero conditional): If + Present, Present: If you heat ice, it melts."
+   ],
+   "examples": [
+    {
+     "en": "Who called you? — Who did you call?",
+     "note_ka": "ქვემდებარის კითხვა / დამატების კითხვა."
+    },
+    {
+     "en": "If I were rich, I would travel.",
+     "note_ka": "Conditional II — წარმოსახვითი პირობა."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "Where you live?",
+     "right_en": "Where do you live?",
+     "note_ka": "do აკლია."
+    },
+    {
+     "wrong_en": "If it will rain, …",
+     "right_en": "If it rains, …",
+     "note_ka": "if-ის შემდეგ will არა."
+    },
+    {
+     "wrong_en": "He don't like it.",
+     "right_en": "He doesn't like it.",
+     "note_ka": "მე-3 პირი — doesn't."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "Where ___ live?",
+     "answer": "do you",
+     "wrong": [
+      "you do",
+      "are you",
+      "you"
+     ],
+     "explain_ka": "Present Simple-ის კითხვა: do + ქვემდებარე + ფუძე."
+    },
+    {
+     "q_en": "___ she like chocolate?",
+     "answer": "Does",
+     "wrong": [
+      "Do",
+      "Is",
+      "Has"
+     ],
+     "explain_ka": "მე-3 პირი მხოლობითი — does."
+    },
+    {
+     "q_en": "Who ___ the window?",
+     "answer": "broke",
+     "wrong": [
+      "did broke",
+      "breaked",
+      "broken"
+     ],
+     "explain_ka": "კითხვა ქვემდებარის შესახებ — do-ს გარეშე."
+    },
+    {
+     "q_en": "He ___ like football.",
+     "answer": "doesn't",
+     "wrong": [
+      "don't",
+      "isn't",
+      "not"
+     ],
+     "explain_ka": "მე-3 პირის უარყოფა — doesn't."
+    },
+    {
+     "q_en": "___ touch that! It's hot.",
+     "answer": "Don't",
+     "wrong": [
+      "Not",
+      "No",
+      "Doesn't"
+     ],
+     "explain_ka": "უარყოფითი ბრძანება — Don't + ფუძე."
+    },
+    {
+     "q_en": "If it rains tomorrow, we ___ at home.",
+     "answer": "will stay",
+     "wrong": [
+      "would stay",
+      "stayed",
+      "would have stayed"
+     ],
+     "explain_ka": "Conditional I: If + Present, will + ფუძე."
+    },
+    {
+     "q_en": "If I ___ rich, I would travel around the world.",
+     "answer": "were",
+     "wrong": [
+      "am",
+      "will be",
+      "would be"
+     ],
+     "explain_ka": "Conditional II: If + Past (were), would + ფუძე."
+    },
+    {
+     "q_en": "If you heat ice, it ___.",
+     "answer": "melts",
+     "wrong": [
+      "melted",
+      "would melt",
+      "has melted"
+     ],
+     "explain_ka": "ზოგადი ჭეშმარიტება: If + Present, Present."
+    },
+    {
+     "q_en": "What would you do if you ___ a million dollars?",
+     "answer": "won",
+     "wrong": [
+      "win",
+      "will win",
+      "would win"
+     ],
+     "explain_ka": "Conditional II: if-ის შემდეგ Past Simple, მთავარში would + ფუძე."
+    },
+    {
+     "q_en": "Which of these is a complex sentence?",
+     "answer": "I stayed at home because I was ill.",
+     "wrong": [
+      "I was ill and I stayed at home.",
+      "I was ill.",
+      "I was ill, so I stayed at home."
+     ],
+     "explain_ka": "because-ით დამოკიდებული წინადადება ერთვის — რთული ქვეწყობილი."
+    }
+   ]
+  },
+  {
+   "id": "sentence-parts",
+   "title_ka": "წინადადების წევრები: მთავარი და მეორეხარისხოვანი; სიტყვათა რიგი",
+   "rules_ka": [
+    "მთავარი წევრები: ქვემდებარე (subject) და შემასმენელი (predicate). მეორეხარისხოვანი: დამატება (object — პირდაპირი და ირიბი), განსაზღვრება (attribute), გარემოება (adverbial modifier).",
+    "ინგლისურში სიტყვათა რიგი მკაცრია: ქვემდებარე → შემასმენელი → დამატება → გარემოება (ადგილი → დრო): I play football in the park every day.",
+    "ორი დამატება: give him the book ან give the book to him (to-თი ირიბი დამატება ბოლოში).",
+    "განსაზღვრება ჩვეულებრივ არსებითის წინ დგას (a beautiful garden), გარემოება მოქმედების ვითარებას აღნიშნავს (very quickly, yesterday, at home)."
+   ],
+   "examples": [
+    {
+     "en": "[The children] [are playing] [in the garden].",
+     "note_ka": "ქვემდებარე — შემასმენელი — ადგილის გარემოება."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "I every day play football.",
+     "right_en": "I play football every day.",
+     "note_ka": "გარემოება ბოლოში."
+    },
+    {
+     "wrong_en": "She went yesterday to school.",
+     "right_en": "She went to school yesterday.",
+     "note_ka": "ადგილი → დრო."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "In 'The children are playing in the garden', the subject is ___.",
+     "answer": "The children",
+     "wrong": [
+      "are playing",
+      "in the garden",
+      "the garden"
+     ],
+     "explain_ka": "ვინ თამაშობს? — The children (ქვემდებარე)."
+    },
+    {
+     "q_en": "In 'She gave me a book', the direct object is ___.",
+     "answer": "a book",
+     "wrong": [
+      "me",
+      "She",
+      "gave"
+     ],
+     "explain_ka": "რა მისცა? — a book (პირდაპირი დამატება)."
+    },
+    {
+     "q_en": "In 'She gave me a book', the indirect object is ___.",
+     "answer": "me",
+     "wrong": [
+      "a book",
+      "She",
+      "gave"
+     ],
+     "explain_ka": "ვის მისცა? — me (ირიბი დამატება)."
+    },
+    {
+     "q_en": "Which sentence has the correct word order?",
+     "answer": "I play football every day.",
+     "wrong": [
+      "I every day play football.",
+      "Play I football every day.",
+      "I play every day football."
+     ],
+     "explain_ka": "S → V → O → გარემოება."
+    },
+    {
+     "q_en": "Which sentence has the correct word order?",
+     "answer": "She went to school yesterday.",
+     "wrong": [
+      "She went yesterday to school.",
+      "Yesterday she to school went.",
+      "She yesterday went school to."
+     ],
+     "explain_ka": "ადგილი (to school) → დრო (yesterday)."
+    },
+    {
+     "q_en": "In 'He reads very quickly', 'very quickly' is ___.",
+     "answer": "an adverbial modifier",
+     "wrong": [
+      "an object",
+      "an attribute",
+      "the subject"
+     ],
+     "explain_ka": "როგორ კითხულობს? — ვითარების გარემოება."
+    },
+    {
+     "q_en": "In 'a beautiful garden', 'beautiful' is ___.",
+     "answer": "an attribute",
+     "wrong": [
+      "an object",
+      "a predicate",
+      "an adverbial modifier"
+     ],
+     "explain_ka": "არსებითს ახასიათებს — განსაზღვრება."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "She sent a letter to her friend.",
+     "wrong": [
+      "She sent to her friend a letter.",
+      "She sent her friend to a letter.",
+      "To her friend she a letter sent."
+     ],
+     "explain_ka": "ირიბი დამატება to-თი — ბოლოში."
+    }
+   ]
+  },
+  {
+   "id": "reported-speech",
+   "title_ka": "პირდაპირი და ირიბი თქმა: სიტყვათა რიგი, დროთა თანმიმდევრობა",
+   "rules_ka": [
+    "როცა ავტორის სიტყვები წარსულშია (said, asked, told), ირიბ თქმაში დრო „ერთი საფეხურით უკან“ გადადის: Present → Past (am → was), Past Simple / Present Perfect → Past Perfect, will → would, can → could, must → had to.",
+    "იცვლება ნაცვალსახელები და დროის/ადგილის სიტყვები: today → that day, tomorrow → the next day, yesterday → the day before, now → then, here → there, this → that.",
+    "ირიბ კითხვაში სიტყვათა რიგი თხრობითია (ინვერსია და do არ არის): She asked me where I lived. ზოგად კითხვაში — if/whether: He asked if I was hungry.",
+    "ბრძანება/თხოვნა: told/asked smb (not) to do: The teacher told us to close the door; Mum told me not to be late.",
+    "say-ს შემდეგ პირი პირდაპირ არ დგას — say something (to smb); tell-ს კი პირი სჭირდება — tell smb something: She said that … / She told me that …"
+   ],
+   "examples": [
+    {
+     "en": "\"I'm tired,\" she said. → She said (that) she was tired.",
+     "note_ka": ""
+    },
+    {
+     "en": "\"Where do you live?\" → She asked me where I lived.",
+     "note_ka": "თხრობითი რიგი."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "She asked me where did I live.",
+     "right_en": "She asked me where I lived.",
+     "note_ka": "ირიბ კითხვაში — თხრობითი რიგი."
+    },
+    {
+     "wrong_en": "She said me that …",
+     "right_en": "She told me that …",
+     "note_ka": "say smb — არა; tell smb."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "\"I am tired,\" she said. → She said that she ___ tired.",
+     "answer": "was",
+     "wrong": [
+      "is",
+      "has been",
+      "will be"
+     ],
+     "explain_ka": "აწმყო წარსულში გადადის: am → was."
+    },
+    {
+     "q_en": "\"I will help you,\" he said. → He said he ___ help me.",
+     "answer": "would",
+     "wrong": [
+      "will",
+      "can",
+      "is going"
+     ],
+     "explain_ka": "ირიბ თქმაში will → would."
+    },
+    {
+     "q_en": "\"I saw the film,\" Tom said. → Tom said he ___ the film.",
+     "answer": "had seen",
+     "wrong": [
+      "has seen",
+      "sees",
+      "was seen"
+     ],
+     "explain_ka": "ირიბ თქმაში Past Simple → Past Perfect: saw → had seen."
+    },
+    {
+     "q_en": "\"Where do you live?\" she asked. → She asked me where ___.",
+     "answer": "I lived",
+     "wrong": [
+      "did I live",
+      "do I live",
+      "I do live"
+     ],
+     "explain_ka": "ირიბი კითხვა — თხრობითი რიგი და დროის გადაწევა."
+    },
+    {
+     "q_en": "\"Are you hungry?\" he asked. → He asked ___ I was hungry.",
+     "answer": "if",
+     "wrong": [
+      "that",
+      "what",
+      "do"
+     ],
+     "explain_ka": "ზოგადი კითხვა ირიბ თქმაში — if/whether."
+    },
+    {
+     "q_en": "\"Close the door,\" the teacher said. → The teacher told us ___ the door.",
+     "answer": "to close",
+     "wrong": [
+      "close",
+      "closing",
+      "that close"
+     ],
+     "explain_ka": "ბრძანება: told smb to do."
+    },
+    {
+     "q_en": "She ___ me that she was busy.",
+     "answer": "told",
+     "wrong": [
+      "said",
+      "spoke",
+      "talked"
+     ],
+     "explain_ka": "პირის (me) წინ — tell: tell smb that …; say me — შეცდომაა."
+    },
+    {
+     "q_en": "\"I'm leaving tomorrow,\" he said. → He said he was leaving ___.",
+     "answer": "the next day",
+     "wrong": [
+      "tomorrow",
+      "yesterday",
+      "the day before"
+     ],
+     "explain_ka": "ირიბ თქმაში tomorrow იცვლება: the next day."
+    },
+    {
+     "q_en": "\"Don't be late,\" Mum said. → Mum told me ___ late.",
+     "answer": "not to be",
+     "wrong": [
+      "don't be",
+      "to not being",
+      "not be"
+     ],
+     "explain_ka": "უარყოფითი ბრძანება: told smb not to do."
+    }
+   ]
+  },
+  {
+   "id": "word-formation",
+   "title_ka": "სიტყვათწარმოება: სუფიქსები და პრეფიქსები",
+   "rules_ka": [
+    "არსებითის სუფიქსები: -er/-or (teacher, actor — ვინც აკეთებს), -ness (kindness), -ment (development), -tion/-sion (information, decision), -ity (activity).",
+    "ზედსართავის სუფიქსები: -ful („სავსე“: careful, useful), -less („უ-“: careless, useless), -able (comfortable, readable), -ous (dangerous, famous), -y (rainy, sunny), -al (natural), -ive (active).",
+    "ზმნიზედის სუფიქსი -ly: quick → quickly.",
+    "უარყოფითი პრეფიქსები: un- (unhappy, unusual), in- (incorrect), im- p/m-ის წინ (impossible, immature), ir- r-ის წინ (irregular), il- l-ის წინ (illegal), dis- (disagree, dislike). სხვა: re- (ხელახლა: rewrite), mis- (არასწორად: misunderstand)."
+   ],
+   "examples": [
+    {
+     "en": "possible → impossible, regular → irregular, legal → illegal",
+     "note_ka": "პრეფიქსი ფუძის პირველ ასოზეა დამოკიდებული."
+    },
+    {
+     "en": "danger → dangerous, care → careful/careless",
+     "note_ka": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "unpossible",
+     "right_en": "impossible",
+     "note_ka": "p-ის წინ — im-."
+    },
+    {
+     "wrong_en": "dangerful",
+     "right_en": "dangerous",
+     "note_ka": ""
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "The opposite of 'possible' is ___.",
+     "answer": "impossible",
+     "wrong": [
+      "unpossible",
+      "inpossible",
+      "dispossible"
+     ],
+     "explain_ka": "p-ის წინ — im-."
+    },
+    {
+     "q_en": "The opposite of 'regular' is ___.",
+     "answer": "irregular",
+     "wrong": [
+      "unregular",
+      "inregular",
+      "disregular"
+     ],
+     "explain_ka": "r-ის წინ — ir-."
+    },
+    {
+     "q_en": "The opposite of 'legal' is ___.",
+     "answer": "illegal",
+     "wrong": [
+      "unlegal",
+      "inlegal",
+      "dislegal"
+     ],
+     "explain_ka": "l-ის წინ — il-."
+    },
+    {
+     "q_en": "The opposite of 'happy' is ___.",
+     "answer": "unhappy",
+     "wrong": [
+      "dishappy",
+      "inhappy",
+      "imhappy"
+     ],
+     "explain_ka": "happy-ს უარყოფითი ფორმა un- პრეფიქსით: unhappy."
+    },
+    {
+     "q_en": "The weather was very ___ yesterday. (RAIN)",
+     "answer": "rainy",
+     "wrong": [
+      "rainful",
+      "rainly",
+      "rainous"
+     ],
+     "explain_ka": "ამინდის ზედსართავი — -y: rainy."
+    },
+    {
+     "q_en": "Smoking is ___ for your health. (DANGER)",
+     "answer": "dangerous",
+     "wrong": [
+      "dangerful",
+      "dangerly",
+      "dangery"
+     ],
+     "explain_ka": "არსებითიდან ზედსართავი -ous სუფიქსით: danger → dangerous."
+    },
+    {
+     "q_en": "The noun from 'kind' is ___.",
+     "answer": "kindness",
+     "wrong": [
+      "kindment",
+      "kindity",
+      "kindtion"
+     ],
+     "explain_ka": "ზედსართავიდან არსებითი — -ness."
+    },
+    {
+     "q_en": "The noun from 'develop' is ___.",
+     "answer": "development",
+     "wrong": [
+      "developness",
+      "developation",
+      "developity"
+     ],
+     "explain_ka": "ზმნიდან არსებითი — -ment."
+    },
+    {
+     "q_en": "A person who teaches is a ___.",
+     "answer": "teacher",
+     "wrong": [
+      "teachor",
+      "teachist",
+      "teachment"
+     ],
+     "explain_ka": "-er — მოქმედი პირი."
+    },
+    {
+     "q_en": "This sofa is very ___. (COMFORT)",
+     "answer": "comfortable",
+     "wrong": [
+      "comfortful",
+      "comfortous",
+      "comfortly"
+     ],
+     "explain_ka": "არსებითიდან ზედსართავი -able სუფიქსით: comfort → comfortable."
+    },
+    {
+     "q_en": "He ___ the instructions and made a mistake. (UNDERSTAND)",
+     "answer": "misunderstood",
+     "wrong": [
+      "disunderstood",
+      "ununderstood",
+      "imunderstood"
+     ],
+     "explain_ka": "mis- — „არასწორად“: misunderstand → misunderstood."
+    }
+   ]
+  },
+  {
+   "id": "constructions",
+   "title_ka": "კონსტრუქციები: there is/are, let smb do, be going to, used to",
+   "rules_ka": [
+    "there is + მხოლობითი/უთვლადი, there are + მრავლობითი: There is some milk. There are two cats. წარსულში there was/were; უარყოფა: there isn't/aren't any.",
+    "let smb do — ნებართვა, to-ს გარეშე: My parents let me go. (ასევე make smb do.)",
+    "be going to + ფუძე — გეგმა/განზრახვა (We're going to visit Grandma) ან პროგნოზი ნიშნის მიხედვით (Look at the clouds — it's going to rain).",
+    "used to + ფუძე — წარსულის ჩვევა, რომელიც აღარ არის: I used to play the piano. კითხვა/უარყოფა: Did you use to …? I didn't use to … (be/get) used to + -ing — „მიჩვეული ვარ“: I'm used to getting up early."
+   ],
+   "examples": [
+    {
+     "en": "There are a lot of people here.",
+     "note_ka": "a lot of people — მრავლობითი."
+    },
+    {
+     "en": "I used to live in Batumi.",
+     "note_ka": "ახლა იქ აღარ ვცხოვრობ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "There is many people.",
+     "right_en": "There are many people.",
+     "note_ka": ""
+    },
+    {
+     "wrong_en": "Let me to go.",
+     "right_en": "Let me go.",
+     "note_ka": "let — to-ს გარეშე."
+    },
+    {
+     "wrong_en": "I use to play …",
+     "right_en": "I used to play …",
+     "note_ka": "წარსულის ჩვევა — used to."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "There ___ a lot of people in the park yesterday.",
+     "answer": "were",
+     "wrong": [
+      "was",
+      "is",
+      "be"
+     ],
+     "explain_ka": "people მრავლობითია, yesterday — წარსული: there were."
+    },
+    {
+     "q_en": "There ___ some milk in the fridge.",
+     "answer": "is",
+     "wrong": [
+      "are",
+      "be",
+      "have"
+     ],
+     "explain_ka": "milk უთვლადია → there is."
+    },
+    {
+     "q_en": "My parents let me ___ to the party.",
+     "answer": "go",
+     "wrong": [
+      "to go",
+      "going",
+      "went"
+     ],
+     "explain_ka": "let smb do — to-ს გარეშე."
+    },
+    {
+     "q_en": "Look at those dark clouds! It ___ rain.",
+     "answer": "is going to",
+     "wrong": [
+      "going to",
+      "is go to",
+      "goes to"
+     ],
+     "explain_ka": "ნიშანზე დაყრდნობილი პროგნოზი — be going to."
+    },
+    {
+     "q_en": "I ___ play the piano when I was a child, but I don't now.",
+     "answer": "used to",
+     "wrong": [
+      "use to",
+      "am used to",
+      "was used"
+     ],
+     "explain_ka": "წარსულის ჩვევა — used to."
+    },
+    {
+     "q_en": "Did you ___ live in the countryside?",
+     "answer": "use to",
+     "wrong": [
+      "used to",
+      "using to",
+      "uses to"
+     ],
+     "explain_ka": "კითხვაში did-ის შემდეგ — use to."
+    },
+    {
+     "q_en": "I'm used to ___ up early.",
+     "answer": "getting",
+     "wrong": [
+      "get",
+      "got",
+      "to getting"
+     ],
+     "explain_ka": "be used to („მიჩვეული ვარ“) — შემდეგ -ing ფორმა."
+    },
+    {
+     "q_en": "We ___ visit our grandparents next weekend — we've already bought the tickets.",
+     "answer": "are going to",
+     "wrong": [
+      "go to",
+      "going",
+      "are go"
+     ],
+     "explain_ka": "გეგმა — be going to."
+    },
+    {
+     "q_en": "There ___ any shops in this village.",
+     "answer": "aren't",
+     "wrong": [
+      "isn't",
+      "not are",
+      "hasn't"
+     ],
+     "explain_ka": "shops მრავლობითია: there aren't any."
+    }
+   ]
+  },
+  {
+   "id": "spelling",
+   "title_ka": "ორთოგრაფია და პუნქტუაცია",
+   "rules_ka": [
+    "-ing: -e იკარგება (make → making, write → writing); -ie → -ying (lie → lying, die → dying); მოკლე ხმოვანი + ერთი თანხმოვანი ორმაგდება (swim → swimming, run → running, stop → stopping).",
+    "-ed: თანხმოვანი + y → -ied (study → studied), ხმოვანი + y → -yed (play → played); ორმაგება: stop → stopped, plan → planned.",
+    "მრავლობითი: თანხმოვანი + y → -ies (city → cities), ხმოვანი + y → -ys (boy → boys).",
+    "დიდი ასოთი იწერება: I, საკუთარი სახელები, კვირის დღეები და თვეები, ენები და ეროვნებები (Monday, May, English, Georgian).",
+    "აპოსტროფი: it's = it is, its — „მისი“; they're = they are, their — „მათი“, there — „იქ“.",
+    "პუნქტუაცია: წინადადების ბოლოს წერტილი/კითხვის/ძახილის ნიშანი; მძიმე ჩამოთვლაში და დამოკიდებული წინადადების შემდეგ, თუ ის წინ დგას (If it rains, we'll stay home)."
+   ],
+   "examples": [
+    {
+     "en": "running, writing, lying, studied, played",
+     "note_ka": ""
+    },
+    {
+     "en": "They're late. Their bus broke down there.",
+     "note_ka": ""
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong_en": "swiming",
+     "right_en": "swimming",
+     "note_ka": ""
+    },
+    {
+     "wrong_en": "studyed",
+     "right_en": "studied",
+     "note_ka": ""
+    },
+    {
+     "wrong_en": "monday",
+     "right_en": "Monday",
+     "note_ka": "დიდი ასო."
+    }
+   ],
+   "exercises": [
+    {
+     "q_en": "The -ing form of 'swim' is ___.",
+     "answer": "swimming",
+     "wrong": [
+      "swiming",
+      "swimmming",
+      "swimeing"
+     ],
+     "explain_ka": "მოკლე ხმოვანი + ერთი თანხმოვანი — m ორმაგდება."
+    },
+    {
+     "q_en": "The -ing form of 'write' is ___.",
+     "answer": "writing",
+     "wrong": [
+      "writting",
+      "writeing",
+      "writtng"
+     ],
+     "explain_ka": "-e იკარგება, t არ ორმაგდება."
+    },
+    {
+     "q_en": "The past of 'study' is ___.",
+     "answer": "studied",
+     "wrong": [
+      "studyed",
+      "studdied",
+      "studed"
+     ],
+     "explain_ka": "თანხმოვანი + y → -ied."
+    },
+    {
+     "q_en": "The past of 'stop' is ___.",
+     "answer": "stopped",
+     "wrong": [
+      "stoped",
+      "stopt",
+      "stopd"
+     ],
+     "explain_ka": "p ორმაგდება."
+    },
+    {
+     "q_en": "The plural of 'city' is ___.",
+     "answer": "cities",
+     "wrong": [
+      "citys",
+      "cityes",
+      "citties"
+     ],
+     "explain_ka": "თანხმოვანი + y → -ies."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "The dog wagged its tail.",
+     "wrong": [
+      "The dog wagged it's tail.",
+      "The dog wagged its' tail.",
+      "The dog wagged it is tail."
+     ],
+     "explain_ka": "კუთვნილება — its (აპოსტროფის გარეშე)."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "We met on Monday.",
+     "wrong": [
+      "We met on monday.",
+      "we met on Monday.",
+      "We met On monday."
+     ],
+     "explain_ka": "კვირის დღე და წინადადების დასაწყისი — დიდი ასოთი."
+    },
+    {
+     "q_en": "The -ing form of 'lie' is ___.",
+     "answer": "lying",
+     "wrong": [
+      "lieing",
+      "liing",
+      "lyeing"
+     ],
+     "explain_ka": "ზმნა -ie-ზე მთავრდება: -ie → -ying."
+    },
+    {
+     "q_en": "Which word is spelled correctly?",
+     "answer": "necessary",
+     "wrong": [
+      "neccessary",
+      "necesary",
+      "neccesary"
+     ],
+     "explain_ka": "necessary — ერთი c, ორი s."
+    },
+    {
+     "q_en": "Which sentence is correct?",
+     "answer": "They're late again.",
+     "wrong": [
+      "Their late again.",
+      "There late again.",
+      "Theyre late again."
+     ],
+     "explain_ka": "they're = they are; their — „მათი“, there — „იქ“."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "sector-area",
+  "name_ka": "სექტორის ფართობი",
+  "category": "geometry",
+  "topics": [
+    "arcs-sectors",
+    "circle"
+  ],
+  "latex": "S = \\frac{\\pi R^2\\alpha}{360^\\circ} = \\frac{l\\cdot R}{2}",
+  "symbols": [
+    {
+      "symbol_latex": "S",
+      "meaning_ka": "სექტორის ფართობი"
+    },
+    {
+      "symbol_latex": "R",
+      "meaning_ka": "რადიუსი"
+    },
+    {
+      "symbol_latex": "\\alpha",
+      "meaning_ka": "სექტორის ცენტრალური კუთხე გრადუსებში"
+    },
+    {
+      "symbol_latex": "l",
+      "meaning_ka": "სექტორის რკალის სიგრძე"
+    }
+  ],
+  "when_to_use_ka": "როცა წრის „ნაჭრის“ (ორი რადიუსითა და რკალით შემოსაზღვრული ნაწილის) ფართობი გვჭირდება.",
+  "why_it_works_ka": "მთელი წრის ფართობი πR²-ია და შეესაბამება 360°-ს; α გრადუსიანი სექტორი მისი α/360 ნაწილია. თუ რკალის სიგრძე l = πRα/180-ს ჩავსვამთ, მიიღება S = lR/2 — იგივე, რაც სამკუთხედისთვის „½ · ფუძე · სიმაღლე“.",
+  "examples": {
+    "simple": {
+      "statement_ka": "R = 6, α = 60°. იპოვე სექტორის ფართობი.",
+      "given": [
+        "R = 6",
+        "\\alpha = 60^\\circ"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "რადიუსი და კუთხე ცნობილია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S = \\frac{\\pi\\cdot 36\\cdot 60}{360} = 6\\pi"
+        }
+      ],
+      "answer_latex": "S = 6\\pi",
+      "check": [
+        {
+          "expr": "pi*36*60/360",
+          "equals": "6*pi"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "R = 10, α = 72°. იპოვე სექტორის ფართობი.",
+      "given": [
+        "R = 10",
+        "\\alpha = 72^\\circ"
+      ],
+      "find": "S",
+      "why_this_formula_ka": "იგივე ფორმულა; 72° წრის მეხუთედია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ:",
+          "latex": "S = \\frac{\\pi\\cdot 100\\cdot 72}{360} = 20\\pi"
+        }
+      ],
+      "answer_latex": "S = 20\\pi",
+      "check": [
+        {
+          "expr": "pi*100*72/360",
+          "equals": "20*pi"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "სექტორის ფართობია 12π, რადიუსი — 6. იპოვე ცენტრალური კუთხე.",
+      "given": [
+        "S = 12\\pi",
+        "R = 6"
+      ],
+      "find": "\\alpha",
+      "why_this_formula_ka": "უცნობია α — ფორმულიდან გამოვსახავთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გამოვსახოთ:",
+          "latex": "\\alpha = \\frac{360^\\circ\\cdot S}{\\pi R^2} = \\frac{360^\\circ\\cdot 12\\pi}{36\\pi} = 120^\\circ"
+        }
+      ],
+      "answer_latex": "\\alpha = 120^\\circ",
+      "check": [
+        {
+          "expr": "360*12*pi/(pi*36)",
+          "equals": "120"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "S = \\frac{\\pi R\\alpha}{360^\\circ}",
+      "explanation_ka": "R-ის კვადრატში აყვანის დავიწყება."
+    },
+    {
+      "wrong_latex": "S = \\frac{\\pi R^2\\alpha}{180^\\circ}",
+      "explanation_ka": "ფართობში 360-ზე ვყოფთ (რკალის სიგრძეში — 180-ზე)."
+    }
+  ],
+  "related": [
+    "arc-length",
+    "circle-area"
+  ],
+  "aliases": [
+    "სექტორი",
+    "სექტორის ფართობი",
+    "πR²α/360"
+  ],
+  "review": {
+    "prompt_ka": "α გრადუსიანი სექტორის ფართობი:",
+    "prompt_latex": "S = \\;?",
+    "answer_latex": "\\frac{\\pi R^2\\alpha}{360^\\circ}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "pi*R^2*a/360",
+      "rhs": "(pi*R*a/180)*R/2",
+      "vars": {
+        "R": [
+          1,
+          20
+        ],
+        "a": [
+          1,
+          359
+        ]
+      }
+    },
+    {
+      "lhs": "pi*R^2*360/360",
+      "rhs": "pi*R^2",
+      "vars": {
+        "R": [
+          1,
+          20
+        ]
+      }
+    }
+  ]
+}

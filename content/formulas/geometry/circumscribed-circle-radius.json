@@ -1,0 +1,169 @@
+{
+  "id": "circumscribed-circle-radius",
+  "name_ka": "შემოხაზული წრეწირის რადიუსი",
+  "category": "geometry",
+  "topics": [
+    "inscribed-circumscribed",
+    "law-of-sines"
+  ],
+  "latex": "R = \\frac{abc}{4S}, \\qquad \\text{მართკუთხა სამკუთხედში: } R = \\frac{c}{2}",
+  "symbols": [
+    {
+      "symbol_latex": "R",
+      "meaning_ka": "შემოხაზული წრეწირის რადიუსი"
+    },
+    {
+      "symbol_latex": "a,\\ b,\\ c",
+      "meaning_ka": "სამკუთხედის გვერდები (მართკუთხაში c — ჰიპოტენუზა)"
+    },
+    {
+      "symbol_latex": "S",
+      "meaning_ka": "ფართობი"
+    }
+  ],
+  "when_to_use_ka": "როცა ამოცანაში სამკუთხედზე შემოხაზული წრეწირია. ცენტრი გვერდების შუამართობების გადაკვეთის წერტილია. სინუსების თეორემით ასევე R = a/(2 sin α).",
+  "why_it_works_ka": "სინუსების თეორემით a = 2R sin α, ხოლო ფართობი S = ½bc sin α. პირველიდან sin α = a/(2R); ჩავსვათ: S = ½bc · a/(2R) = abc/(4R), საიდანაც R = abc/(4S). მართკუთხა სამკუთხედში ჰიპოტენუზა დიამეტრია (90°-იანი ჩახაზული კუთხე დიამეტრს ეყრდნობა).",
+  "examples": {
+    "simple": {
+      "statement_ka": "იპოვე 3, 4, 5 გვერდებიანი სამკუთხედის შემოხაზული წრეწირის რადიუსი.",
+      "given": [
+        "3, 4, 5"
+      ],
+      "find": "R",
+      "why_this_formula_ka": "სამკუთხედი მართკუთხაა — ჰიპოტენუზა დიამეტრია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "მართკუთხაა, ამიტომ:",
+          "latex": "R = \\frac{5}{2} = 2{,}5"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "შემოწმება",
+          "latex": "abc/(4S) = 60/24 = 2,5 ✓"
+        }
+      ],
+      "answer_latex": "R = 2{,}5",
+      "check": [
+        {
+          "expr": "3*4*5/(4*6)",
+          "equals": "5/2"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "იპოვე 13, 14, 15 გვერდებიანი სამკუთხედის შემოხაზული წრეწირის რადიუსი.",
+      "given": [
+        "13, 14, 15"
+      ],
+      "find": "R",
+      "why_this_formula_ka": "სამივე გვერდი და (ჰერონით) ფართობი ცნობილია.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფართობი (ჰერონი):",
+          "latex": "S = 84"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ჩავსვათ:",
+          "latex": "R = \\frac{13\\cdot 14\\cdot 15}{4\\cdot 84} = \\frac{2730}{336} = \\frac{65}{8}"
+        }
+      ],
+      "answer_latex": "R = \\frac{65}{8}",
+      "check": [
+        {
+          "expr": "13*14*15/(4*84)",
+          "equals": "65/8"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "იპოვე 6 გვერდიანი ტოლგვერდა სამკუთხედის შემოხაზული წრეწირის რადიუსი.",
+      "given": [
+        "a = 6"
+      ],
+      "find": "R",
+      "why_this_formula_ka": "ფართობი ცნობილი ფორმულით, შემდეგ R = abc/(4S).",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფართობი:",
+          "latex": "S = 9\\sqrt{3}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "რადიუსი:",
+          "latex": "R = \\frac{6^3}{4\\cdot 9\\sqrt{3}} = \\frac{216}{36\\sqrt{3}} = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}"
+        },
+        {
+          "title_ka": "შემოწმება",
+          "text_ka": "სინუსების თეორემით: R = 6/(2 sin 60°) = 6/√3 = 2√3 ✓",
+          "latex": null
+        }
+      ],
+      "answer_latex": "R = 2\\sqrt{3}",
+      "check": [
+        {
+          "expr": "216/(4*9*sqrt(3))",
+          "equals": "2*sqrt(3)"
+        },
+        {
+          "expr": "6/(2*sin(pi/3))",
+          "equals": "2*sqrt(3)"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "R = \\frac{abc}{S}",
+      "explanation_ka": "მნიშვნელში 4S-ია."
+    },
+    {
+      "wrong_latex": "R = c",
+      "explanation_ka": "მართკუთხა სამკუთხედში ჰიპოტენუზა დიამეტრია, რადიუსი — მისი ნახევარი."
+    }
+  ],
+  "related": [
+    "inscribed-circle-radius",
+    "law-of-sines",
+    "right-triangle-median"
+  ],
+  "aliases": [
+    "შემოხაზული წრეწირი",
+    "შემოხაზული წრეწირის რადიუსი",
+    "R=abc/4S"
+  ],
+  "review": {
+    "prompt_ka": "შემოხაზული წრეწირის რადიუსი:",
+    "prompt_latex": "R = \\;?",
+    "answer_latex": "\\frac{abc}{4S}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "x*y*sqrt(x^2+y^2)/(4*(x*y/2))",
+      "rhs": "sqrt(x^2+y^2)/2",
+      "vars": {
+        "x": [
+          1,
+          10
+        ],
+        "y": [
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "lhs": "s^3/(4*(sqrt(3)/4*s^2))",
+      "rhs": "s/(2*sin(pi/3))",
+      "vars": {
+        "s": [
+          1,
+          10
+        ]
+      }
+    }
+  ]
+}

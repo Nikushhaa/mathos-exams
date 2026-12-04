@@ -1,0 +1,164 @@
+{
+  "id": "law-of-cosines",
+  "name_ka": "კოსინუსების თეორემა",
+  "category": "trigonometry",
+  "topics": [
+    "law-of-cosines"
+  ],
+  "latex": "c^2 = a^2 + b^2 - 2ab\\cos\\gamma",
+  "symbols": [
+    {
+      "symbol_latex": "a,\\ b",
+      "meaning_ka": "ორი გვერდი"
+    },
+    {
+      "symbol_latex": "\\gamma",
+      "meaning_ka": "მათ შორის კუთხე"
+    },
+    {
+      "symbol_latex": "c",
+      "meaning_ka": "γ-ს მოპირდაპირე გვერდი"
+    }
+  ],
+  "when_to_use_ka": "როცა ცნობილია ორი გვერდი და მათ შორის კუთხე (მესამე გვერდისთვის) ან სამივე გვერდი (კუთხისთვის: cos γ = (a² + b² − c²)/(2ab)). γ = 90°-ზე იქცევა პითაგორას თეორემად.",
+  "why_it_works_ka": "C წვერო სათავეში მოვათავსოთ, a გვერდი — x ღერძზე: B = (a; 0), A = (b cos γ; b sin γ). მანძილი AB: c² = (b cos γ − a)² + (b sin γ)² = b²(cos²γ + sin²γ) − 2ab cos γ + a² = a² + b² − 2ab cos γ.",
+  "examples": {
+    "simple": {
+      "statement_ka": "a = 5, b = 8, γ = 60°. იპოვე c.",
+      "given": [
+        "a = 5",
+        "b = 8",
+        "\\gamma = 60^\\circ"
+      ],
+      "find": "c",
+      "why_this_formula_ka": "ორი გვერდი და მათ შორის კუთხე — კოსინუსების თეორემის კლასიკური შემთხვევა.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ (cos 60° = ½):",
+          "latex": "c^2 = 25 + 64 - 2\\cdot 5\\cdot 8\\cdot\\frac{1}{2} = 49"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ფესვი:",
+          "latex": "c = 7"
+        }
+      ],
+      "answer_latex": "c = 7",
+      "check": [
+        {
+          "expr": "sqrt(25+64-2*5*8*cos(pi/3))",
+          "equals": "7"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "a = 3, b = 5, γ = 120°. იპოვე c.",
+      "given": [
+        "a = 3",
+        "b = 5",
+        "\\gamma = 120^\\circ"
+      ],
+      "find": "c",
+      "why_this_formula_ka": "ბლაგვი კუთხეა — cos უარყოფითია, ამიტომ წევრი ემატება.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ჩავსვათ (cos 120° = −½):",
+          "latex": "c^2 = 9 + 25 - 2\\cdot 3\\cdot 5\\cdot\\left(-\\frac{1}{2}\\right) = 34 + 15 = 49"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "ფესვი:",
+          "latex": "c = 7"
+        }
+      ],
+      "answer_latex": "c = 7",
+      "check": [
+        {
+          "expr": "sqrt(9+25-2*3*5*cos(2*pi/3))",
+          "equals": "7"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "სამკუთხედის გვერდებია 5, 7, 8. იპოვე 7-ის მოპირდაპირე კუთხე.",
+      "given": [
+        "a = 5",
+        "b = 8",
+        "c = 7"
+      ],
+      "find": "\\gamma",
+      "why_this_formula_ka": "სამივე გვერდი ცნობილია — თეორემიდან cos γ-ს გამოვსახავთ.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "გამოვსახოთ:",
+          "latex": "\\cos\\gamma = \\frac{a^2 + b^2 - c^2}{2ab} = \\frac{25 + 64 - 49}{80} = \\frac{1}{2}"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "კუთხე:",
+          "latex": "\\gamma = 60^\\circ"
+        }
+      ],
+      "answer_latex": "\\gamma = 60^\\circ",
+      "check": [
+        {
+          "expr": "(25+64-49)/80",
+          "equals": "1/2"
+        },
+        {
+          "expr": "cos(pi/3)",
+          "equals": "1/2"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "wrong_latex": "c^2 = a^2 + b^2 + 2ab\\cos\\gamma",
+      "explanation_ka": "ნიშნის აღრევა: ფორმულაში მინუსია; ბლაგვი კუთხისას cos თავად უარყოფითია."
+    },
+    {
+      "explanation_ka": "კუთხის აღება, რომელიც a-სა და b-ს შორის არ არის: γ c-ს მოპირდაპირე კუთხეა."
+    },
+    {
+      "explanation_ka": "ბოლოს ფესვის ამოღების დავიწყება."
+    }
+  ],
+  "related": [
+    "law-of-sines",
+    "pythagorean-theorem"
+  ],
+  "aliases": [
+    "კოსინუსების თეორემა",
+    "c^2=a^2+b^2-2ab cos C",
+    "კოსინუსების"
+  ],
+  "review": {
+    "prompt_ka": "კოსინუსების თეორემა:",
+    "prompt_latex": "c^2 = \\;?",
+    "answer_latex": "a^2 + b^2 - 2ab\\cos\\gamma"
+  },
+  "formula_checks": [
+    {
+      "lhs": "(a*cos(t)-b)^2+(a*sin(t))^2",
+      "rhs": "a^2+b^2-2*a*b*cos(t)",
+      "vars": {
+        "a": [
+          1,
+          10
+        ],
+        "b": [
+          1,
+          10
+        ],
+        "t": [
+          0.1,
+          3
+        ]
+      }
+    }
+  ]
+}

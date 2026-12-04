@@ -1,0 +1,41 @@
+{
+ "task_ka": "იმსჯელეთ, როგორაა წარმოჩენილი მოცემულ ტექსტში ეს საკითხი და რამდენად აქტუალურია იგი.",
+ "note_ka": "დებულებები აპისთვის არის დაწერილი, გამოცდის ფორმატის მიხედვით.",
+ "prompts": [
+  {
+   "id": "p-vepkhistkaosani-nadiroba",
+   "reading_set": "vepkhistkaosani-nadiroba",
+   "statement_ka": "ნამდვილ სიყვარულსა და მეგობრობაში სხვისი წარმატება შურს კი არა, სიხარულს იწვევს."
+  },
+  {
+   "id": "p-otaraant-qvrivi-madli",
+   "reading_set": "otaraant-qvrivi-madli",
+   "statement_ka": "ნამდვილი სიკეთე ხმამაღალ სიტყვებსა და მადლობას არ საჭიროებს."
+  },
+  {
+   "id": "p-katsia-adamiani-luarsabi",
+   "reading_set": "katsia-adamiani-luarsabi",
+   "statement_ka": "ქონება და წარმომავლობა ადამიანს ვერ დაამშვენებს, თუ მას ცხოვრების მიზანი არ აქვს."
+  },
+  {
+   "id": "p-aluda-qetelauri-brdzola",
+   "reading_set": "aluda-qetelauri-brdzola",
+   "statement_ka": "მტრის ვაჟკაცობის დაფასება ადამიანის სულიერი სიდიადის ნიშანია."
+  },
+  {
+   "id": "p-mgzavris-tserilebi-apitseri",
+   "reading_set": "mgzavris-tserilebi-apitseri",
+   "statement_ka": "განათლებულობა ცოდნითა და ქცევით ჩანს და არა ტრაბახითა და სხვისი დამცირებით."
+  },
+  {
+   "id": "p-jaqos-khiznebi-shekhvedra",
+   "reading_set": "jaqos-khiznebi-shekhvedra",
+   "statement_ka": "ცხოვრების მოულოდნელ ცვლილებებთან შეუგუებელი ადამიანი ადვილად ხდება სხვის ხელში სათამაშო."
+  },
+  {
+   "id": "p-merani",
+   "reading_set": "merani",
+   "statement_ka": "ბრძოლა ამაო არ არის, თუ მისი ნაყოფით მომავალი თაობები ისარგებლებენ."
+  }
+ ]
+}

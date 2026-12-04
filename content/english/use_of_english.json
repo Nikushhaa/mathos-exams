@@ -1,0 +1,1680 @@
+{
+ "version": 1,
+ "note_ka": "ტექსტები და დიალოგები აპისთვის არის დაწერილი გამოცდის მე-5 და მე-6 დავალებების ფორმატით; NAEC-ის ნიმუშებიდან არ არის აღებული.",
+ "cloze": [
+  {
+   "id": "letter-london",
+   "title_en": "A letter from London",
+   "topic_ka": "წერილი",
+   "text_en": "Dear Nino,\n\nI've been in London {1} three weeks now, and I'm having {2} wonderful time. My host family is very kind. They live {3} a small house near {4} River Thames, and every morning I walk to school {5} the river.\n\nThe lessons are interesting, {6} the teachers speak very fast. Yesterday I {7} so tired after school {8} I fell asleep on the bus and missed my stop! At the weekend we're going {9} visit Oxford. I've never been there {10}. My host mother says I {11} take a warm jacket, because it often rains.\n\nWrite back soon and tell me {12} you've been doing.\n\nLove,\nAna",
+   "gaps": [
+    {
+     "n": 1,
+     "options": [
+      "for",
+      "since",
+      "during",
+      "ago"
+     ],
+     "answer": 0,
+     "topic": "prepositions",
+     "explain_ka": "for + ხანგრძლივობა (three weeks); since — მომენტიდან."
+    },
+    {
+     "n": 2,
+     "options": [
+      "an",
+      "the",
+      "a",
+      "—"
+     ],
+     "answer": 2,
+     "topic": "articles",
+     "explain_ka": "have a wonderful time — მყარი შესიტყვება, a თანხმოვანი ბგერის წინ."
+    },
+    {
+     "n": 3,
+     "options": [
+      "at",
+      "in",
+      "on",
+      "to"
+     ],
+     "answer": 1,
+     "topic": "prepositions",
+     "explain_ka": "live in a house — სახლში ცხოვრობს."
+    },
+    {
+     "n": 4,
+     "options": [
+      "a",
+      "an",
+      "—",
+      "the"
+     ],
+     "answer": 3,
+     "topic": "articles",
+     "explain_ka": "მდინარის სახელთან — the: the River Thames."
+    },
+    {
+     "n": 5,
+     "options": [
+      "along",
+      "among",
+      "between",
+      "during"
+     ],
+     "answer": 0,
+     "topic": "prepositions",
+     "explain_ka": "along the river — მდინარის გაყოლებით."
+    },
+    {
+     "n": 6,
+     "options": [
+      "so",
+      "because",
+      "or",
+      "but"
+     ],
+     "answer": 3,
+     "topic": "conjunctions",
+     "explain_ka": "დაპირისპირება: გაკვეთილები საინტერესოა, მაგრამ … — but."
+    },
+    {
+     "n": 7,
+     "options": [
+      "were",
+      "am",
+      "was",
+      "have"
+     ],
+     "answer": 2,
+     "topic": "tenses-active",
+     "explain_ka": "Yesterday — წარსული; I-სთან Past Simple: was."
+    },
+    {
+     "n": 8,
+     "options": [
+      "than",
+      "that",
+      "as",
+      "which"
+     ],
+     "answer": 1,
+     "topic": "conjunctions",
+     "explain_ka": "so + ზედსართავი + that: so tired that … — „იმდენად … რომ“."
+    },
+    {
+     "n": 9,
+     "options": [
+      "for",
+      "to",
+      "at",
+      "—"
+     ],
+     "answer": 1,
+     "topic": "constructions",
+     "explain_ka": "be going to + ზმნის ფუძე: we're going to visit."
+    },
+    {
+     "n": 10,
+     "options": [
+      "ago",
+      "yet",
+      "already",
+      "before"
+     ],
+     "answer": 3,
+     "topic": "particles",
+     "explain_ka": "I've never been there before — „მანამდე არასდროს ვყოფილვარ“."
+    },
+    {
+     "n": 11,
+     "options": [
+      "should",
+      "must to",
+      "ought",
+      "has"
+     ],
+     "answer": 0,
+     "topic": "verbs",
+     "explain_ka": "მოდალური რჩევა: should + ფუძე. must to — შეცდომაა, ought-ს to სჭირდება."
+    },
+    {
+     "n": 12,
+     "options": [
+      "that",
+      "which",
+      "what",
+      "who"
+     ],
+     "answer": 2,
+     "topic": "pronouns",
+     "explain_ka": "tell me what you've been doing — „მითხარი, რას აკეთებდი“."
+    }
+   ]
+  },
+  {
+   "id": "new-school",
+   "title_en": "How to make friends at a new school",
+   "topic_ka": "სკოლა",
+   "text_en": "Starting at a new school can be difficult, especially if you don't know {1}. Here are a few tips {2} students who have done it.\n\nFirst, don't wait {3} other people to talk to you — say hello first. Most people are friendly {4} you smile.\n\nSecond, join a club or a team. It's much easier to make friends when you're doing something you both enjoy, {5} as playing football or singing {6} a choir.\n\nThird, be patient. Real friendships don't happen {7} a day. \"{8} I moved to my new school, I felt lonely for the first month,\" says Giorgi, 15. \"But then I {9} the chess club, and now I have more friends than {10} before.\"\n\nFinally, remember that the other new students feel exactly the same {11} you do. Look {12} for them and help them too.",
+   "gaps": [
+    {
+     "n": 1,
+     "options": [
+      "someone",
+      "no one",
+      "anyone",
+      "everyone"
+     ],
+     "answer": 2,
+     "topic": "pronouns",
+     "explain_ka": "უარყოფით წინადადებაში — anyone: don't know anyone."
+    },
+    {
+     "n": 2,
+     "options": [
+      "from",
+      "at",
+      "on",
+      "to"
+     ],
+     "answer": 0,
+     "topic": "prepositions",
+     "explain_ka": "tips from students — რჩევები მოსწავლეებისგან."
+    },
+    {
+     "n": 3,
+     "options": [
+      "to",
+      "on",
+      "at",
+      "for"
+     ],
+     "answer": 3,
+     "topic": "prepositions",
+     "explain_ka": "wait for — ლოდინი (ვინმეს/რამეს)."
+    },
+    {
+     "n": 4,
+     "options": [
+      "unless",
+      "if",
+      "although",
+      "so"
+     ],
+     "answer": 1,
+     "topic": "conjunctions",
+     "explain_ka": "პირობა: friendly if you smile."
+    },
+    {
+     "n": 5,
+     "options": [
+      "like",
+      "such",
+      "so",
+      "same"
+     ],
+     "answer": 1,
+     "topic": "constructions",
+     "explain_ka": "such as — „მაგალითად“, ჩამოთვლის წინ."
+    },
+    {
+     "n": 6,
+     "options": [
+      "at",
+      "on",
+      "in",
+      "by"
+     ],
+     "answer": 2,
+     "topic": "prepositions",
+     "explain_ka": "sing in a choir — გუნდში მღერა."
+    },
+    {
+     "n": 7,
+     "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+     ],
+     "answer": 0,
+     "topic": "prepositions",
+     "explain_ka": "in a day — „ერთ დღეში“."
+    },
+    {
+     "n": 8,
+     "options": [
+      "While",
+      "Since",
+      "Until",
+      "When"
+     ],
+     "answer": 3,
+     "topic": "conjunctions",
+     "explain_ka": "When I moved … — „როცა გადავედი“; since აწმყოსთან უკავშირდება, until — „სანამ“."
+    },
+    {
+     "n": 9,
+     "options": [
+      "joins",
+      "have joined",
+      "was joining",
+      "joined"
+     ],
+     "answer": 3,
+     "topic": "tenses-active",
+     "explain_ka": "მოთხრობა წარსულში: then I joined — Past Simple."
+    },
+    {
+     "n": 10,
+     "options": [
+      "never",
+      "ever",
+      "yet",
+      "already"
+     ],
+     "answer": 1,
+     "topic": "particles",
+     "explain_ka": "more … than ever before — „ვიდრე ოდესმე“."
+    },
+    {
+     "n": 11,
+     "options": [
+      "like",
+      "than",
+      "as",
+      "so"
+     ],
+     "answer": 2,
+     "topic": "constructions",
+     "explain_ka": "the same as — „ისევე, როგორც“."
+    },
+    {
+     "n": 12,
+     "options": [
+      "out",
+      "up",
+      "after",
+      "on"
+     ],
+     "answer": 0,
+     "topic": "verbs",
+     "explain_ka": "look out for — ყურადღების მიქცევა, „გაუფრთხილდი, მიხედე“ (ფრაზული ზმნა)."
+    }
+   ]
+  },
+  {
+   "id": "lost-dog",
+   "title_en": "The day Bobi came home",
+   "topic_ka": "ოჯახი",
+   "text_en": "Last winter our dog Bobi disappeared. We had taken him {1} the park, as we did every evening, but that day he saw a cat and ran away. We looked {2} him everywhere until it got dark. My little sister cried all night, and none {3} us could sleep.\n\nThe next morning my father put photos of Bobi on {4} internet and on trees around our neighbourhood. For three days nothing happened. Then, on {5} fourth day, a woman phoned us. She said that a dog {6} looked like Bobi was sitting outside her shop. Her shop was {7} than five kilometres from our house!\n\nWe drove there as quickly as we {8}. When Bobi saw us, he jumped into the car {9} if nothing had happened. He was dirty and hungry, {10} he was fine. Since then we have {11} let him off the lead near cats. And my sister still says it was the best day {12} her life.",
+   "gaps": [
+    {
+     "n": 1,
+     "options": [
+      "at",
+      "to",
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "topic": "prepositions",
+     "explain_ka": "take smb to the park — მიყვანა პარკში (მიმართულება)."
+    },
+    {
+     "n": 2,
+     "options": [
+      "after",
+      "at",
+      "up",
+      "for"
+     ],
+     "answer": 3,
+     "topic": "verbs",
+     "explain_ka": "look for — ძებნა; look after — მოვლა."
+    },
+    {
+     "n": 3,
+     "options": [
+      "of",
+      "from",
+      "in",
+      "by"
+     ],
+     "answer": 0,
+     "topic": "pronouns",
+     "explain_ka": "none of us — „არცერთ ჩვენგანს“."
+    },
+    {
+     "n": 4,
+     "options": [
+      "a",
+      "an",
+      "the",
+      "—"
+     ],
+     "answer": 2,
+     "topic": "articles",
+     "explain_ka": "on the internet — ინტერნეტთან the იხმარება."
+    },
+    {
+     "n": 5,
+     "options": [
+      "a",
+      "an",
+      "—",
+      "the"
+     ],
+     "answer": 3,
+     "topic": "articles",
+     "explain_ka": "რიგობით რიცხვთან — the: on the fourth day."
+    },
+    {
+     "n": 6,
+     "options": [
+      "that",
+      "what",
+      "whose",
+      "where"
+     ],
+     "answer": 0,
+     "topic": "pronouns",
+     "explain_ka": "მიმართებითი ნაცვალსახელი ცხოველზე/საგანზე: a dog that looked like Bobi."
+    },
+    {
+     "n": 7,
+     "options": [
+      "much",
+      "most",
+      "more",
+      "many"
+     ],
+     "answer": 2,
+     "topic": "adjectives",
+     "explain_ka": "more than five kilometres — „ხუთ კილომეტრზე მეტი“."
+    },
+    {
+     "n": 8,
+     "options": [
+      "can",
+      "could",
+      "might",
+      "would"
+     ],
+     "answer": 1,
+     "topic": "verbs",
+     "explain_ka": "as quickly as we could — წარსულში: can → could."
+    },
+    {
+     "n": 9,
+     "options": [
+      "as",
+      "like",
+      "so",
+      "such"
+     ],
+     "answer": 0,
+     "topic": "conjunctions",
+     "explain_ka": "as if — „თითქოს“."
+    },
+    {
+     "n": 10,
+     "options": [
+      "so",
+      "because",
+      "but",
+      "or"
+     ],
+     "answer": 2,
+     "topic": "conjunctions",
+     "explain_ka": "დაპირისპირება: ჭუჭყიანი და მშიერი იყო, მაგრამ კარგად — but."
+    },
+    {
+     "n": 11,
+     "options": [
+      "ever",
+      "yet",
+      "still",
+      "never"
+     ],
+     "answer": 3,
+     "topic": "particles",
+     "explain_ka": "Present Perfect + never: we have never let him … — „აღარასდროს“."
+    },
+    {
+     "n": 12,
+     "options": [
+      "at",
+      "of",
+      "for",
+      "from"
+     ],
+     "answer": 1,
+     "topic": "prepositions",
+     "explain_ka": "the best day of her life — „მისი ცხოვრების საუკეთესო დღე“."
+    }
+   ]
+  },
+  {
+   "id": "volunteers",
+   "title_en": "Saturday helpers",
+   "topic_ka": "მოხალისეობა",
+   "text_en": "Every Saturday morning a group of teenagers meets outside the old cinema in our town. They are not going {1} watch a film. They are volunteers, and they spend {2} weekends helping older people in the neighbourhood. Some of them do the shopping {3} people who cannot leave their homes; others repair things or simply sit and talk.\n\nThe project was started two years {4} by a sixteen-year-old student, Keti. \"My grandmother lives {5} her own,\" she explains, \"and I noticed how lonely she was. I thought there must be many people {6} her.\" At first only three friends helped her, but now {7} are more than forty volunteers. Keti has {8} invited to speak at schools all over the country. \"Helping others isn't difficult,\" she says. \"You don't {9} special skills — just a few hours a week.\"\n\nThe older people are very grateful. \"These young people have {10} my life so much better,\" says Tamara, 82. \"I look {11} to Saturdays all week.\" Keti hopes the project will continue {12} she finishes school.",
+   "gaps": [
+    {
+     "n": 1,
+     "options": [
+      "for",
+      "at",
+      "—",
+      "to"
+     ],
+     "answer": 3,
+     "topic": "constructions",
+     "explain_ka": "be going to + ფუძე: They are not going to watch a film."
+    },
+    {
+     "n": 2,
+     "options": [
+      "there",
+      "their",
+      "they're",
+      "them"
+     ],
+     "answer": 1,
+     "topic": "pronouns",
+     "explain_ka": "კუთვნილებითი არსებითის წინ — their weekends."
+    },
+    {
+     "n": 3,
+     "options": [
+      "to",
+      "of",
+      "for",
+      "on"
+     ],
+     "answer": 2,
+     "topic": "prepositions",
+     "explain_ka": "do the shopping for people — ვინმესთვის."
+    },
+    {
+     "n": 4,
+     "options": [
+      "ago",
+      "before",
+      "since",
+      "for"
+     ],
+     "answer": 0,
+     "topic": "particles",
+     "explain_ka": "two years ago — „ორი წლის წინ“ (Past Simple-თან)."
+    },
+    {
+     "n": 5,
+     "options": [
+      "by",
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "topic": "prepositions",
+     "explain_ka": "live on one's own — „მარტო ცხოვრობს“."
+    },
+    {
+     "n": 6,
+     "options": [
+      "as",
+      "like",
+      "such",
+      "alike"
+     ],
+     "answer": 1,
+     "topic": "prepositions",
+     "explain_ka": "people like her — „მისნაირი ადამიანები“."
+    },
+    {
+     "n": 7,
+     "options": [
+      "it",
+      "they",
+      "these",
+      "there"
+     ],
+     "answer": 3,
+     "topic": "constructions",
+     "explain_ka": "there are + მრავლობითი: there are more than forty volunteers."
+    },
+    {
+     "n": 8,
+     "options": [
+      "been",
+      "being",
+      "be",
+      "was"
+     ],
+     "answer": 0,
+     "topic": "tenses-passive",
+     "explain_ka": "ვნებითი გვარი, Present Perfect: has been invited — „მიიწვიეს“."
+    },
+    {
+     "n": 9,
+     "options": [
+      "must",
+      "need",
+      "ought",
+      "should"
+     ],
+     "answer": 1,
+     "topic": "verbs",
+     "explain_ka": "don't need — „საჭირო არ არის“; must/should don't-თან ასე არ იხმარება."
+    },
+    {
+     "n": 10,
+     "options": [
+      "made",
+      "done",
+      "given",
+      "taken"
+     ],
+     "answer": 0,
+     "topic": "verbs",
+     "explain_ka": "make smth better — „გაუმჯობესება“: have made my life better."
+    },
+    {
+     "n": 11,
+     "options": [
+      "up",
+      "ahead",
+      "forward",
+      "after"
+     ],
+     "answer": 2,
+     "topic": "verbs",
+     "explain_ka": "look forward to — „მოუთმენლად ელოდება“."
+    },
+    {
+     "n": 12,
+     "options": [
+      "since",
+      "during",
+      "by",
+      "after"
+     ],
+     "answer": 3,
+     "topic": "conjunctions",
+     "explain_ka": "after she finishes school — დროის კავშირის შემდეგ Present Simple."
+    }
+   ]
+  },
+  {
+   "id": "first-job",
+   "title_en": "Luka's first day",
+   "topic_ka": "სამუშაო",
+   "text_en": "Luka had never had a job {1}, so he was very nervous on his first day at the café. He got up early, put {2} his best shirt and arrived half an hour early. The manager, a tall woman {3} short grey hair, showed him around. \"Don't worry,\" she said. \"Nobody expects you {4} know everything today.\"\n\nLuka's first job was to clean the tables. It was easy {5}, but then the café got busy. He had to carry four cups of coffee at the {6} time, and he was so careful that he walked very slowly. A customer laughed {7} him, and Luka went red. \"{8} I drop them, I'll lose my job,\" he thought.\n\nHe didn't drop them. By the end of the day he was tired, {9} happy. The manager told him he had worked {10}. On the bus home, Luka realised that he {11} not looked at his phone once all day. \"Maybe working isn't {12} bad after all,\" he thought.",
+   "gaps": [
+    {
+     "n": 1,
+     "options": [
+      "before",
+      "ago",
+      "yet",
+      "already"
+     ],
+     "answer": 0,
+     "topic": "particles",
+     "explain_ka": "had never had a job before — „მანამდე არასდროს“."
+    },
+    {
+     "n": 2,
+     "options": [
+      "in",
+      "up",
+      "off",
+      "on"
+     ],
+     "answer": 3,
+     "topic": "verbs",
+     "explain_ka": "put on — ჩაცმა (ფრაზული ზმნა)."
+    },
+    {
+     "n": 3,
+     "options": [
+      "of",
+      "in",
+      "with",
+      "by"
+     ],
+     "answer": 2,
+     "topic": "prepositions",
+     "explain_ka": "a woman with short grey hair — გარეგნობის აღწერა: with."
+    },
+    {
+     "n": 4,
+     "options": [
+      "that",
+      "to",
+      "for",
+      "—"
+     ],
+     "answer": 1,
+     "topic": "verbs",
+     "explain_ka": "expect smb to do — „ელოდება, რომ გააკეთებს“."
+    },
+    {
+     "n": 5,
+     "options": [
+      "too",
+      "enough",
+      "very",
+      "so"
+     ],
+     "answer": 1,
+     "topic": "adverbs",
+     "explain_ka": "enough ზედსართავის შემდეგ დგას: easy enough."
+    },
+    {
+     "n": 6,
+     "options": [
+      "similar",
+      "equal",
+      "same",
+      "one"
+     ],
+     "answer": 2,
+     "topic": "constructions",
+     "explain_ka": "at the same time — „ერთდროულად“."
+    },
+    {
+     "n": 7,
+     "options": [
+      "to",
+      "on",
+      "for",
+      "at"
+     ],
+     "answer": 3,
+     "topic": "prepositions",
+     "explain_ka": "laugh at smb — „დაცინვა, ვინმეზე სიცილი“."
+    },
+    {
+     "n": 8,
+     "options": [
+      "If",
+      "Unless",
+      "Although",
+      "Because"
+     ],
+     "answer": 0,
+     "topic": "sentences",
+     "explain_ka": "პირობითი I: If + Present Simple, will + ფუძე — If I drop them, I'll lose my job."
+    },
+    {
+     "n": 9,
+     "options": [
+      "so",
+      "or",
+      "but",
+      "because"
+     ],
+     "answer": 2,
+     "topic": "conjunctions",
+     "explain_ka": "tired but happy — დაპირისპირება."
+    },
+    {
+     "n": 10,
+     "options": [
+      "good",
+      "well",
+      "nice",
+      "kind"
+     ],
+     "answer": 1,
+     "topic": "adverbs",
+     "explain_ka": "ზმნას (worked) ზმნიზედა ახასიათებს — well."
+    },
+    {
+     "n": 11,
+     "options": [
+      "had",
+      "has",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "topic": "tenses-active",
+     "explain_ka": "უფრო ადრე მომხდარი წარსულში — Past Perfect: he had not looked."
+    },
+    {
+     "n": 12,
+     "options": [
+      "such",
+      "much",
+      "more",
+      "so"
+     ],
+     "answer": 3,
+     "topic": "adverbs",
+     "explain_ka": "isn't so bad — „არც ისე ცუდი“; such არსებითთან იხმარება."
+    }
+   ]
+  },
+  {
+   "id": "school-trip",
+   "title_en": "Lost in the mountains (almost)",
+   "topic_ka": "მოგზაურობა",
+   "text_en": "Last month our class went {1} a school trip to the mountains. We left {2} six o'clock in the morning, and most of us slept on the bus. When we arrived, our teacher divided us {3} groups of five. Each group had a map and a list of places {4} find. It was a kind of competition: the group {5} found all the places first would win.\n\nMy group got lost twice, {6} our leader, Nika, was holding the map upside down! {7} this, we found six of the eight places. We had lunch {8} a lake, and some of the boys tried to swim, although the water was {9} cold.\n\nIn the afternoon it started to rain, so we had to go back to the hotel earlier {10} we had planned. In the evening we played games and sang songs until the teachers told us to go {11} bed. It was the best trip I {12} ever been on.",
+   "gaps": [
+    {
+     "n": 1,
+     "options": [
+      "in",
+      "to",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "topic": "prepositions",
+     "explain_ka": "go on a trip — „ექსკურსიაზე წასვლა“."
+    },
+    {
+     "n": 2,
+     "options": [
+      "in",
+      "at",
+      "on",
+      "for"
+     ],
+     "answer": 1,
+     "topic": "prepositions",
+     "explain_ka": "საათთან — at: at six o'clock."
+    },
+    {
+     "n": 3,
+     "options": [
+      "into",
+      "on",
+      "to",
+      "at"
+     ],
+     "answer": 0,
+     "topic": "prepositions",
+     "explain_ka": "divide into groups — „ჯგუფებად დაყოფა“."
+    },
+    {
+     "n": 4,
+     "options": [
+      "for",
+      "at",
+      "—",
+      "to"
+     ],
+     "answer": 3,
+     "topic": "verbs",
+     "explain_ka": "places to find — to-infinitive არსებითის შემდეგ: „საპოვნელი ადგილები“."
+    },
+    {
+     "n": 5,
+     "options": [
+      "what",
+      "whose",
+      "where",
+      "that"
+     ],
+     "answer": 3,
+     "topic": "pronouns",
+     "explain_ka": "მიმართებითი: the group that found …"
+    },
+    {
+     "n": 6,
+     "options": [
+      "because",
+      "so",
+      "although",
+      "unless"
+     ],
+     "answer": 0,
+     "topic": "conjunctions",
+     "explain_ka": "მიზეზი: დავიკარგეთ, რადგან რუკა თავდაყირა ეჭირა — because."
+    },
+    {
+     "n": 7,
+     "options": [
+      "Although",
+      "Despite",
+      "However",
+      "Because"
+     ],
+     "answer": 1,
+     "topic": "conjunctions",
+     "explain_ka": "Despite + არსებითი/ნაცვალსახელი: Despite this … (although-ს წინადადება სჭირდება)."
+    },
+    {
+     "n": 8,
+     "options": [
+      "during",
+      "among",
+      "by",
+      "through"
+     ],
+     "answer": 2,
+     "topic": "prepositions",
+     "explain_ka": "by a lake — „ტბასთან, ტბის პირას“."
+    },
+    {
+     "n": 9,
+     "options": [
+      "enough",
+      "much",
+      "many",
+      "extremely"
+     ],
+     "answer": 3,
+     "topic": "adverbs",
+     "explain_ka": "ზედსართავის (cold) წინ ხარისხის ზმნიზედა: extremely cold."
+    },
+    {
+     "n": 10,
+     "options": [
+      "as",
+      "then",
+      "than",
+      "that"
+     ],
+     "answer": 2,
+     "topic": "adjectives",
+     "explain_ka": "შედარებითი ხარისხი + than: earlier than we had planned."
+    },
+    {
+     "n": 11,
+     "options": [
+      "in",
+      "to",
+      "at",
+      "for"
+     ],
+     "answer": 1,
+     "topic": "prepositions",
+     "explain_ka": "go to bed — „დასაძინებლად წასვლა“ (არტიკლის გარეშე)."
+    },
+    {
+     "n": 12,
+     "options": [
+      "have",
+      "had",
+      "has",
+      "was"
+     ],
+     "answer": 0,
+     "topic": "tenses-active",
+     "explain_ka": "the best … I have ever been on — Present Perfect უფროობითთან."
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "hotel",
+   "title_en": "Booking a hotel",
+   "topic_ka": "მოგზაურობა",
+   "situation_ka": "სასტუმროს ნომრის დაჯავშნა ტელეფონით.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "text": "Good morning, Sea View Hotel. How can I help you?"
+    },
+    {
+     "who": "Davit",
+     "gap": 1
+    },
+    {
+     "who": "Receptionist",
+     "text": "Certainly. How many people is it for?"
+    },
+    {
+     "who": "Davit",
+     "gap": 2
+    },
+    {
+     "who": "Receptionist",
+     "text": "And how many nights would you like to stay?"
+    },
+    {
+     "who": "Davit",
+     "gap": 3
+    },
+    {
+     "who": "Receptionist",
+     "text": "We have a double room with a sea view for 90 lari a night. Is that all right?"
+    },
+    {
+     "who": "Davit",
+     "gap": 4
+    },
+    {
+     "who": "Receptionist",
+     "text": "Yes, it is. Breakfast is served from seven to ten."
+    },
+    {
+     "who": "Davit",
+     "gap": 5
+    },
+    {
+     "who": "Receptionist",
+     "text": "Of course. And can I have your name, please?"
+    },
+    {
+     "who": "Davit",
+     "gap": 6
+    },
+    {
+     "who": "Receptionist",
+     "text": "Thank you, Mr Kapanadze. See you on Friday."
+    }
+   ],
+   "sentences": [
+    {
+     "letter": "A",
+     "text": "Two nights, Friday and Saturday."
+    },
+    {
+     "letter": "B",
+     "text": "I'd like to book a room for next weekend."
+    },
+    {
+     "letter": "C",
+     "text": "That sounds fine. Is breakfast included?"
+    },
+    {
+     "letter": "D",
+     "text": "Yes, it's Davit Kapanadze."
+    },
+    {
+     "letter": "E",
+     "text": "Just two — my wife and me."
+    },
+    {
+     "letter": "F",
+     "text": "No, I'm afraid I can't come on Friday."
+    },
+    {
+     "letter": "G",
+     "text": "It takes about twenty minutes by bus."
+    },
+    {
+     "letter": "H",
+     "text": "Great. Can I pay by card?"
+    }
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "B",
+     "explain_ka": "ნომრის დაჯავშნა — საუბრის მიზანი; შემდეგ „Certainly. How many people…?“"
+    },
+    {
+     "n": 2,
+     "answer": "E",
+     "explain_ka": "How many people? — ორი ადამიანი."
+    },
+    {
+     "n": 3,
+     "answer": "A",
+     "explain_ka": "How many nights? — ორი ღამე."
+    },
+    {
+     "n": 4,
+     "answer": "C",
+     "explain_ka": "პასუხი „Yes, it is. Breakfast is served…“ საუზმის შესახებ კითხვას პასუხობს."
+    },
+    {
+     "n": 5,
+     "answer": "H",
+     "explain_ka": "„Of course“ — ბარათით გადახდის თხოვნაზე თანხმობა."
+    },
+    {
+     "n": 6,
+     "answer": "D",
+     "explain_ka": "Can I have your name? — სახელი; მერე „Thank you, Mr Kapanadze“."
+    }
+   ],
+   "extra": [
+    "F",
+    "G"
+   ]
+  },
+  {
+   "id": "doctor",
+   "title_en": "At the doctor's",
+   "topic_ka": "ჯანმრთელობა",
+   "situation_ka": "მოსწავლე ექიმთანაა.",
+   "lines": [
+    {
+     "who": "Doctor",
+     "text": "Hello, come in. What seems to be the problem?"
+    },
+    {
+     "who": "Sandro",
+     "gap": 1
+    },
+    {
+     "who": "Doctor",
+     "text": "I see. Have you got a temperature?"
+    },
+    {
+     "who": "Sandro",
+     "gap": 2
+    },
+    {
+     "who": "Doctor",
+     "text": "Are you sleeping well?"
+    },
+    {
+     "who": "Sandro",
+     "gap": 3
+    },
+    {
+     "who": "Doctor",
+     "text": "How many hours a night do you sleep?"
+    },
+    {
+     "who": "Sandro",
+     "gap": 4
+    },
+    {
+     "who": "Doctor",
+     "text": "That's not enough — you need at least eight. And do you drink enough water?"
+    },
+    {
+     "who": "Sandro",
+     "gap": 5
+    },
+    {
+     "who": "Doctor",
+     "text": "Well, that could explain the headaches. Drink more water and get more sleep. If you don't feel better in a week, come back."
+    },
+    {
+     "who": "Sandro",
+     "gap": 6
+    }
+   ],
+   "sentences": [
+    {
+     "letter": "A",
+     "text": "It's on the second floor, next to the lift."
+    },
+    {
+     "letter": "B",
+     "text": "I've had a terrible headache for three days."
+    },
+    {
+     "letter": "C",
+     "text": "About five, sometimes less."
+    },
+    {
+     "letter": "D",
+     "text": "Not really. I've got exams next week, so I stay up late studying."
+    },
+    {
+     "letter": "E",
+     "text": "I'd like to make an appointment for Monday."
+    },
+    {
+     "letter": "F",
+     "text": "Thank you, doctor. I'll try."
+    },
+    {
+     "letter": "G",
+     "text": "I don't think so, but I feel very tired."
+    },
+    {
+     "letter": "H",
+     "text": "Not much — mostly coffee, to stay awake."
+    }
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "B",
+     "explain_ka": "What seems to be the problem? — პრობლემა: თავის ტკივილი (ექიმი მერე „headaches“-ს ახსენებს)."
+    },
+    {
+     "n": 2,
+     "answer": "G",
+     "explain_ka": "Have you got a temperature? — „არა მგონია“."
+    },
+    {
+     "n": 3,
+     "answer": "D",
+     "explain_ka": "Are you sleeping well? — „ნამდვილად არა“ და მიზეზი."
+    },
+    {
+     "n": 4,
+     "answer": "C",
+     "explain_ka": "How many hours? — რიცხვი; ექიმი ამბობს „That's not enough“."
+    },
+    {
+     "n": 5,
+     "answer": "H",
+     "explain_ka": "do you drink enough water? — „ბევრს არა, უმეტესად ყავას“."
+    },
+    {
+     "n": 6,
+     "answer": "F",
+     "explain_ka": "რჩევის შემდეგ — მადლობა."
+    }
+   ],
+   "extra": [
+    "A",
+    "E"
+   ]
+  },
+  {
+   "id": "shoes",
+   "title_en": "Buying trainers",
+   "topic_ka": "საყიდლები",
+   "situation_ka": "მაღაზიაში სპორტული ფეხსაცმლის ყიდვა.",
+   "lines": [
+    {
+     "who": "Assistant",
+     "text": "Hello, can I help you?"
+    },
+    {
+     "who": "Customer",
+     "gap": 1
+    },
+    {
+     "who": "Assistant",
+     "text": "What size are you?"
+    },
+    {
+     "who": "Customer",
+     "gap": 2
+    },
+    {
+     "who": "Assistant",
+     "text": "Here, try these. They're very light and comfortable."
+    },
+    {
+     "who": "Customer",
+     "gap": 3
+    },
+    {
+     "who": "Assistant",
+     "text": "Yes, here's a forty-three. How do they feel?"
+    },
+    {
+     "who": "Customer",
+     "gap": 4
+    },
+    {
+     "who": "Assistant",
+     "text": "They're 150 lari, but there's a 20% discount this week."
+    },
+    {
+     "who": "Customer",
+     "gap": 5
+    },
+    {
+     "who": "Assistant",
+     "text": "Would you like a bag?"
+    },
+    {
+     "who": "Customer",
+     "gap": 6
+    }
+   ],
+   "sentences": [
+    {
+     "letter": "A",
+     "text": "Forty-two, usually."
+    },
+    {
+     "letter": "B",
+     "text": "Yes, I've already paid for them."
+    },
+    {
+     "letter": "C",
+     "text": "Yes, I'm looking for some trainers for running."
+    },
+    {
+     "letter": "D",
+     "text": "So that's 120. I'll take them."
+    },
+    {
+     "letter": "E",
+     "text": "I'm sorry, the shop closes at seven."
+    },
+    {
+     "letter": "F",
+     "text": "Much better. How much are they?"
+    },
+    {
+     "letter": "G",
+     "text": "They're nice, but they're a bit tight. Have you got a bigger size?"
+    },
+    {
+     "letter": "H",
+     "text": "No, thanks. I'll put them in my backpack."
+    }
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "C",
+     "explain_ka": "Can I help you? — რას ეძებს მყიდველი."
+    },
+    {
+     "n": 2,
+     "answer": "A",
+     "explain_ka": "What size are you? — ზომა."
+    },
+    {
+     "n": 3,
+     "answer": "G",
+     "explain_ka": "პასუხი „Yes, here's a forty-three“ — უფრო დიდი ზომა ითხოვეს."
+    },
+    {
+     "n": 4,
+     "answer": "F",
+     "explain_ka": "How do they feel? — „ბევრად უკეთ“; შემდეგ ფასი ახსენეს."
+    },
+    {
+     "n": 5,
+     "answer": "D",
+     "explain_ka": "150-ს 20% ფასდაკლება = 120."
+    },
+    {
+     "n": 6,
+     "answer": "H",
+     "explain_ka": "Would you like a bag? — „არა, ზურგჩანთაში ჩავდებ“."
+    }
+   ],
+   "extra": [
+    "B",
+    "E"
+   ]
+  },
+  {
+   "id": "weekend-plans",
+   "title_en": "Plans for Saturday",
+   "topic_ka": "თავისუფალი დრო",
+   "situation_ka": "ორი მეგობარი შაბათს გეგმავს.",
+   "lines": [
+    {
+     "who": "Nino",
+     "text": "Hi, Ana! Are you free on Saturday?"
+    },
+    {
+     "who": "Ana",
+     "gap": 1
+    },
+    {
+     "who": "Nino",
+     "text": "There's a new exhibition at the art museum. Would you like to come with me?"
+    },
+    {
+     "who": "Ana",
+     "gap": 2
+    },
+    {
+     "who": "Nino",
+     "text": "At ten. Shall we meet outside at half past ten?"
+    },
+    {
+     "who": "Ana",
+     "gap": 3
+    },
+    {
+     "who": "Nino",
+     "text": "Sure, no problem. How are you getting there?"
+    },
+    {
+     "who": "Ana",
+     "gap": 4
+    },
+    {
+     "who": "Nino",
+     "text": "Great. After the museum we could have lunch somewhere."
+    },
+    {
+     "who": "Ana",
+     "gap": 5
+    },
+    {
+     "who": "Nino",
+     "text": "Perfect. See you on Saturday, then!"
+    },
+    {
+     "who": "Ana",
+     "gap": 6
+    }
+   ],
+   "sentences": [
+    {
+     "letter": "A",
+     "text": "That's a bit early for me. Can we make it eleven?"
+    },
+    {
+     "letter": "B",
+     "text": "See you! And don't be late this time!"
+    },
+    {
+     "letter": "C",
+     "text": "I think so. Why?"
+    },
+    {
+     "letter": "D",
+     "text": "I'm sorry, I'm busy on Sunday."
+    },
+    {
+     "letter": "E",
+     "text": "I'll take the metro. It's only two stops."
+    },
+    {
+     "letter": "F",
+     "text": "No, I've already seen that film."
+    },
+    {
+     "letter": "G",
+     "text": "Good idea. There's a nice café on the same street."
+    },
+    {
+     "letter": "H",
+     "text": "I'd love to! What time does it open?"
+    }
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "C",
+     "explain_ka": "Are you free on Saturday? — „მგონი, კი. რატომ?“; ნინო მიზეზს ხსნის."
+    },
+    {
+     "n": 2,
+     "answer": "H",
+     "explain_ka": "მიწვევაზე თანხმობა; პასუხი „At ten“ — როდის იხსნება."
+    },
+    {
+     "n": 3,
+     "answer": "A",
+     "explain_ka": "„Sure, no problem“ — დროის შეცვლის თხოვნაზე თანხმობა."
+    },
+    {
+     "n": 4,
+     "answer": "E",
+     "explain_ka": "How are you getting there? — ტრანსპორტი."
+    },
+    {
+     "n": 5,
+     "answer": "G",
+     "explain_ka": "ლანჩის შეთავაზებაზე — „კარგი იდეაა“."
+    },
+    {
+     "n": 6,
+     "answer": "B",
+     "explain_ka": "დამშვიდობება."
+    }
+   ],
+   "extra": [
+    "D",
+    "F"
+   ]
+  },
+  {
+   "id": "directions",
+   "title_en": "Asking the way",
+   "topic_ka": "ქალაქი",
+   "situation_ka": "ტურისტი ქუჩაში გზას კითხულობს.",
+   "lines": [
+    {
+     "who": "Tourist",
+     "text": "Excuse me, could you help me?"
+    },
+    {
+     "who": "Local",
+     "gap": 1
+    },
+    {
+     "who": "Tourist",
+     "text": "I'm looking for the train station. Is it far from here?"
+    },
+    {
+     "who": "Local",
+     "gap": 2
+    },
+    {
+     "who": "Tourist",
+     "text": "Could you tell me how to get there?"
+    },
+    {
+     "who": "Local",
+     "gap": 3
+    },
+    {
+     "who": "Tourist",
+     "text": "Left at the traffic lights. And then?"
+    },
+    {
+     "who": "Local",
+     "gap": 4
+    },
+    {
+     "who": "Tourist",
+     "text": "Is there a bus I could take instead?"
+    },
+    {
+     "who": "Local",
+     "gap": 5
+    },
+    {
+     "who": "Tourist",
+     "text": "I think I'll walk, then. Thank you very much!"
+    },
+    {
+     "who": "Local",
+     "gap": 6
+    }
+   ],
+   "sentences": [
+    {
+     "letter": "A",
+     "text": "Yes, it costs two lari."
+    },
+    {
+     "letter": "B",
+     "text": "Not really — about fifteen minutes on foot."
+    },
+    {
+     "letter": "C",
+     "text": "Go straight along this street and turn left at the traffic lights."
+    },
+    {
+     "letter": "D",
+     "text": "I bought it in a shop near the station."
+    },
+    {
+     "letter": "E",
+     "text": "Of course. What are you looking for?"
+    },
+    {
+     "letter": "F",
+     "text": "Then walk past the post office. The station is opposite the park."
+    },
+    {
+     "letter": "G",
+     "text": "Yes, number 12 stops just over there, but it only comes every half hour."
+    },
+    {
+     "letter": "H",
+     "text": "You're welcome. Have a good trip!"
+    }
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "E",
+     "explain_ka": "დახმარების თხოვნაზე — „რა თქმა უნდა“; ტურისტი პასუხობს, რას ეძებს."
+    },
+    {
+     "n": 2,
+     "answer": "B",
+     "explain_ka": "Is it far? — „არც ისე“."
+    },
+    {
+     "n": 3,
+     "answer": "C",
+     "explain_ka": "ტურისტი იმეორებს: „Left at the traffic lights“."
+    },
+    {
+     "n": 4,
+     "answer": "F",
+     "explain_ka": "And then? — მარშრუტის გაგრძელება."
+    },
+    {
+     "n": 5,
+     "answer": "G",
+     "explain_ka": "ავტობუსზე კითხვა; ის იშვიათად დადის, ამიტომ ტურისტი ფეხით წავა."
+    },
+    {
+     "n": 6,
+     "answer": "H",
+     "explain_ka": "მადლობაზე — You're welcome."
+    }
+   ],
+   "extra": [
+    "A",
+    "D"
+   ]
+  },
+  {
+   "id": "cafe-job",
+   "title_en": "A job interview",
+   "topic_ka": "სამუშაო",
+   "situation_ka": "მოსწავლე კაფეში საზაფხულო სამუშაოზე გასაუბრებაზეა.",
+   "lines": [
+    {
+     "who": "Manager",
+     "text": "Thanks for coming. So, why do you want to work here?"
+    },
+    {
+     "who": "Mari",
+     "gap": 1
+    },
+    {
+     "who": "Manager",
+     "text": "Have you ever worked in a café before?"
+    },
+    {
+     "who": "Mari",
+     "gap": 2
+    },
+    {
+     "who": "Manager",
+     "text": "That's useful. Can you work at weekends?"
+    },
+    {
+     "who": "Mari",
+     "gap": 3
+    },
+    {
+     "who": "Manager",
+     "text": "And how about early mornings? We open at seven."
+    },
+    {
+     "who": "Mari",
+     "gap": 4
+    },
+    {
+     "who": "Manager",
+     "text": "Good. Do you have any questions for me?"
+    },
+    {
+     "who": "Mari",
+     "gap": 5
+    },
+    {
+     "who": "Manager",
+     "text": "About twenty. You can start next Monday if you like."
+    },
+    {
+     "who": "Mari",
+     "gap": 6
+    }
+   ],
+   "sentences": [
+    {
+     "letter": "A",
+     "text": "Yes — how many hours a week would I work?"
+    },
+    {
+     "letter": "B",
+     "text": "No, but I often help at my uncle's restaurant."
+    },
+    {
+     "letter": "C",
+     "text": "I love coffee, and I'd like to earn some money in the summer."
+    },
+    {
+     "letter": "D",
+     "text": "That's great! Thank you very much."
+    },
+    {
+     "letter": "E",
+     "text": "I've already had lunch, thanks."
+    },
+    {
+     "letter": "F",
+     "text": "Yes, Saturdays and Sundays are fine."
+    },
+    {
+     "letter": "G",
+     "text": "That's not a problem. I live very close."
+    },
+    {
+     "letter": "H",
+     "text": "Two sugars, please."
+    }
+   ],
+   "gaps": [
+    {
+     "n": 1,
+     "answer": "C",
+     "explain_ka": "why do you want to work here? — მიზეზი."
+    },
+    {
+     "n": 2,
+     "answer": "B",
+     "explain_ka": "„That's useful“ — მსგავს გამოცდილებაზე."
+    },
+    {
+     "n": 3,
+     "answer": "F",
+     "explain_ka": "Can you work at weekends? — შაბათ-კვირა."
+    },
+    {
+     "n": 4,
+     "answer": "G",
+     "explain_ka": "early mornings? — „პრობლემა არ არის, ახლოს ვცხოვრობ“."
+    },
+    {
+     "n": 5,
+     "answer": "A",
+     "explain_ka": "პასუხი „About twenty“ — საათების რაოდენობა."
+    },
+    {
+     "n": 6,
+     "answer": "D",
+     "explain_ka": "სამსახურის შეთავაზებაზე — მადლობა."
+    }
+   ],
+   "extra": [
+    "E",
+    "H"
+   ]
+  }
+ ]
+}

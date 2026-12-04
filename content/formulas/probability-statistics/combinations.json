@@ -1,0 +1,155 @@
+{
+  "id": "combinations",
+  "name_ka": "ჯუფთება",
+  "category": "probability-statistics",
+  "topics": [
+    "combinatorics",
+    "probability"
+  ],
+  "latex": "C_n^k = \\frac{n!}{k!\\,(n - k)!}",
+  "symbols": [
+    {
+      "symbol_latex": "C_n^k",
+      "meaning_ka": "n ელემენტიდან k-ს არჩევის რაოდენობა, როცა რიგს მნიშვნელობა არ აქვს"
+    },
+    {
+      "symbol_latex": "n",
+      "meaning_ka": "სულ ელემენტები"
+    },
+    {
+      "symbol_latex": "k",
+      "meaning_ka": "რამდენს ვირჩევთ"
+    }
+  ],
+  "when_to_use_ka": "როცა ვირჩევთ ჯგუფს და რიგს მნიშვნელობა არ აქვს: კომისია, გუნდი, ბარათების ხელი, ლატარიის ნომრები. ალბათობის ამოცანებში ხშირად m და n ჯუფთებებით ითვლება.",
+  "why_it_works_ka": "ჯერ დავთვალოთ წყობები: A_n^k = n!/(n − k)!. ყოველი k ელემენტიანი ჯგუფი წყობებში k!-ჯერ არის დათვლილი (ყველა მისი დალაგებით). ამიტომ ჯგუფების რაოდენობა A_n^k / k!-ია.",
+  "examples": {
+    "simple": {
+      "statement_ka": "5 ადამიანიდან რამდენნაირად შეიძლება 2-ის არჩევა?",
+      "given": [
+        "n = 5",
+        "k = 2"
+      ],
+      "find": "C_5^2",
+      "why_this_formula_ka": "ვირჩევთ წყვილს, რიგს მნიშვნელობა არ აქვს.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "C_5^2 = \\frac{5!}{2!\\cdot 3!} = \\frac{5\\cdot 4}{2} = 10"
+        }
+      ],
+      "answer_latex": "10",
+      "check": [
+        {
+          "expr": "factorial(5)/(factorial(2)*factorial(3))",
+          "equals": "10"
+        }
+      ]
+    },
+    "medium": {
+      "statement_ka": "8 მოსწავლიდან 3-კაციანი კომისია ირჩევა. რამდენი ვარიანტია?",
+      "given": [
+        "n = 8",
+        "k = 3"
+      ],
+      "find": "C_8^3",
+      "why_this_formula_ka": "კომისიის წევრებს შორის რიგი არ არის.",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "ფორმულით:",
+          "latex": "C_8^3 = \\frac{8\\cdot 7\\cdot 6}{3!} = \\frac{336}{6} = 56"
+        }
+      ],
+      "answer_latex": "56",
+      "check": [
+        {
+          "expr": "factorial(8)/(factorial(3)*factorial(5))",
+          "equals": "56"
+        }
+      ]
+    },
+    "hard": {
+      "statement_ka": "ჯგუფში 6 ბიჭი და 4 გოგოა. რამდენნაირად შეიძლება 3-კაციანი გუნდის შედგენა, რომელშიც ზუსტად 2 გოგოა?",
+      "given": [
+        "6\\ \\text{ბიჭი}",
+        "4\\ \\text{გოგო}"
+      ],
+      "find": "\\text{რაოდენობა}",
+      "why_this_formula_ka": "გოგოებს და ბიჭებს ცალ-ცალკე ვირჩევთ, შემდეგ ვამრავლებთ (გამრავლების წესი).",
+      "steps": [
+        {
+          "title_ka": "ნაბიჯი 1",
+          "text_ka": "2 გოგო 4-დან:",
+          "latex": "C_4^2 = 6"
+        },
+        {
+          "title_ka": "ნაბიჯი 2",
+          "text_ka": "1 ბიჭი 6-დან:",
+          "latex": "C_6^1 = 6"
+        },
+        {
+          "title_ka": "ნაბიჯი 3",
+          "text_ka": "სულ:",
+          "latex": "6\\cdot 6 = 36"
+        }
+      ],
+      "answer_latex": "36",
+      "check": [
+        {
+          "expr": "factorial(4)/(factorial(2)*factorial(2))*6",
+          "equals": "36"
+        }
+      ]
+    }
+  },
+  "common_mistakes": [
+    {
+      "explanation_ka": "ჯუფთების ნაცვლად წყობის დათვლა, როცა რიგს მნიშვნელობა არ აქვს — შედეგი k!-ჯერ დიდი გამოდის."
+    },
+    {
+      "wrong_latex": "C_4^2\\cdot C_6^1 = C_4^2 + C_6^1",
+      "explanation_ka": "დამოუკიდებელი არჩევანები მრავლდება, არა იკრიბება."
+    }
+  ],
+  "related": [
+    "arrangements",
+    "permutations",
+    "classical-probability"
+  ],
+  "aliases": [
+    "ჯუფთება",
+    "კომბინაციები",
+    "C_n^k",
+    "არჩევა რიგის გარეშე",
+    "combinations"
+  ],
+  "review": {
+    "prompt_ka": "n-დან k ელემენტის ჯუფთებათა რაოდენობა:",
+    "prompt_latex": "C_n^k = \\;?",
+    "answer_latex": "\\frac{n!}{k!(n - k)!}"
+  },
+  "formula_checks": [
+    {
+      "lhs": "factorial(n)/(factorial(2)*factorial(n-2))",
+      "rhs": "n*(n-1)/2",
+      "vars": {
+        "n": [
+          2,
+          15
+        ]
+      }
+    },
+    {
+      "lhs": "n*(n-1)/2 + n*(n-1)*(n-2)/6",
+      "rhs": "(n+1)*n*(n-1)/6",
+      "vars": {
+        "n": [
+          2,
+          15
+        ]
+      }
+    }
+  ]
+}
