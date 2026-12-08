@@ -4,7 +4,7 @@
 ; install, upgrade or uninstall.
 
 #define AppName "MathOS"
-#define AppVersion "1.24.0"
+#define AppVersion "1.25.0"
 
 [Setup]
 AppId={{6E3B2D4A-6C1F-4E7A-9B0D-5A4F2C8E1D73}

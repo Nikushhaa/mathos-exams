@@ -1,0 +1,22 @@
+# Website with automatic HTTPS: set your domain in Caddyfile, then `docker compose up -d`.
+services:
+  mathos:
+    build: .
+    restart: unless-stopped
+    command: ["python", "-m", "mathos.web", "serve", "--host", "0.0.0.0", "--port", "8000", "--https", "--behind-proxy"]
+    environment:
+      - MATHOS_WEB_DATA=/data
+      # - MATHOS_AI_KEY=sk-ant-...        # optional: AI review of essays and open tasks
+    volumes:
+      - mathos-data:/data
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+    depends_on: [mathos]
+volumes:
+  mathos-data:
+  caddy-data:

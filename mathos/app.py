@@ -59,6 +59,42 @@ from mathos.subjects import (EnglishLibrary, GeographyLibrary, GeorgianLibrary, 
 log = logging.getLogger(__name__)
 
 
+@dataclass(frozen=True)
+class ContentBundle:
+    """Everything read from ``content/`` — read-only after loading, so one bundle can serve many users."""
+    content: ContentLibrary
+    validation: ValidationReport
+    search: SearchIndex
+    subjects: SubjectRegistry
+    georgian: GeorgianLibrary
+    english: EnglishLibrary
+    history: HistoryLibrary
+    geography: GeographyLibrary
+    physics: PhysicsLibrary
+
+    @classmethod
+    def load(cls, paths: AppPaths, *, deep_validation: bool = False) -> "ContentBundle":
+        loader = ContentLoader(paths.content_dir)
+        content = loader.load()
+        report = validate_library(content, loader.problems, deep=deep_validation)
+        if not report.ok:
+            log.error("Content validation failed:\n%s", report.summary())
+        subjects = load_subjects(paths.content_dir / "subjects.json")
+        georgian = load_georgian(paths.content_dir)
+        english = load_english(paths.content_dir)
+        history = load_history(paths.content_dir)
+        geography = load_geography(paths.content_dir)
+        physics = load_physics(paths.content_dir)
+        subject_problems = (subjects.problems + georgian.problems + english.problems + history.problems + geography.problems
+                            + physics.problems)
+        report.errors.extend(subject_problems)
+        if subject_problems:
+            log.error("Subject content problems:\n%s", "\n".join(subject_problems))
+        for warning in report.warnings:
+            log.warning("content: %s", warning)
+        return cls(content, report, SearchIndex(content), subjects, georgian, english, history, geography, physics)
+
+
 @dataclass
 class Repositories:
     profiles: ProfileRepo
@@ -143,31 +179,19 @@ class Application:
 
     @classmethod
     def build(cls, paths: AppPaths | None = None, clock: Clock | None = None, *,
-              deep_validation: bool = False) -> "Application":
+              deep_validation: bool = False, bundle: "ContentBundle | None" = None,
+              ai_store: AiKeyStore | None = None) -> "Application":
+        """``bundle``: content loaded once and shared (the web server builds one ``Application`` per user over the
+        same read-only content); ``ai_store``: where the AI key lives (desktop: the user's own ``ai.json``)."""
         paths = paths or AppPaths.detect()
         clock = clock or Clock()
         paths.ensure_user_dirs()
         store = SettingsStore(paths.settings_file)
         settings = store.load()
 
-        loader = ContentLoader(paths.content_dir)
-        content = loader.load()
-        report = validate_library(content, loader.problems, deep=deep_validation)
-        if not report.ok:
-            log.error("Content validation failed:\n%s", report.summary())
-        subjects = load_subjects(paths.content_dir / "subjects.json")
-        georgian = load_georgian(paths.content_dir)
-        english = load_english(paths.content_dir)
-        history = load_history(paths.content_dir)
-        geography = load_geography(paths.content_dir)
-        physics = load_physics(paths.content_dir)
-        subject_problems = (subjects.problems + georgian.problems + english.problems + history.problems + geography.problems
-                            + physics.problems)
-        report.errors.extend(subject_problems)
-        if subject_problems:
-            log.error("Subject content problems:\n%s", "\n".join(subject_problems))
-        for warning in report.warnings:
-            log.warning("content: %s", warning)
+        b = bundle or ContentBundle.load(paths, deep_validation=deep_validation)
+        content, report, search = b.content, b.validation, b.search
+        subjects, georgian, english, history, geography, physics = b.subjects, b.georgian, b.english, b.history, b.geography, b.physics
 
         recovery_note = check_and_recover(paths.database_file, paths.backups_dir, clock.now())
         db = Database(paths.database_file)
@@ -201,7 +225,7 @@ class Application:
                                     achievements, clock)
 
         app = cls(paths=paths, clock=clock, settings_store=store, settings=settings, content=content,
-                  validation=report, search=SearchIndex(content), db=db, repos=repos, profile=profile,
+                  validation=report, search=search, db=db, repos=repos, profile=profile,
                   stats=stats, recommender=recommender, achievements=achievements, backups=backups,
                   dashboard=dashboard, exercises=exercises,
                   progress=ProgressService(content, db, profile, stats, clock),
@@ -234,7 +258,7 @@ class Application:
                   ka_editing=KaEditingService(georgian, db, profile, clock),
                   ka_reading=KaReadingService(georgian, db, profile, clock),
                   ka_essay=KaEssayService(georgian, db, profile, clock,
-                                          AiReviewer(AiKeyStore(paths.user_data / "ai.json"))))
+                                          AiReviewer(ai_store or AiKeyStore(paths.user_data / "ai.json"))))
         app.ka_exam = KaExamService(georgian, db, profile, clock, app.ka_editing, app.ka_reading, app.ka_essay)
         app.en_essay = EnEssayService(english, db, profile, clock, app.ka_essay.reviewer)      # one key for both subjects
         app.en_exam = EnExamService(english, db, profile, clock, app.en_tasks, app.en_reading, app.en_use, app.en_essay)

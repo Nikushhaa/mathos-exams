@@ -3,6 +3,7 @@
 import { call } from "../bridge.js";
 import { h } from "../dom.js";
 import { mathEl } from "../math.js";
+import { env } from "../app-state.js";
 
 const GOALS = [5, 10, 15, 20, 30];
 
@@ -36,7 +37,8 @@ export function renderWelcome(onDone) {
     h("form.welcome-card", { onsubmit: submit },
       h("div.brand-mark.big", "∑"),
       h("h1", "მოგესალმები MathOS-ში"),
-      h("p.lead", "ეს შენი პირადი მათემატიკის სივრცეა. აქ ყველაფერი შენს კომპიუტერში ინახება — ინტერნეტი არ სჭირდება."),
+      h("p.lead", env.web ? "ეს შენი პირადი სასწავლო სივრცეა. პროგრესი შენს ანგარიშზე ინახება — ნებისმიერი მოწყობილობიდან შესვლისას იგივე დაგხვდება."
+        : "ეს შენი პირადი მათემატიკის სივრცეა. აქ ყველაფერი შენს კომპიუტერში ინახება — ინტერნეტი არ სჭირდება."),
       h("div.field", h("label", { for: "name" }, "რა გქვია?"), name),
       h("div.field", h("label", "რამდენი ამოცანა გინდა ამოხსნა დღეში?"), goalButtons,
         h("span.hint", "მიზნის შეცვლა ნებისმიერ დროს შეგიძლია პარამეტრებში.")),

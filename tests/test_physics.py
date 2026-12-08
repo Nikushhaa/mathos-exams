@@ -416,3 +416,26 @@ def test_exam_flow(api, app):
     p = api.ph_progress()["data"]
     assert len(p["topics"]) == 10 and {"drill", "tests", "calc", "graphs"} <= set(p["topics"][0]) and len(p["exams"]) == 2
     assert api.ph_overview()["data"]["exam_sim"]["available"]
+
+
+def test_every_key_point_of_a_graph_is_on_the_grid():
+    """Values must be readable: every vertex of a graph lies on a grid line (otherwise the student would have to guess)."""
+    for e in build_graphs().values():
+        svg = e.figure
+        gx = [float(m) for m in re.findall(r'<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+" stroke="#dde2e7"', svg)]
+        gy = [float(m) for m in re.findall(r'<line x1="[\d.]+" y1="([\d.]+)" x2="[\d.]+" y2="\1" stroke="#dde2e7"', svg)]
+        if not (gx and gy):
+            continue
+        for cx, cy in re.findall(r'<circle cx="([\d.]+)" cy="([\d.]+)" r="3"', svg):
+            assert any(abs(float(cx) - x) < 0.6 for x in gx) or float(cx) < 60, (e.id, cx)
+            assert any(abs(float(cy) - y) < 0.6 for y in gy), (e.id, cy)
+
+
+def test_answers_appear_in_their_explanations():
+    def nums(s):
+        s = re.sub(r"(\d) (\d{3})", r"\1\2", s.replace("{,}", ",").replace("\\,", " ").replace("−", "-"))
+        return [float(x.replace(",", ".")) for x in re.findall(r"-?\d+(?:,\d+)?", s)]
+    for e in [*build_graphs().values(), *build_calc().values()]:
+        a = nums(e.answer)
+        if a:
+            assert any(abs(a[0] - x) <= max(1e-9, abs(a[0]) * 1e-3) for x in nums(e.explain_ka)), e.id

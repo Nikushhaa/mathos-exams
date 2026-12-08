@@ -1,6 +1,6 @@
 [project]
 name = "mathos"
-version = "1.24.0"
+version = "1.25.0"
 description = "Personal mathematics learning environment for the Georgian Unified National Exams"
 requires-python = ">=3.11"
 dependencies = ["pywebview>=5.3", "sympy>=1.13"]

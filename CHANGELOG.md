@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.25.0 — Website stage W1: the same app on the web, with accounts
+- **`python -m mathos.web serve`** — the website: the same content, UI and services as the desktop app (which is unchanged).
+  Sign-in / registration page (`/login`, Georgian); every user's data is a separate folder `users/<id>/` with its own
+  database — the same layout as `%APPDATA%\MathOS`, so exports move between the site and the desktop app. Content is
+  loaded once and shared (`ContentBundle`); idle users are closed (LRU).
+- **Security**: scrypt password hashes; session tokens stored only as SHA-256 in an HttpOnly SameSite=Lax cookie
+  (Secure + HSTS behind HTTPS); login rate limits; JSON-only, same-origin POSTs; 8 MB request limit; strict
+  Content-Security-Policy, X-Frame-Options, nosniff; static files cannot leave `ui/`; admin rights only from the server's
+  command line (`python -m mathos.web admin <email>`).
+- **Web differences**: export downloads in the browser; the AI key belongs to the site (`MATHOS_AI_KEY` or
+  `python -m mathos.web ai-key`) and is never shown; account panel in settings (plan, password change, sign out); texts
+  say "saved in your account" instead of "on your computer".
+- `Dockerfile`, `docker-compose.yml` + `Caddyfile` (automatic HTTPS), `requirements-web.txt` (sympy, waitress),
+  `docs/WEB.md` (Georgian deployment guide). Tests: `tests/test_web.py` (16, incl. a browser sign-up flow); all pages
+  of all subjects were opened on the site with the CSP active — no errors.
+- Test fix: the English grammar browser test could press a key before the next question had rendered (it waited for the
+  previous question) and failed at random; it now waits for the new question's buttons.
+
+## 1.24.1 — Fixes after a full check
+- **Exam bar** (all subjects' exam simulations): the sticky bar with the timer was offset by the header height inside the
+  scrolling content area, so text showed above it while scrolling; it now stays pinned right under the top bar. Switching
+  exam parts (and finishing) now scrolls the content back to the top (it scrolled the window, which never moves).
+- **Sidebar**: subjects with a long menu (history, geography, physics) made the whole window scroll on screens about
+  860 px tall or lower; the sidebar now scrolls on its own.
+- **Physics graphs**: in a few x(t), p(h) and heating graphs a key point fell between grid lines (e.g. 36 m with a 10 m
+  grid), so the value could only be guessed; now only numbers that lie on the grid are generated. New tests check every
+  graph vertex and that every answer appears in its explanation.
+- Exam: the choice of the second matching task can no longer fail if the remaining tasks share a topic.
+- Small: a points chip in a question header no longer wraps.
+
 ## 1.24.0 — Phase 36: physics stages 6–8 (figures, problems 38–41, exam simulation) — physics complete
 - **Graphs and diagrams** (`/ph/graphs`, Alt+G): 119 generated questions with a figure from all ten topics — x(t) and v(t)
   graphs (speed, acceleration, distance as area), force vectors on a grid, F(x) of a spring and the work of a force, a lever,

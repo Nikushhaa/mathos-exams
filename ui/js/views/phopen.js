@@ -181,7 +181,7 @@ export async function phExamView(root, { params, onProfileChanged }) {
       onProfileChanged?.();
       root.replaceChildren();
       renderResult(root, x, onProfileChanged);
-      window.scrollTo?.(0, 0);
+      document.getElementById("main")?.scrollTo?.(0, 0);
     } catch (err) { finishing = false; finishBtn.disabled = false; toast(err.messageKa || "ვერ დასრულდა.", 4000); }
   }
   const clock = setInterval(() => {
@@ -195,7 +195,7 @@ export async function phExamView(root, { params, onProfileChanged }) {
 
   function renderTabs() {
     tabs.replaceChildren(...keys.map((k) => h("button.seg", { type: "button", "aria-pressed": String(k === part), dataset: { part: k },
-      onclick: () => { part = k; render(); window.scrollTo?.(0, 0); } }, k === "closed" ? "1–35" : k, h("small.ka-exam-badge", `${filled(k)}/${size(k)}`))));
+      onclick: () => { part = k; render(); document.getElementById("main")?.scrollTo?.(0, 0); } }, k === "closed" ? "1–35" : k, h("small.ka-exam-badge", `${filled(k)}/${size(k)}`))));
   }
   const optButtons = (options, current, onPick) => h("div.en-mc", options.map((label, k) => h("button.en-opt", { type: "button", "aria-pressed": String(current === k),
     dataset: { value: String(k) }, onclick: (e) => {

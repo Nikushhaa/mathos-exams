@@ -234,7 +234,7 @@ export async function hiExamView(root, { params, onProfileChanged }) {
       onProfileChanged?.();
       root.replaceChildren();
       renderResult(root, x, onProfileChanged);
-      window.scrollTo?.(0, 0);
+      document.getElementById("main")?.scrollTo?.(0, 0);
     } catch (err) { finishing = false; finishBtn.disabled = false; toast(err.messageKa || "ვერ დასრულდა.", 4000); }
   }
   const clock = setInterval(() => {

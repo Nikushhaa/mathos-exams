@@ -942,7 +942,7 @@ mark.ka-ev.is-focus { outline: 2px solid var(--c-amber); }
 .ka-exam-table th, .ka-exam-table td { padding: 8px 10px; border-top: 1px solid var(--c-line-soft); text-align: left; }
 .ka-exam-table th { color: var(--c-muted); font-weight: 600; font-size: var(--t-sm); }
 .ka-exam-table td.num { white-space: nowrap; }
-.ka-exam-bar { position: sticky; top: 64px; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+.ka-exam-bar { position: sticky; top: calc(-1 * var(--s-6) + 6px); z-index: 5; display: flex; align-items: center; justify-content: space-between;
   gap: 12px; flex-wrap: wrap; padding: 10px 14px; margin-bottom: var(--s-4); border-radius: var(--r-md);
   background: var(--c-panel); border: 1px solid var(--c-line); }
 .ka-exam-bar-left { display: flex; align-items: baseline; gap: 6px; }
@@ -1203,3 +1203,4 @@ mark.ka-ev.is-focus { outline: 2px solid var(--c-amber); }
 .ph-progress td { white-space: nowrap; }
 .ph-progress td:first-child { white-space: normal; min-width: 180px; }
 @media (max-width: 1100px) { .ph-problem { grid-template-columns: 1fr; } .ph-problem-text { position: static; } }
+.en-rq-head .chip { white-space: nowrap; flex: none; }

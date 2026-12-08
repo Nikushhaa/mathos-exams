@@ -3,6 +3,7 @@
 
 import { call } from "../bridge.js";
 import { append, h, meter } from "../dom.js";
+import { env } from "../app-state.js";
 
 const put = (root, ...children) => append(root, children);   // flattens arrays, skips null
 
@@ -326,7 +327,8 @@ export async function kaReaderView(root, { params }) {
     info.append(h("p.hint.ka-reader-source", "ტექსტის წყარო: ", where, " (", src, "). ",
       t.meta.note || "გამოცემა შეიძლება ოდნავ განსხვავდებოდეს სასკოლო გამოცემისგან."));
   } else if (t.origin === "user") {
-    info.append(h("p.hint", "ეს შენი ფაილია (შენახულია შენს კომპიუტერში, MathOS-ის საქაღალდეში: texts/georgian)."));
+    info.append(h("p.hint", env.web ? "ეს შენი ფაილია — ინახება მხოლოდ შენს ანგარიშზე, სხვა მომხმარებლები მას ვერ ხედავენ."
+      : "ეს შენი ფაილია (შენახულია შენს კომპიუტერში, MathOS-ის საქაღალდეში: texts/georgian)."));
   }
 
   put(root,
@@ -342,7 +344,8 @@ export async function kaReaderView(root, { params }) {
     t.body ? h("div.panel.ka-reader", body)
       : h("div.panel.panel-quiet", h("p.prose", w.has_text === false && !t.has_bundled
         ? "ამ ნაწარმოების ტექსტი პროგრამაში არ არის: ავტორი ჯერ არ არის საჯარო საკუთრებაში (საავტორო უფლება 70 წელი გრძელდება) ან ტექსტი ღია წყაროში ვერ მოიძებნა. "
-          + "თუ ტექსტი ფაილად გაქვს (.md ან .txt), დაამატე — ის მხოლოდ შენს კომპიუტერში შეინახება."
+          + (env.web ? "თუ ტექსტი ფაილად გაქვს (.md ან .txt), დაამატე — ის მხოლოდ შენს ანგარიშზე შეინახება და სხვები ვერ ნახავენ."
+            : "თუ ტექსტი ფაილად გაქვს (.md ან .txt), დაამატე — ის მხოლოდ შენს კომპიუტერში შეინახება.")
         : "ტექსტი არ არის.")),
   );
   if (t.body) renderText(t.body);

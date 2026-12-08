@@ -1,0 +1,5 @@
+# Replace example.ge with your domain (its DNS A record must point to this server). Caddy gets the HTTPS certificate itself.
+example.ge {
+	encode gzip
+	reverse_proxy mathos:8000
+}

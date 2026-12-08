@@ -5,7 +5,7 @@ import { h } from "./dom.js";
 import { icon } from "./icons.js";
 import { loadStrings, t } from "./i18n.js";
 import { Router } from "./router.js";
-import { applySettings } from "./app-state.js";
+import { applySettings, env } from "./app-state.js";
 import { createSearch } from "./components/search.js";
 import { createHud } from "./components/hud.js";
 import { createCalculator } from "./components/calculator.js";
@@ -226,7 +226,8 @@ function buildShell(phase, subject) {
         return a;
       }),
     ]),
-    h("div.sidebar-foot", "ოფლაინ რეჟიმი · მონაცემები შენს კომპიუტერშია"),
+    h("div.sidebar-foot", env.web ? [h("a", { href: "#/settings" }, env.account?.email || "ანგარიში"), ` · ${env.account?.plan === "paid" ? "PAID" : "FREE"}`]
+      : "ოფლაინ რეჟიმი · მონაცემები შენს კომპიუტერშია"),
   );
 
   const main = h("main.main#main", { tabindex: "-1" });
@@ -428,6 +429,8 @@ async function boot() {
   let info;
   try {
     info = await call("app_info");
+    env.web = Boolean(info.web);
+    env.account = info.web || null;
     applySettings(await call("get_settings"));
   } catch (err) {
     document.body.replaceChildren(h("div.notice.is-error", { style: "margin:40px" }, err.messageKa || t("error.generic")));

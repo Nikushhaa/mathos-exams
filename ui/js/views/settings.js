@@ -21,8 +21,15 @@ export async function settingsView(root, { router, onProfileChanged }) {
   const [s, profile, info, backups, subjects, ai] = await Promise.all([
     call("get_settings"), call("get_profile"), call("app_info"), call("list_backups"), call("list_subjects"),
     call("ai_status")]);
+  const web = info.web || null;                              // the website (mathos.web): account instead of local files
   const aiPanel = h("div.panel#ai-settings");
   const renderAi = (st) => {
+    if (st.web) {
+      aiPanel.replaceChildren(h("div.panel-title", "AI-შეფასება"),
+        h("p.prose", st.configured ? "თხზულებისა და ღია დავალებების AI-შეფასება საიტზე ჩართულია — ღილაკი „AI-შეფასება“ პასუხის შემოწმების შემდეგ გამოჩნდება."
+          : "AI-შეფასება საიტზე ჯერ ჩართული არ არის. შეგიძლია ნიმუშს შეადარო და თვითონ შეაფასო."));
+      return;
+    }
     const key = h("input.input#ai-key", { type: "password", autocomplete: "off", placeholder: "sk-ant-…" });
     const model = h("select.select#ai-model", st.models.map((m) => h("option", { value: m, selected: m === st.model ? true : null }, m)));
     aiPanel.replaceChildren(
@@ -80,7 +87,13 @@ export async function settingsView(root, { router, onProfileChanged }) {
   const exportBtn = h("button.btn", { onclick: async () => {
     try {
       const r = await call("export_progress");
-      if (r) toast(`შენახულია: ${r.path}`, 6000);
+      if (r && r.text) {                                      // website: the browser downloads the file
+        const url = URL.createObjectURL(new Blob([r.text], { type: "application/json" }));
+        const a = h("a", { href: url, download: r.filename });
+        document.body.append(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        toast(`ფაილი ჩამოიტვირთა: ${r.filename}`, 5000);
+      } else if (r) toast(`შენახულია: ${r.path}`, 6000);
     } catch (err) { toast(err.messageKa); }
   } }, "პროგრესის ექსპორტი");
 
@@ -110,6 +123,7 @@ export async function settingsView(root, { router, onProfileChanged }) {
 
   root.append(
     h("div.page-head", h("div", h("h1", t("nav.settings")))),
+    web ? accountPanel(web) : null,
 
     h("div.panel",
       h("div.panel-title", "პროფილი"),
@@ -148,8 +162,11 @@ export async function settingsView(root, { router, onProfileChanged }) {
 
     h("div.panel",
       h("div.panel-title", "მონაცემები"),
-      h("p.prose", "მთელი პროგრესი შენს კომპიუტერში ინახება. აპლიკაცია ყოველდღე ავტომატურად ქმნის ასლს " +
-        "(ბოლო 14 დღე). ექსპორტით შეგიძლია ფაილი სხვაგანაც შეინახო და მოგვიანებით აღადგინო."),
+      h("p.prose", web
+        ? "პროგრესი შენს ანგარიშზე ინახება — ნებისმიერი კომპიუტერიდან შესვლისას იგივე დაგხვდება. ექსპორტით შეგიძლია ფაილი "
+          + "შენთანაც შეინახო; ის MathOS-ის კომპიუტერის აპშიც აღდგება."
+        : "მთელი პროგრესი შენს კომპიუტერში ინახება. აპლიკაცია ყოველდღე ავტომატურად ქმნის ასლს " +
+          "(ბოლო 14 დღე). ექსპორტით შეგიძლია ფაილი სხვაგანაც შეინახო და მოგვიანებით აღადგინო."),
       h("div.form-actions", exportBtn, importBtn, fileInput),
       h("div.danger-zone",
         h("div.field", h("label", { for: "confirm-reset" }, "ყველა პროგრესის წაშლა"),
@@ -165,7 +182,7 @@ export async function settingsView(root, { router, onProfileChanged }) {
     h("div.panel",
       h("div.panel-title", "აპლიკაციის შესახებ"),
       h("p.prose", `MathOS ${info.version} · ${info.content.topics} თემა · ${info.content.formulas} ფორმულის ბარათი`),
-      h("div.notice", { style: "margin-top:12px" }, h("div",
+      web ? null : h("div.notice", { style: "margin-top:12px" }, h("div",
         h("strong", "განახლება: "),
         "ახალი ვერსიის zip გადმოწერე „Downloads“-ში, დახურე MathOS და პროგრამის საქაღალდეში ორჯერ დააჭირე ",
         h("code", "update.bat"), "-ს (ან zip-ი პირდაპირ გადაათრიე მასზე). ის თავად გახსნის, ჩაანაცვლებს და ააწყობს ახალ ვერსიას. ",
@@ -179,4 +196,35 @@ export async function settingsView(root, { router, onProfileChanged }) {
       })),
     ),
   );
+}
+
+// ---------------------------------------------------------------- website account (mathos.web)
+async function authPost(action, body) {
+  const res = await fetch(`/auth/${action}`, { method: "POST", headers: { "Content-Type": "application/json" },
+    credentials: "same-origin", body: JSON.stringify(body || {}) });
+  const j = await res.json().catch(() => null);
+  if (!j || !j.ok) throw new Error((j && j.error && j.error.message_ka) || "ვერ მოხერხდა.");
+  return j.data;
+}
+
+function accountPanel(web) {
+  const old = h("input.input#pw-old", { type: "password", autocomplete: "current-password" });
+  const nw = h("input.input#pw-new", { type: "password", autocomplete: "new-password", minlength: 8 });
+  const plan = web.plan === "paid"
+    ? h("span.chip.is-good", web.plan_until ? `PAID — ${web.plan_until}-მდე` : "PAID")
+    : h("span.chip", "FREE");
+  return h("div.panel#account",
+    h("div.panel-title", "ანგარიში"),
+    h("p.prose", h("strong", web.email), " · ვერსია: ", plan),
+    h("details", { style: "margin-top:12px" }, h("summary", "პაროლის შეცვლა"),
+      h("div.settings-grid", { style: "margin-top:12px" },
+        h("div.field", h("label", { for: "pw-old" }, "ამჟამინდელი პაროლი"), old),
+        h("div.field", h("label", { for: "pw-new" }, "ახალი პაროლი"), nw, h("span.hint", "მინიმუმ 8 სიმბოლო. სხვა მოწყობილობებზე სესია დასრულდება."))),
+      h("div.form-actions", h("button.btn.btn-primary", { type: "button", onclick: async () => {
+        try { await authPost("password", { old: old.value, new: nw.value }); old.value = nw.value = ""; toast("პაროლი შეიცვალა."); }
+        catch (err) { toast(err.message, 4000); }
+      } }, "შეცვლა"))),
+    h("div.form-actions", h("button.btn#logout", { type: "button", onclick: async () => {
+      try { await authPost("logout"); } finally { location.replace("/login"); }
+    } }, "გასვლა")));
 }

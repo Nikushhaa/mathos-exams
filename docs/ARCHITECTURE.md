@@ -415,3 +415,18 @@ Each phase ends with: app runs · `pytest` green · previous features re-verifie
 | **14+** | Georgian stages 2–8 | see "Georgian language & literature" above | per stage |
 
 Content growth runs in parallel after Phase 5: every new generator/formula only needs a content file + generator class + its tests.
+
+
+## Website (`mathos/web`, stage W1)
+
+* `ContentBundle` (app.py) — everything from `content/`, loaded once; `Application.build(paths, bundle=…, ai_store=…)`
+  builds a user's application over it. The desktop app calls `build()` without them (unchanged behaviour).
+* `web/accounts.py` — `AccountStore` (`accounts.db`: `users` with `plan`/`plan_until` for W2, `sessions` with SHA-256
+  token hashes), scrypt passwords, `RateLimiter`.
+* `web/users.py` — `UserApps`: one `Application` per user (`users/<id>/`, same layout as the desktop data folder),
+  a per-user lock serializes that user's requests, LRU closing; `ServerAiKeyStore` (`MATHOS_AI_KEY` or `ai.json`).
+* `web/webapi.py` — `WebApi(Api)`: export as text, `app_info.web`, AI key endpoints refused, no server paths.
+* `web/server.py` — `WebServer` (WSGI): `/login`, `/auth/*`, `/api/<endpoint>`, static `ui/`; security headers and checks
+  listed in its docstring. `web/__main__.py` — `serve` (waitress, or the stdlib server with `--dev`), `users`, `admin`, `ai-key`.
+* UI: `ui/web/login.{html,js,css}`; `bridge.js` redirects to `/login` on 401; `env.web` (app-state.js) switches the
+  few texts that talk about "your computer"; `settings.js` shows the account panel.

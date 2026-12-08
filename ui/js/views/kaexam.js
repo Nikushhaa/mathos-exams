@@ -101,7 +101,7 @@ export async function kaExamView(root, { params, router, onProfileChanged }) {
       onProfileChanged?.();
       root.replaceChildren();
       renderResult(root, x);
-      window.scrollTo?.(0, 0);
+      document.getElementById("main")?.scrollTo?.(0, 0);
     } catch (err) {
       finishing = false;
       finishBtn.disabled = false;

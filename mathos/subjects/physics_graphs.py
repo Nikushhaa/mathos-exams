@@ -25,12 +25,13 @@ def _ystep(top: float) -> float:
     return 1000
 
 
-def _fit(values, top: float, max_ticks: int = 10) -> float:
-    """The largest grid step on which every key value lies (so it can be read off), with at most ``max_ticks`` lines."""
+def _fit(values, top: float, max_ticks: int = 10) -> float | None:
+    """The largest grid step on which every key value lies (so it can be read off), with at most ``max_ticks`` lines;
+    None if there is none — the generators then pick other numbers."""
     for st in (500, 250, 200, 100, 50, 25, 20, 10, 5, 4, 2.5, 2, 1, 0.5, 0.25, 0.2, 0.1):
         if top / st <= max_ticks and all(abs(v / st - round(v / st)) < 1e-9 for v in values):
             return st
-    return _ystep(top)
+    return None
 
 
 # ----------------------------------------------------------------- kinematics
@@ -41,7 +42,7 @@ def _xt_speed(r):
         xs = [r.choice([0, 10, 20])]
         for i, v in enumerate(vs):
             xs.append(xs[-1] + v * (times[i + 1] - times[i]))
-        if min(xs) >= 0 and max(xs) <= 60 and sum(1 for v in vs if v) >= 2 and len(set(vs)) == 3:
+        if min(xs) >= 0 and max(xs) <= 60 and sum(1 for v in vs if v) >= 2 and len(set(vs)) == 3 and _fit(xs, max(xs) + 5, 12):
             break
     k = r.choice([i for i, v in enumerate(vs) if v])
     t0, t1 = times[k], times[k + 1]
@@ -61,7 +62,7 @@ def _vt_accel(r):
     while True:
         v0, a, t = r.choice([0, 2, 4, 6, 10]), r.choice([0.5, 1, 2, 3, -1, -2]), r.choice([2, 4, 5, 6])
         v1 = v0 + a * t
-        if 0 <= v1 <= 24 and v1 == int(v1):
+        if 0 <= v1 <= 24 and v1 == int(v1) and _fit([v0, v1], max(v0, v1) + 1, 12):
             break
     st = _fit([v0, v1], max(v0, v1) + 1, 12)
     p = pf.Plot(t + 1, max(v0, v1) + st, 1, st, "t, წმ", "v, მ/წმ")
@@ -108,7 +109,7 @@ def _spring_fx(r):
     k = r.choice([50, 100, 200, 250, 400, 500])
     xmax = r.choice([4, 5, 8, 10])
     Fmax = k * xmax / 100
-    if Fmax != int(Fmax) or Fmax > 60:
+    if Fmax > 60 or not _fit([Fmax], Fmax, 10):
         k, xmax, Fmax = 200, 5, 10
     st = _fit([Fmax], Fmax, 10)
     p = pf.Plot(xmax + 1, Fmax + st, 1, st, "x, სმ", "F, ნ")
@@ -155,10 +156,13 @@ def _lever(r):
 
 
 def _pressure_depth(r):
-    rho = r.choice([800, 1000, 1200, 1300])
-    H = r.choice([2, 4, 5])
-    pmax = rho * 10 * H / 1000
-    st = _fit([pmax], pmax, 10)
+    while True:
+        rho = r.choice([800, 1000, 1200, 1300, 1500])
+        H = r.choice([2, 4, 5])
+        pmax = rho * 10 * H / 1000
+        st = _fit([pmax], pmax, 10)
+        if st:
+            break
     p = pf.Plot(H + 1, pmax + st, 1, st, "h, მ", "p, კპა")
     fig = pf.graph("სითხის წნევის სიღრმეზე დამოკიდებულების გრაფიკი", p, [[(0, 0), (H, pmax)]])
     ans, wr = _opts(rho, [rho * 10, rho / 10, pmax, 1000 if rho != 1000 else 800], "კგ/მ³")
@@ -237,7 +241,7 @@ def _heating(r):
     Q2 = Q1 + L
     st = _fit([T0, Tm], Tm + 10, 10)
     p = pf.Plot(Q2 + 10, Tm + 2 * st, 10, st, "Q, კჯ", "t, °C")
-    fig = pf.graph("ნივთიერების ტემპერატურის მიღებულ სითბოზე დამოკიდებულება", p, [[(0, T0), (Q1, Tm), (Q2, Tm), (Q2 + 10, Tm + 15)]])
+    fig = pf.graph("ნივთიერების ტემპერატურის მიღებულ სითბოზე დამოკიდებულება", p, [[(0, T0), (Q1, Tm), (Q2, Tm), (Q2 + 10, Tm + st)]])
     q = f"ნახატზე გამოსახულია {num(m)} კგ მასის თავდაპირველად მყარი ნივთიერების ტემპერატურის მიღებულ სითბოს რაოდენობაზე დამოკიდებულება. "
     if r.random() < 0.5:
         lam = L * 1000 / m

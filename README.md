@@ -9,7 +9,7 @@ Full design: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — stack, architect
 content format, generator & explanation design, mastery algorithm, 12-phase plan.
 Change history: [`CHANGELOG.md`](CHANGELOG.md). Student guide (in Georgian): [`docs/USER_GUIDE_ka.md`](docs/USER_GUIDE_ka.md).
 
-## Status: mathematics complete (12 phases) · Georgian complete · English complete except listening · history complete · geography complete · physics complete (v1.24.0)
+## Status: mathematics complete (12 phases) · Georgian complete · English complete except listening · history complete · geography complete · physics complete; website stage W1 (v1.25.0)
 
 | Phase | What works |
 |---|---|
@@ -70,8 +70,19 @@ build_windows.bat
 ```
 
 This creates a virtual env, validates content, runs tests, and builds `dist\MathOS\MathOS.exe`.
-With Inno Setup installed you get `dist\MathOS-Setup-1.24.0.exe` (per-user install, Desktop + Start-menu icons);
+With Inno Setup installed you get `dist\MathOS-Setup-1.25.0.exe` (per-user install, Desktop + Start-menu icons);
 without it, a Desktop shortcut to `MathOS.exe` is created. After that, just double-click **MathOS** on the Desktop.
+
+## Website (stage W1)
+
+The same app as a website with accounts — see **docs/WEB.md** (in Georgian). Locally:
+
+```bat
+pip install -r requirements-web.txt
+python -m mathos.web serve --data C:\mathos-site
+```
+
+On a server with a domain: `docker compose up -d` (Caddy gets the HTTPS certificate; set the domain in `Caddyfile`).
 
 ## Update to a new version
 

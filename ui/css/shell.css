@@ -16,6 +16,8 @@
   border-right: 1px solid var(--c-line-soft);
   padding: var(--s-4) var(--s-3);
   gap: var(--s-1);
+  min-height: 0; overflow-y: auto; overscroll-behavior: contain;   /* long subject menus scroll here, not the window */
+  scrollbar-width: thin;
 }
 
 .brand {

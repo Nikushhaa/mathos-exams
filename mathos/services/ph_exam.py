@@ -99,7 +99,7 @@ class PhExamService:
         used = {r["set_id"]: int(r["n"]) for r in self.db.query("SELECT set_id, COUNT(*) n FROM ph_tasks WHERE task = 'matching' GROUP BY set_id")}
         ids = self._least_used([t["id"] for t in self.lib.matching.values() if t["kind"] == "change"], used, rng)
         first = ids[0]
-        second = next(i for i in ids[1:] if self.lib.matching[i]["topic"] != self.lib.matching[first]["topic"])
+        second = next((i for i in ids[1:] if self.lib.matching[i]["topic"] != self.lib.matching[first]["topic"]), ids[1])
         return {"36": first, "37": second}
 
     def _pick_problems(self, rng: random.Random) -> dict[str, str]:

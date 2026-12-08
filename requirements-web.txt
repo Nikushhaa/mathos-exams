@@ -1,0 +1,3 @@
+# The website (python -m mathos.web) — no pywebview needed on a server.
+sympy>=1.13
+waitress>=3.0

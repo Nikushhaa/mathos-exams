@@ -815,7 +815,7 @@ def test_english_grammar_practice_in_the_browser(server, browser, app, api):
         page.wait_for_selector(".result .next-btn")
         assert page.locator(".exam-choice.is-right").count() == 1
         page.click(".result .next-btn")
-        page.wait_for_selector(".en-q, .summary")
+        page.wait_for_selector(".exam-choice:not([disabled]), .summary")    # the NEW question (the old one stays until it renders)
         if page.locator(".summary").count():
             break
     page.wait_for_selector(".summary")
